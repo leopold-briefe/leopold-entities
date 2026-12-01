@@ -1400,5 +1400,59 @@
     "first_name": "",
     "last_name": "",
     "maiden_name": ""
+  },
+  "283": {
+    "id": 283,
+    "order": "57.00000000000000000000",
+    "label": "Cristoval de Santa Cruz",
+    "lb_id": "lb-person-283",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [
+      {
+        "id": 4030,
+        "value": "1671-08-08",
+        "order": "3705.00000000000000000000"
+      },
+      {
+        "id": 4031,
+        "value": "1671-08-08",
+        "order": "3706.00000000000000000000"
+      }
+    ],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
+  },
+  "284": {
+    "id": 284,
+    "order": "58.00000000000000000000",
+    "label": "Balbazes",
+    "lb_id": "lb-person-284",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [
+      {
+        "id": 4039,
+        "value": "1671-08-19",
+        "order": "3714.00000000000000000000"
+      },
+      {
+        "id": 4040,
+        "value": "1671-08-19",
+        "order": "3715.00000000000000000000"
+      }
+    ],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
   }
 }
