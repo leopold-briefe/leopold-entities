@@ -16478,7 +16478,7 @@
          </correspDesc>
          <correspDesc xml:id="lb-00715" n="Leopold I. an Johann Adolf von Schwarzenberg am 15. Mai 1670 (aus Türnitz)">
             <noteGrp type="metadata">
-               <note type="not_before">1670-05-12</note>
+               <note type="not_before">1670-05-15</note>
                <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Český Krumlov</note>
                <note type="collection">RA Schwarzenberků</note>
                <note type="signatur">Fasz. 366, fol. 43r‒v</note>
@@ -16498,7 +16498,7 @@
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <placeName key="lb-place-174">Türnitz</placeName>
                <placeName type="written">Tyrnitz</placeName>
-               <date when="1670-05-12">15. Mai 1670</date>
+               <date when="1670-05-15">15. Mai 1670</date>
             </correspAction>
             <correspAction type="received">
                <persName key="lb-person-83">Johann Adolf von Schwarzenberg</persName>
@@ -29112,9 +29112,9 @@
             </correspAction>
             <!--  -->
          </correspDesc>
-         <correspDesc xml:id="lb-01155" n="Leopold I. an Franz Eusebius von Pötting am 26. Juni 1670 (aus Wien)">
+         <correspDesc xml:id="lb-01155" n="Leopold I. an Franz Eusebius von Pötting am 2. Juli 1670 (aus Wien)">
             <noteGrp type="metadata">
-               <note type="not_before">1670-06-26</note>
+               <note type="not_before">1670-07-02</note>
                <note type="archiv">Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv</note>
                <note type="collection">Große Korrespondenz</note>
                <note type="signatur">K. 33, Bd. 4 (1670‒1671), fol. 45r‒47v</note>
@@ -29135,7 +29135,8 @@
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
                <placeName type="written">Wienn</placeName>
-               <date when="1670-06-26">26. Juni 1670</date>
+               <date when="1670-07-02">2. Juli 1670</date>
+               <note type="date">Datiert auf "2ten Junij", in der Edition datiert auf den 26. Juni.</note>
             </correspAction>
             <correspAction type="received">
                <persName key="lb-person-40" ref="https://d-nb.info/gnd/119324636">Franz Eusebius von Pötting</persName>

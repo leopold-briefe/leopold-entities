@@ -23878,7 +23878,7 @@
                   <label>1670-01-16</label>
                   <desc>Den 16. auch 2 in Spanien geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01141">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-01-16</date>
@@ -23925,7 +23925,7 @@
                   <label>1670-01-30</label>
                   <desc>Den 30. 2 briff in Spanien geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01142">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-01-30</date>
@@ -23957,7 +23957,7 @@
                   <label>1670-02-12</label>
                   <desc>Den 12. 2 brieff in Spanien, 2 in Galliam, ein in Tyrol vnd ein auff Prag geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01144">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-02-12</date>
@@ -23982,7 +23982,7 @@
                         </title>
                         <date>1670-02-12</date>
                      </bibl>
-                     <bibl>
+                     <bibl key="lb-00559">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1670-02-12</date>
@@ -23994,12 +23994,12 @@
                   <desc>Den 19. 2 brieff in Schlesien  ut supra geschriben.</desc>
                   <listBibl>
                      <bibl>
-                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-381">Schlesien</rs>
+                        <title>Leopold an <rs type="person" ref="#lb-person-85">Eleonora Magdalena Gonzaga</rs> nach <rs type="place" ref="lb-place-381">Schlesien</rs>
                         </title>
                         <date>1670-02-19</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-381">Schlesien</rs>
+                        <title>Leopold an <rs type="person" ref="#lb-person-79">Raimondo Montecuccoli</rs> nach <rs type="place" ref="lb-place-381">Schlesien</rs>
                         </title>
                         <date>1670-02-19</date>
                      </bibl>
@@ -24010,11 +24010,13 @@
                   <desc>Den 21. 2 brieff geschriben ut supra.</desc>
                   <listBibl>
                      <bibl>
-                        <title>Leopold an Unbekannt</title>
+                        <title>Leopold an <rs type="person" ref="#lb-person-85">Eleonora Magdalena Gonzaga</rs>
+                        </title>
                         <date>1670-02-21</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an Unbekannt</title>
+                        <title>Leopold an <rs type="person" ref="#lb-person-79">Raimondo Montecuccoli</rs>
+                        </title>
                         <date>1670-02-21</date>
                      </bibl>
                   </listBibl>
@@ -24034,7 +24036,7 @@
                   <label>1670-02-26</label>
                   <desc>Den 26. 2 brieff in Spanien, ein in Tyrol geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01145">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-02-26</date>
@@ -24071,7 +24073,7 @@
                         </title>
                         <date>1670-03-05</date>
                      </bibl>
-                     <bibl>
+                     <bibl key="lb-00560">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1670-03-05</date>
@@ -24102,7 +24104,7 @@
                   <label>1670-03-12</label>
                   <desc>Den 12. <hi rend="del">ei</hi> 2 in Spanien, 1 imp<hi rend="unclear">eratri</hi>ci Leonorae, 1 Mont<hi rend="unclear">ecuco</hi>li.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01146">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-03-12</date>
@@ -24160,7 +24162,7 @@
                   <label>1670-03-26</label>
                   <desc>Den 26. 2 briff in Spanien geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01147">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-03-26</date>
@@ -24192,7 +24194,7 @@
                   <label>1670-04-09</label>
                   <desc>Den 9. 2 brieff in Spanien geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01148">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-04-09</date>
@@ -24208,7 +24210,7 @@
                   <label>1670-04-12</label>
                   <desc>Den 12. 3 brieff auff Prag geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-00561">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1670-04-12</date>
@@ -24245,7 +24247,7 @@
                   <label>1670-04-23</label>
                   <desc>Den 23. 2 brieff in Spanien, 2 auff Prag, ein auff Mainz, vnd 1 in Bayrn geschriben, auch 1 in Tyrol.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01149">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-04-23</date>
@@ -24255,7 +24257,7 @@
                         </title>
                         <date>1670-04-23</date>
                      </bibl>
-                     <bibl>
+                     <bibl key="lb-00562">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1670-04-23</date>
@@ -24308,10 +24310,11 @@
                   <label>1670-05-07</label>
                   <desc>Den 7. 2 brieff in Spanien vnd 1 in Bayrn geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01150">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-05-07</date>
+                        <date type="correct_date">1670-05-08</date>
                      </bibl>
                      <bibl>
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
@@ -24345,13 +24348,13 @@
                   <label>1670-05-22</label>
                   <desc>Jovis den 22. alda 2 schraiben in Spanien geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01151">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-05-22</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        <title>Leopold an <rs type="person" ref="#lb-person-75">Maria Anna (Mariana) von Österreich</rs>[ermittelt] nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-05-22</date>
                      </bibl>
@@ -24391,6 +24394,13 @@
                <event xml:id="lb-cal-1258">
                   <label>1670-05-31</label>
                   <desc>Den 31. ein brieff neo pontifici Clementi Xo geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-281">Clemens X.</rs>
+                        </title>
+                        <date>1670-05-31</date>
+                     </bibl>
+                  </listBibl>
                </event>
                <event xml:id="lb-cal-1259">
                   <label>1670-06-01</label>
@@ -24407,7 +24417,7 @@
                   <label>1670-06-04</label>
                   <desc>Den 4ten 2 brieff in Spanien geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01153">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-06-04</date>
@@ -24423,7 +24433,7 @@
                   <label>1670-06-18</label>
                   <desc>Den 18. 2 brieff in Spanien vnd 1 in Tyrol geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01154">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-06-18</date>
@@ -24471,7 +24481,7 @@
                   <label>1670-06-26</label>
                   <desc>Den 26. 2 auff Prag, 1 auff München vnd 1 in Tyrol.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-00563">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1670-06-26</date>
@@ -24497,7 +24507,7 @@
                   <label>1670-07-02</label>
                   <desc>Den 2ten Julij 1670 habe ich 2 brieff in Spanien geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01155">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-07-02</date>
@@ -24550,7 +24560,7 @@
                   <label>1670-07-16</label>
                   <desc>Den 16. 2 brieff in Spanien geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01156">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-07-16</date>
@@ -24598,7 +24608,7 @@
                   <label>1670-07-30</label>
                   <desc>Den 30. 2 in Spanien, 1 in Tyrol vnd 1 in Pohln vnd 1 auff Prag.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01157">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-07-30</date>
@@ -24629,7 +24639,7 @@
                   <label>1670-08-01</label>
                   <desc>Den ersten Augusti 1670 <hi rend="unclear">…</hi>. Item 2 briff in Spanien geschriben per cursorem des Castellars.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01158">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-08-01</date>
@@ -24656,7 +24666,7 @@
                   <label>1670-08-09</label>
                   <desc>Den 9. 2 brieff auff Prag vnd 1 auff Rom geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-00564">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1670-08-09</date>
@@ -24677,7 +24687,7 @@
                   <label>1670-08-13</label>
                   <desc>Den 13. dito <hi rend="unclear">…</hi>. Sodann 2 brieff in Spanien, 1 in Galliam vnd ein in Tyrol gesch<hi rend="unclear">riben</hi>.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01159">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-08-13</date>
@@ -24730,7 +24740,7 @@
                   <label>1670-08-27</label>
                   <desc>Den 27. Aug<hi rend="unclear">ust</hi> 1670 habe ich 2 brieff auff Madrid geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01160">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-72">Madrid</rs>
                         </title>
                         <date>1670-08-27</date>
@@ -24746,7 +24756,7 @@
                   <label>1670-09-03</label>
                   <desc>Den 3. Septembris 1670 habe ich 3 brieff auff Prag vnd  1 in Tyrol geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-00565">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1670-09-03</date>
@@ -24772,7 +24782,7 @@
                   <label>1670-09-10</label>
                   <desc>Den 10. 2 brieff in Spanien geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01161">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-09-10</date>
@@ -24809,7 +24819,7 @@
                   <label>1670-09-24</label>
                   <desc>Den 24. 2 brieff in Spanien geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01163">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-09-24</date>
@@ -24836,7 +24846,7 @@
                   <label>1670-10-01</label>
                   <desc>Den ersten 8b<hi rend="unclear">ris</hi> 1670 habe ich 2 brieff auff Prag vnd ein in Tyrol geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-00566">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1670-10-01</date>
@@ -24878,7 +24888,7 @@
                   <label>1670-10-08</label>
                   <desc>Den 8t<hi rend="unclear">en</hi> 2 brieff in Spanien geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01166">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-10-08</date>
@@ -24926,7 +24936,7 @@
                   <label>1670-10-22</label>
                   <desc>Den 22. <hi rend="unclear">…</hi>. Vnd auch 2 schraiben in Spanien geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01167">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-10-22</date>
@@ -24942,7 +24952,7 @@
                   <label>1670-11-05</label>
                   <desc>Den <hi rend="del">4.</hi> 5. 9b<hi rend="unclear">ris</hi> 1670 habe ich 2 brieff in Spanien geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01168">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-11-05</date>
@@ -24985,12 +24995,12 @@
                   <desc>Den 13. <hi rend="unclear">…</hi>. Sodann 2 brieff in Galliam mit dem Windischgraz geschriben.</desc>
                   <listBibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-282">Gottlieb von Windisch-Graetz</rs> nach <rs type="place" ref="lb-place-41">Frankreich</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-41">Frankreich</rs>
                         </title>
                         <date>1670-11-13</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-282">Gottlieb von Windisch-Graetz</rs> nach <rs type="place" ref="lb-place-41">Frankreich</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-41">Frankreich</rs>
                         </title>
                         <date>1670-11-13</date>
                      </bibl>
@@ -25000,7 +25010,7 @@
                   <label>1670-11-19</label>
                   <desc>Den 19. dito 2 briff in Spanien geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01169">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-11-19</date>
@@ -25038,7 +25048,7 @@
                   <label>1670-12-03</label>
                   <desc>Den 3. Xb<hi rend="unclear">ris</hi> 1670 2 brieff in Spanien vnd <hi rend="unclear">ein</hi> in Tyrol geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01170">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-12-03</date>
@@ -25086,7 +25096,7 @@
                   <label>1670-12-17</label>
                   <desc>Den 17. zway brieff in Spanien geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01171">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-12-17</date>
@@ -25140,7 +25150,7 @@
                   <label>1670-12-31</label>
                   <desc>Den 31. 2 brieff in Spanien geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-01172">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1670-12-31</date>

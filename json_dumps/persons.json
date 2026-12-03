@@ -1396,7 +1396,18 @@
     "place_of_death": [],
     "date_of_death": null,
     "wikidata_url": "",
-    "mentioned_letters - courier": [],
+    "mentioned_letters - courier": [
+      {
+        "id": 3930,
+        "value": "1670-11-13",
+        "order": "3607.00000000000000000000"
+      },
+      {
+        "id": 3931,
+        "value": "1670-11-13",
+        "order": "3608.00000000000000000000"
+      }
+    ],
     "first_name": "",
     "last_name": "",
     "maiden_name": ""

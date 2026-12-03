@@ -100890,7 +100890,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1345,
+        "value": "lb-01141",
+        "order": "649.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3776",
     "addressee_worked_out_source": []
@@ -101086,7 +101092,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1346,
+        "value": "lb-01142",
+        "order": "650.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3783",
     "addressee_worked_out_source": []
@@ -101224,7 +101236,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1348,
+        "value": "lb-01144",
+        "order": "652.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3787",
     "addressee_worked_out_source": []
@@ -101364,7 +101382,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 646,
+        "value": "lb-00559",
+        "order": "116.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3792",
     "addressee_worked_out_source": []
@@ -101374,7 +101398,24 @@
     "order": "3473.00000000000000000000",
     "not_before": "1670-02-19",
     "not_after": null,
-    "addressee_stated": [],
+    "addressee_stated": [
+      {
+        "id": 85,
+        "order": "19.00000000000000000000",
+        "label": "Eleonora Magdalena Gonzaga",
+        "lb_id": "lb-person-85",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Eleonora Magdalena",
+        "last_name": "Gonzaga",
+        "maiden_name": ""
+      }
+    ],
     "courier": [],
     "destination": [
       {
@@ -101402,7 +101443,40 @@
     "order": "3474.00000000000000000000",
     "not_before": "1670-02-19",
     "not_after": null,
-    "addressee_stated": [],
+    "addressee_stated": [
+      {
+        "id": 79,
+        "order": "14.00000000000000000000",
+        "label": "Raimondo Montecuccoli",
+        "lb_id": "lb-person-79",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [
+          {
+            "id": 2816,
+            "value": "1666-05-26",
+            "order": "2570.00000000000000000000"
+          },
+          {
+            "id": 2817,
+            "value": "1666-05-26",
+            "order": "2571.00000000000000000000"
+          },
+          {
+            "id": 2823,
+            "value": "1666-05-27",
+            "order": "2577.00000000000000000000"
+          }
+        ],
+        "first_name": "Raimondo",
+        "last_name": "Montecuccoli",
+        "maiden_name": ""
+      }
+    ],
     "courier": [],
     "destination": [
       {
@@ -101430,7 +101504,24 @@
     "order": "3475.00000000000000000000",
     "not_before": "1670-02-21",
     "not_after": null,
-    "addressee_stated": [],
+    "addressee_stated": [
+      {
+        "id": 85,
+        "order": "19.00000000000000000000",
+        "label": "Eleonora Magdalena Gonzaga",
+        "lb_id": "lb-person-85",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Eleonora Magdalena",
+        "last_name": "Gonzaga",
+        "maiden_name": ""
+      }
+    ],
     "courier": [],
     "destination": [],
     "dictated_letter": false,
@@ -101446,7 +101537,40 @@
     "order": "3476.00000000000000000000",
     "not_before": "1670-02-21",
     "not_after": null,
-    "addressee_stated": [],
+    "addressee_stated": [
+      {
+        "id": 79,
+        "order": "14.00000000000000000000",
+        "label": "Raimondo Montecuccoli",
+        "lb_id": "lb-person-79",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [
+          {
+            "id": 2816,
+            "value": "1666-05-26",
+            "order": "2570.00000000000000000000"
+          },
+          {
+            "id": 2817,
+            "value": "1666-05-26",
+            "order": "2571.00000000000000000000"
+          },
+          {
+            "id": 2823,
+            "value": "1666-05-27",
+            "order": "2577.00000000000000000000"
+          }
+        ],
+        "first_name": "Raimondo",
+        "last_name": "Montecuccoli",
+        "maiden_name": ""
+      }
+    ],
     "courier": [],
     "destination": [],
     "dictated_letter": false,
@@ -101508,7 +101632,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1349,
+        "value": "lb-01145",
+        "order": "653.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3801",
     "addressee_worked_out_source": []
@@ -101658,7 +101788,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 647,
+        "value": "lb-00560",
+        "order": "117.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3806",
     "addressee_worked_out_source": []
@@ -101798,7 +101934,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1350,
+        "value": "lb-01146",
+        "order": "654.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3811",
     "addressee_worked_out_source": []
@@ -102053,7 +102195,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1351,
+        "value": "lb-01147",
+        "order": "655.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3819",
     "addressee_worked_out_source": []
@@ -102165,7 +102313,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1352,
+        "value": "lb-01148",
+        "order": "656.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3823",
     "addressee_worked_out_source": []
@@ -102221,7 +102375,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 648,
+        "value": "lb-00561",
+        "order": "118.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3825",
     "addressee_worked_out_source": []
@@ -102361,7 +102521,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1353,
+        "value": "lb-01149",
+        "order": "657.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3830",
     "addressee_worked_out_source": []
@@ -102417,7 +102583,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 649,
+        "value": "lb-00562",
+        "order": "119.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3832",
     "addressee_worked_out_source": []
@@ -102613,8 +102785,14 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
-    "correct_date": null,
+    "original_letter": [
+      {
+        "id": 1354,
+        "value": "lb-01150",
+        "order": "658.00000000000000000000"
+      }
+    ],
+    "correct_date": "1670-05-08",
     "lb_id": "lb-ml-3839",
     "addressee_worked_out_source": []
   },
@@ -102753,7 +102931,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1355,
+        "value": "lb-01151",
+        "order": "659.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3844",
     "addressee_worked_out_source": []
@@ -102780,11 +102964,46 @@
     ],
     "dictated_letter": false,
     "note": "",
-    "addressee_worked_out": [],
+    "addressee_worked_out": [
+      {
+        "id": 75,
+        "order": "11.00000000000000000000",
+        "label": "Maria Anna (Mariana) von Österreich",
+        "lb_id": "lb-person-75",
+        "gnd_url": "https://d-nb.info/gnd/118781863",
+        "place_of_birth": [
+          {
+            "id": 144,
+            "value": "Wiener Neustadt",
+            "order": "22.00000000000000000000"
+          }
+        ],
+        "date_of_birth": "1634-12-22",
+        "place_of_death": [
+          {
+            "id": 72,
+            "value": "Madrid",
+            "order": "14.00000000000000000000"
+          }
+        ],
+        "date_of_death": "1696-05-16",
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Maria Anna",
+        "last_name": "",
+        "maiden_name": null
+      }
+    ],
     "original_letter": [],
     "correct_date": null,
     "lb_id": "lb-ml-3845",
-    "addressee_worked_out_source": []
+    "addressee_worked_out_source": [
+      {
+        "id": 1356,
+        "value": "lb-01152",
+        "order": "660.00000000000000000000"
+      }
+    ]
   },
   "3846": {
     "id": 3846,
@@ -102929,7 +103148,7 @@
   "3851": {
     "id": 3851,
     "order": "3528.00000000000000000000",
-    "not_before": "1670-05-30",
+    "not_before": "1670-05-31",
     "not_after": null,
     "addressee_stated": [
       {
@@ -103010,7 +103229,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1357,
+        "value": "lb-01153",
+        "order": "661.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3853",
     "addressee_worked_out_source": []
@@ -103066,7 +103291,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1358,
+        "value": "lb-01154",
+        "order": "662.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3856",
     "addressee_worked_out_source": []
@@ -103234,7 +103465,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 650,
+        "value": "lb-00563",
+        "order": "120.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3862",
     "addressee_worked_out_source": []
@@ -103346,7 +103583,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1359,
+        "value": "lb-01155",
+        "order": "663.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3866",
     "addressee_worked_out_source": []
@@ -103542,7 +103785,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1360,
+        "value": "lb-01156",
+        "order": "665.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3873",
     "addressee_worked_out_source": []
@@ -103710,7 +103959,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1361,
+        "value": "lb-01157",
+        "order": "666.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3879",
     "addressee_worked_out_source": []
@@ -103850,7 +104105,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1362,
+        "value": "lb-01158",
+        "order": "667.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3884",
     "addressee_worked_out_source": []
@@ -103934,7 +104195,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 651,
+        "value": "lb-00564",
+        "order": "121.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3886",
     "addressee_worked_out_source": []
@@ -104018,7 +104285,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1363,
+        "value": "lb-01159",
+        "order": "668.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3889",
     "addressee_worked_out_source": []
@@ -104214,7 +104487,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1364,
+        "value": "lb-01160",
+        "order": "669.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3897",
     "addressee_worked_out_source": []
@@ -104270,7 +104549,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 652,
+        "value": "lb-00565",
+        "order": "122.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3899",
     "addressee_worked_out_source": []
@@ -104382,7 +104667,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1365,
+        "value": "lb-01161",
+        "order": "670.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3903",
     "addressee_worked_out_source": []
@@ -104522,7 +104813,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1367,
+        "value": "lb-01163",
+        "order": "673.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3908",
     "addressee_worked_out_source": []
@@ -104606,7 +104903,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 653,
+        "value": "lb-00566",
+        "order": "123.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3911",
     "addressee_worked_out_source": []
@@ -104774,7 +105077,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1373,
+        "value": "lb-01166",
+        "order": "675.66666666666662877105"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3917",
     "addressee_worked_out_source": []
@@ -104959,7 +105268,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1374,
+        "value": "lb-01167",
+        "order": "677.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3923",
     "addressee_worked_out_source": []
@@ -105015,7 +105330,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1376,
+        "value": "lb-01168",
+        "order": "677.50000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3925",
     "addressee_worked_out_source": []
@@ -105165,25 +105486,14 @@
     "order": "3607.00000000000000000000",
     "not_before": "1670-11-13",
     "not_after": null,
-    "addressee_stated": [
+    "addressee_stated": [],
+    "courier": [
       {
         "id": 282,
-        "order": "56.00000000000000000000",
-        "label": "Gottlieb von Windisch-Graetz",
-        "lb_id": "lb-person-282",
-        "gnd_url": "",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [],
-        "first_name": "",
-        "last_name": "",
-        "maiden_name": ""
+        "value": "Gottlieb von Windisch-Graetz",
+        "order": "56.00000000000000000000"
       }
     ],
-    "courier": [],
     "destination": [
       {
         "id": 41,
@@ -105210,25 +105520,14 @@
     "order": "3608.00000000000000000000",
     "not_before": "1670-11-13",
     "not_after": null,
-    "addressee_stated": [
+    "addressee_stated": [],
+    "courier": [
       {
         "id": 282,
-        "order": "56.00000000000000000000",
-        "label": "Gottlieb von Windisch-Graetz",
-        "lb_id": "lb-person-282",
-        "gnd_url": "",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [],
-        "first_name": "",
-        "last_name": "",
-        "maiden_name": ""
+        "value": "Gottlieb von Windisch-Graetz",
+        "order": "56.00000000000000000000"
       }
     ],
-    "courier": [],
     "destination": [
       {
         "id": 41,
@@ -105273,7 +105572,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1375,
+        "value": "lb-01169",
+        "order": "678.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3932",
     "addressee_worked_out_source": []
@@ -105385,7 +105690,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1377,
+        "value": "lb-01170",
+        "order": "679.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3936",
     "addressee_worked_out_source": []
@@ -105553,7 +105864,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1378,
+        "value": "lb-01171",
+        "order": "680.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3942",
     "addressee_worked_out_source": []
@@ -105721,7 +106038,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1379,
+        "value": "lb-01172",
+        "order": "681.00000000000000000000"
+      }
+    ],
     "correct_date": null,
     "lb_id": "lb-ml-3948",
     "addressee_worked_out_source": []
