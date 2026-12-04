@@ -94252,11 +94252,23 @@
         ],
         "dictated_letter": false,
         "note": "",
-        "addressee_worked_out": [],
+        "addressee_worked_out": [
+          {
+            "id": 75,
+            "value": "Maria Anna (Mariana) von Österreich",
+            "order": "11.00000000000000000000"
+          }
+        ],
         "original_letter": [],
         "correct_date": null,
         "lb_id": "lb-ml-3802",
-        "addressee_worked_out_source": []
+        "addressee_worked_out_source": [
+          {
+            "id": 1349,
+            "value": "lb-01145",
+            "order": "653.00000000000000000000"
+          }
+        ]
       },
       {
         "id": 3803,
@@ -95318,11 +95330,23 @@
         ],
         "dictated_letter": false,
         "note": "",
-        "addressee_worked_out": [],
+        "addressee_worked_out": [
+          {
+            "id": 75,
+            "value": "Maria Anna (Mariana) von Österreich",
+            "order": "11.00000000000000000000"
+          }
+        ],
         "original_letter": [],
         "correct_date": null,
         "lb_id": "lb-ml-3840",
-        "addressee_worked_out_source": []
+        "addressee_worked_out_source": [
+          {
+            "id": 1354,
+            "value": "lb-01150",
+            "order": "658.00000000000000000000"
+          }
+        ]
       },
       {
         "id": 3841,
@@ -96075,11 +96099,23 @@
         ],
         "dictated_letter": false,
         "note": "",
-        "addressee_worked_out": [],
+        "addressee_worked_out": [
+          {
+            "id": 75,
+            "value": "Maria Anna (Mariana) von Österreich",
+            "order": "11.00000000000000000000"
+          }
+        ],
         "original_letter": [],
         "correct_date": null,
         "lb_id": "lb-ml-3867",
-        "addressee_worked_out_source": []
+        "addressee_worked_out_source": [
+          {
+            "id": 650,
+            "value": "lb-00563",
+            "order": "120.00000000000000000000"
+          }
+        ]
       }
     ]
   },
