@@ -557,6 +557,16 @@
                <person xml:id="lb-person-284" n="Balbazes">
                   <persName type="preferred">Balbazes</persName>
                </person>
+               <person xml:id="lb-person-285" n="Juan del Molino">
+                  <persName type="preferred">Juan del Molino</persName>
+                  <persName type="parts">
+                     <forename>Juan</forename>
+                     <surname>del Molino</surname>
+                  </persName>
+                  <death>
+                     <date>1685-01-01</date>
+                  </death>
+               </person>
             </listPerson>
          </div>
       </body>

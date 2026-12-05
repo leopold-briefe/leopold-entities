@@ -1450,20 +1450,36 @@
     "place_of_death": [],
     "date_of_death": null,
     "wikidata_url": "",
-    "mentioned_letters - courier": [
-      {
-        "id": 4039,
-        "value": "1671-08-19",
-        "order": "3714.00000000000000000000"
-      },
-      {
-        "id": 4040,
-        "value": "1671-08-19",
-        "order": "3715.00000000000000000000"
-      }
-    ],
+    "mentioned_letters - courier": [],
     "first_name": "",
     "last_name": "",
+    "maiden_name": ""
+  },
+  "285": {
+    "id": 285,
+    "order": "59.00000000000000000000",
+    "label": "Juan del Molino",
+    "lb_id": "lb-person-285",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": "1685-01-01",
+    "wikidata_url": "",
+    "mentioned_letters - courier": [
+      {
+        "id": 4054,
+        "value": "1671-09-11",
+        "order": "3729.00000000000000000000"
+      },
+      {
+        "id": 4055,
+        "value": "1671-09-11",
+        "order": "3730.00000000000000000000"
+      }
+    ],
+    "first_name": "Juan",
+    "last_name": "del Molino",
     "maiden_name": ""
   }
 }
