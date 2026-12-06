@@ -34599,7 +34599,7 @@
   "432": {
     "id": 432,
     "order": "37.99047619047618695731",
-    "lb_id": "lb.00352",
+    "lb_id": "lb-00352",
     "sender": [
       {
         "id": 1,
@@ -63957,7 +63957,7 @@
   "703": {
     "id": 703,
     "order": "173.00000000000000000000",
-    "lb_id": "öb-00616",
+    "lb_id": "lb-00616",
     "sender": [
       {
         "id": 1,
@@ -141665,46 +141665,6 @@
     "hand": [],
     "edition": [],
     "volume": "2",
-    "number": "",
-    "page": "",
-    "received_place": [],
-    "received_date": null,
-    "images_on_share": false,
-    "contributors": [],
-    "credits": "",
-    "entities": false,
-    "related_letters": []
-  },
-  "1483": {
-    "id": 1483,
-    "order": "780.00000000000000000000",
-    "lb_id": "",
-    "sender": [],
-    "receiver": [],
-    "not_before": null,
-    "not_after": null,
-    "written_date": "",
-    "date_note": "",
-    "archiv": [],
-    "collection": "",
-    "signatur": "",
-    "kind": [],
-    "main_language": null,
-    "daily_order": "1",
-    "copy_of": [],
-    "concept_for": [],
-    "regest": false,
-    "status_transkription": {
-      "id": 23031,
-      "value": "nicht vorhanden",
-      "color": "darker-red"
-    },
-    "place_of_writing": [],
-    "placename_written": "",
-    "destination": [],
-    "hand": [],
-    "edition": [],
-    "volume": "",
     "number": "",
     "page": "",
     "received_place": [],

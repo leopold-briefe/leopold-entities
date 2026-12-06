@@ -100716,11 +100716,23 @@
         ],
         "dictated_letter": false,
         "note": "",
-        "addressee_worked_out": [],
+        "addressee_worked_out": [
+          {
+            "id": 75,
+            "value": "Maria Anna (Mariana) von Österreich",
+            "order": "11.00000000000000000000"
+          }
+        ],
         "original_letter": [],
         "correct_date": null,
         "lb_id": "lb-ml-4025",
-        "addressee_worked_out_source": []
+        "addressee_worked_out_source": [
+          {
+            "id": 1393,
+            "value": "lb-01186",
+            "order": "695.00000000000000000000"
+          }
+        ]
       }
     ]
   },
@@ -101188,11 +101200,23 @@
         ],
         "dictated_letter": false,
         "note": "",
-        "addressee_worked_out": [],
+        "addressee_worked_out": [
+          {
+            "id": 75,
+            "value": "Maria Anna (Mariana) von Österreich",
+            "order": "11.00000000000000000000"
+          }
+        ],
         "original_letter": [],
         "correct_date": null,
         "lb_id": "lb-ml-4040",
-        "addressee_worked_out_source": []
+        "addressee_worked_out_source": [
+          {
+            "id": 1397,
+            "value": "lb-01190",
+            "order": "699.00000000000000000000"
+          }
+        ]
       }
     ]
   },
@@ -102936,11 +102960,23 @@
         ],
         "dictated_letter": false,
         "note": "",
-        "addressee_worked_out": [],
+        "addressee_worked_out": [
+          {
+            "id": 75,
+            "value": "Maria Anna (Mariana) von Österreich",
+            "order": "11.00000000000000000000"
+          }
+        ],
         "original_letter": [],
         "correct_date": null,
         "lb_id": "lb-ml-4100",
-        "addressee_worked_out_source": []
+        "addressee_worked_out_source": [
+          {
+            "id": 1408,
+            "value": "lb-01201",
+            "order": "710.00000000000000000000"
+          }
+        ]
       }
     ]
   },
