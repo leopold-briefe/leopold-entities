@@ -141571,12 +141571,2749 @@
     "contributors": [],
     "credits": "",
     "entities": false,
-    "related_letters": []
+    "related_letters": [
+      {
+        "id": "lb-01272",
+        "kind": [
+          {
+            "id": 23077,
+            "value": "spätere Abschrift",
+            "color": "purple"
+          }
+        ],
+        "relation_type": "Kopie von"
+      }
+    ]
   },
   "1487": {
     "id": 1487,
     "order": "779.79999999999995452526",
-    "lb_id": "",
+    "lb_id": "lb-01272",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1672-06-20",
+    "not_after": "1672-06-20",
+    "written_date": "20. Juni 1672",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23077,
+        "value": "spätere Abschrift",
+        "color": "purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [
+      {
+        "id": 1486,
+        "value": "lb-01271",
+        "order": "779.75000000000000000000"
+      }
+    ],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "",
+    "destination": [],
+    "hand": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "František Palacký",
+        "lb_id": "lb-person-39",
+        "gnd_url": "https://d-nb.info/gnd/118789260",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "František",
+        "last_name": "Palacký",
+        "maiden_name": null
+      }
+    ],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": []
+  },
+  "1491": {
+    "id": 1491,
+    "order": "781.00000000000000000000",
+    "lb_id": "lb-01273",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1677-04-09",
+    "not_after": "1677-04-09",
+    "written_date": "9. April 1677",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Wienn",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": [
+      {
+        "id": "lb-01274",
+        "kind": [
+          {
+            "id": 23077,
+            "value": "spätere Abschrift",
+            "color": "purple"
+          }
+        ],
+        "relation_type": "Kopie von"
+      },
+      {
+        "id": "lb-01275",
+        "kind": [
+          {
+            "id": 23077,
+            "value": "spätere Abschrift",
+            "color": "purple"
+          }
+        ],
+        "relation_type": "Kopie von"
+      }
+    ]
+  },
+  "1492": {
+    "id": 1492,
+    "order": "782.00000000000000000000",
+    "lb_id": "lb-01274",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1677-04-09",
+    "not_after": "1677-04-09",
+    "written_date": "9. April 1677",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23077,
+        "value": "spätere Abschrift",
+        "color": "purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [
+      {
+        "id": 1491,
+        "value": "lb-01273",
+        "order": "781.00000000000000000000"
+      }
+    ],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": []
+  },
+  "1496": {
+    "id": 1496,
+    "order": "783.00000000000000000000",
+    "lb_id": "lb-01275",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1677-04-09",
+    "not_after": "1677-04-09",
+    "written_date": "9. April 1677",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23077,
+        "value": "spätere Abschrift",
+        "color": "purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [
+      {
+        "id": 1491,
+        "value": "lb-01273",
+        "order": "781.00000000000000000000"
+      }
+    ],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": []
+  },
+  "1497": {
+    "id": 1497,
+    "order": "784.00000000000000000000",
+    "lb_id": "lb-01276",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1678-08-14",
+    "not_after": "1678-08-14",
+    "written_date": "14. August 1678",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Wienn",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": [
+      {
+        "id": "lb-01277",
+        "kind": [
+          {
+            "id": 23077,
+            "value": "spätere Abschrift",
+            "color": "purple"
+          }
+        ],
+        "relation_type": "Kopie von"
+      },
+      {
+        "id": "lb-01278",
+        "kind": [
+          {
+            "id": 23077,
+            "value": "spätere Abschrift",
+            "color": "purple"
+          }
+        ],
+        "relation_type": "Kopie von"
+      }
+    ]
+  },
+  "1498": {
+    "id": 1498,
+    "order": "785.00000000000000000000",
+    "lb_id": "lb-01277",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1678-08-14",
+    "not_after": "1678-08-14",
+    "written_date": "14. August 1678",
+    "date_note": "irrtümlich: 1. August 1678",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23077,
+        "value": "spätere Abschrift",
+        "color": "purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [
+      {
+        "id": 1497,
+        "value": "lb-01276",
+        "order": "784.00000000000000000000"
+      }
+    ],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": []
+  },
+  "1499": {
+    "id": 1499,
+    "order": "786.00000000000000000000",
+    "lb_id": "lb-01278",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1678-08-14",
+    "not_after": "1678-08-14",
+    "written_date": "14. August 1678",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23077,
+        "value": "spätere Abschrift",
+        "color": "purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [
+      {
+        "id": 1497,
+        "value": "lb-01276",
+        "order": "784.00000000000000000000"
+      }
+    ],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": []
+  },
+  "1500": {
+    "id": 1500,
+    "order": "787.00000000000000000000",
+    "lb_id": "lb-01279",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1678-12-04",
+    "not_after": "1678-12-04",
+    "written_date": "4. Dezember 1678",
+    "date_note": "Datum unsicher: eventuell 14. Dezember",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Wienn",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": []
+  },
+  "1501": {
+    "id": 1501,
+    "order": "789.00000000000000000000",
+    "lb_id": "lb-01280",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1678-12-04",
+    "not_after": "1678-12-04",
+    "written_date": "4. Dezember 1678",
+    "date_note": "wohl irrtümlich: 14. Dezember 1678",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23077,
+        "value": "spätere Abschrift",
+        "color": "purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": []
+  },
+  "1502": {
+    "id": 1502,
+    "order": "790.00000000000000000000",
+    "lb_id": "lb-01281",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1678-12-04",
+    "not_after": "1678-12-04",
+    "written_date": "4. Dezember 1678",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23077,
+        "value": "spätere Abschrift",
+        "color": "purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": []
+  },
+  "1503": {
+    "id": 1503,
+    "order": "791.00000000000000000000",
+    "lb_id": "lb-01282",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1680-02-16",
+    "not_after": "1680-02-16",
+    "written_date": "16. Februar 1680",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": [
+      {
+        "id": "lb-01283",
+        "kind": [
+          {
+            "id": 23077,
+            "value": "spätere Abschrift",
+            "color": "purple"
+          }
+        ],
+        "relation_type": "Kopie von"
+      }
+    ]
+  },
+  "1504": {
+    "id": 1504,
+    "order": "792.00000000000000000000",
+    "lb_id": "lb-01283",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1680-02-16",
+    "not_after": "1680-02-16",
+    "written_date": "16. Februar 1680",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23077,
+        "value": "spätere Abschrift",
+        "color": "purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [
+      {
+        "id": 1503,
+        "value": "lb-01282",
+        "order": "791.00000000000000000000"
+      }
+    ],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "František Palacký",
+        "lb_id": "lb-person-39",
+        "gnd_url": "https://d-nb.info/gnd/118789260",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "František",
+        "last_name": "Palacký",
+        "maiden_name": null
+      }
+    ],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": []
+  },
+  "1505": {
+    "id": 1505,
+    "order": "793.00000000000000000000",
+    "lb_id": "lb-01284",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1680-06-07",
+    "not_after": "1680-06-07",
+    "written_date": "7. Juni 1680",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 163,
+        "order": "41.00000000000000000000",
+        "label": "Pardubitz",
+        "lb_id": "lb-place-163",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": "Pardubice"
+      }
+    ],
+    "placename_written": "Parduwiz",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": [
+      {
+        "id": "lb-01285",
+        "kind": [
+          {
+            "id": 23077,
+            "value": "spätere Abschrift",
+            "color": "purple"
+          }
+        ],
+        "relation_type": "Kopie von"
+      }
+    ]
+  },
+  "1506": {
+    "id": 1506,
+    "order": "794.00000000000000000000",
+    "lb_id": "lb-01285",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1680-06-07",
+    "not_after": "1680-06-07",
+    "written_date": "7. Juni 1680",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23077,
+        "value": "spätere Abschrift",
+        "color": "purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [
+      {
+        "id": 1505,
+        "value": "lb-01284",
+        "order": "793.00000000000000000000"
+      }
+    ],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": []
+  },
+  "1507": {
+    "id": 1507,
+    "order": "795.00000000000000000000",
+    "lb_id": "lb-01286",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1680-08-21",
+    "not_after": "1680-08-21",
+    "written_date": "21. August 1680",
+    "date_note": "Datum unsicher",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 2,
+        "order": "2.00000000000000000000",
+        "label": "Linz",
+        "lb_id": "lb-place-2",
+        "geonames_url": "https://sws.geonames.org/2772400/",
+        "latitude": "48.30639",
+        "longitude": "14.28611",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Lintz",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": [
+      {
+        "id": "lb-01287",
+        "kind": [
+          {
+            "id": 23077,
+            "value": "spätere Abschrift",
+            "color": "purple"
+          }
+        ],
+        "relation_type": "Kopie von"
+      }
+    ]
+  },
+  "1508": {
+    "id": 1508,
+    "order": "796.00000000000000000000",
+    "lb_id": "lb-01287",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1680-08-21",
+    "not_after": "1680-08-21",
+    "written_date": "21. August 1680",
+    "date_note": "Datum unsicher",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23077,
+        "value": "spätere Abschrift",
+        "color": "purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [
+      {
+        "id": 1507,
+        "value": "lb-01286",
+        "order": "795.00000000000000000000"
+      }
+    ],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": []
+  },
+  "1509": {
+    "id": 1509,
+    "order": "797.00000000000000000000",
+    "lb_id": "lb-01288",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1682-10-28",
+    "not_after": "1682-10-28",
+    "written_date": "28. Oktober 1682",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Wienn",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": [
+      {
+        "id": "lb-01289",
+        "kind": [
+          {
+            "id": 23077,
+            "value": "spätere Abschrift",
+            "color": "purple"
+          }
+        ],
+        "relation_type": "Kopie von"
+      }
+    ]
+  },
+  "1510": {
+    "id": 1510,
+    "order": "798.00000000000000000000",
+    "lb_id": "lb-01289",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1682-10-28",
+    "not_after": "1682-10-28",
+    "written_date": "28. Oktober 1682",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23077,
+        "value": "spätere Abschrift",
+        "color": "purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [
+      {
+        "id": 1509,
+        "value": "lb-01288",
+        "order": "797.00000000000000000000"
+      }
+    ],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": []
+  },
+  "1511": {
+    "id": 1511,
+    "order": "799.00000000000000000000",
+    "lb_id": "lb-01290",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1685-03-01",
+    "not_after": "1685-03-01",
+    "written_date": "1. März 1685",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": [
+      {
+        "id": "lb-01291",
+        "kind": [
+          {
+            "id": 23016,
+            "value": "zeitgenössische Abschrift",
+            "color": "dark-red"
+          }
+        ],
+        "relation_type": "Kopie von"
+      },
+      {
+        "id": "lb-01292",
+        "kind": [
+          {
+            "id": 23077,
+            "value": "spätere Abschrift",
+            "color": "purple"
+          }
+        ],
+        "relation_type": "Kopie von"
+      }
+    ]
+  },
+  "1512": {
+    "id": 1512,
+    "order": "800.00000000000000000000",
+    "lb_id": "lb-01291",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1685-03-01",
+    "not_after": "1685-03-01",
+    "written_date": "1. März 1685",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23016,
+        "value": "zeitgenössische Abschrift",
+        "color": "dark-red"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [
+      {
+        "id": 1511,
+        "value": "lb-01290",
+        "order": "799.00000000000000000000"
+      }
+    ],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": []
+  },
+  "1513": {
+    "id": 1513,
+    "order": "801.00000000000000000000",
+    "lb_id": "lb-01292",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1685-03-01",
+    "not_after": "1685-03-01",
+    "written_date": "1. März 1685",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23077,
+        "value": "spätere Abschrift",
+        "color": "purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [
+      {
+        "id": 1511,
+        "value": "lb-01290",
+        "order": "799.00000000000000000000"
+      }
+    ],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": []
+  },
+  "1515": {
+    "id": 1515,
+    "order": "801.50000000000000000000",
+    "lb_id": "lb-01293",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1683-09-05",
+    "not_after": "1683-09-05",
+    "written_date": "5. September 1683",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 2,
+        "order": "2.00000000000000000000",
+        "label": "Linz",
+        "lb_id": "lb-place-2",
+        "geonames_url": "https://sws.geonames.org/2772400/",
+        "latitude": "48.30639",
+        "longitude": "14.28611",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Lintz",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": [
+      {
+        "id": "lb-01294",
+        "kind": [
+          {
+            "id": 23077,
+            "value": "spätere Abschrift",
+            "color": "purple"
+          }
+        ],
+        "relation_type": "Kopie von"
+      }
+    ]
+  },
+  "1516": {
+    "id": 1516,
+    "order": "801.66666666666662877105",
+    "lb_id": "lb-01294",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1683-09-05",
+    "not_after": "1683-09-05",
+    "written_date": "5. September 1683",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23077,
+        "value": "spätere Abschrift",
+        "color": "purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [
+      {
+        "id": 1515,
+        "value": "lb-01293",
+        "order": "801.50000000000000000000"
+      }
+    ],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": []
+  },
+  "1517": {
+    "id": 1517,
+    "order": "803.00000000000000000000",
+    "lb_id": "lb-01295",
     "sender": [
       {
         "id": 1,
@@ -141643,6 +144380,934 @@
         "id": 23015,
         "value": "Original",
         "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": [
+      {
+        "id": "lb-01296",
+        "kind": [
+          {
+            "id": 23077,
+            "value": "spätere Abschrift",
+            "color": "purple"
+          }
+        ],
+        "relation_type": "Kopie von"
+      }
+    ]
+  },
+  "1518": {
+    "id": 1518,
+    "order": "805.00000000000000000000",
+    "lb_id": "lb-01296",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": null,
+    "not_after": null,
+    "written_date": "",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23077,
+        "value": "spätere Abschrift",
+        "color": "purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [
+      {
+        "id": 1517,
+        "value": "lb-01295",
+        "order": "803.00000000000000000000"
+      }
+    ],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": []
+  },
+  "1519": {
+    "id": 1519,
+    "order": "806.00000000000000000000",
+    "lb_id": "lb-01297",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1685-04-01",
+    "not_after": "1685-04-01",
+    "written_date": "1. April 1685",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Wienn",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": [
+      {
+        "id": "lb-01298",
+        "kind": [
+          {
+            "id": 23016,
+            "value": "zeitgenössische Abschrift",
+            "color": "dark-red"
+          }
+        ],
+        "relation_type": "Kopie von"
+      },
+      {
+        "id": "lb-01299",
+        "kind": [
+          {
+            "id": 23077,
+            "value": "spätere Abschrift",
+            "color": "purple"
+          }
+        ],
+        "relation_type": "Kopie von"
+      }
+    ]
+  },
+  "1520": {
+    "id": 1520,
+    "order": "807.00000000000000000000",
+    "lb_id": "lb-01298",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1685-04-01",
+    "not_after": "1685-04-01",
+    "written_date": "1. April 1685",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23016,
+        "value": "zeitgenössische Abschrift",
+        "color": "dark-red"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [
+      {
+        "id": 1519,
+        "value": "lb-01297",
+        "order": "806.00000000000000000000"
+      }
+    ],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": []
+  },
+  "1521": {
+    "id": 1521,
+    "order": "808.00000000000000000000",
+    "lb_id": "lb-01299",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1685-04-01",
+    "not_after": "1685-04-01",
+    "written_date": "1. April 1685",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23077,
+        "value": "spätere Abschrift",
+        "color": "purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [
+      {
+        "id": 1519,
+        "value": "lb-01297",
+        "order": "806.00000000000000000000"
+      }
+    ],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": []
+  },
+  "1522": {
+    "id": 1522,
+    "order": "809.00000000000000000000",
+    "lb_id": "lb-01300",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1685-05-12",
+    "not_after": "1685-05-12",
+    "written_date": "12. Mai 1685",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 144,
+        "order": "22.00000000000000000000",
+        "label": "Wiener Neustadt",
+        "lb_id": "lb-place-144",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Neystatt",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": [
+      {
+        "id": "lb-01301",
+        "kind": [
+          {
+            "id": 23016,
+            "value": "zeitgenössische Abschrift",
+            "color": "dark-red"
+          }
+        ],
+        "relation_type": "Kopie von"
+      },
+      {
+        "id": "lb-01302",
+        "kind": [
+          {
+            "id": 23077,
+            "value": "spätere Abschrift",
+            "color": "purple"
+          }
+        ],
+        "relation_type": "Kopie von"
+      }
+    ]
+  },
+  "1523": {
+    "id": 1523,
+    "order": "810.00000000000000000000",
+    "lb_id": "lb-01301",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1685-05-12",
+    "not_after": "1685-05-12",
+    "written_date": "12. Mai 1685",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23016,
+        "value": "zeitgenössische Abschrift",
+        "color": "dark-red"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [
+      {
+        "id": 1522,
+        "value": "lb-01300",
+        "order": "809.00000000000000000000"
+      }
+    ],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": []
+  },
+  "1524": {
+    "id": 1524,
+    "order": "811.00000000000000000000",
+    "lb_id": "lb-01302",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": "1685-05-12",
+    "not_after": "1685-05-12",
+    "written_date": "12. Mai 1685",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23077,
+        "value": "spätere Abschrift",
+        "color": "purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [
+      {
+        "id": 1522,
+        "value": "lb-01300",
+        "order": "809.00000000000000000000"
+      }
+    ],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "2",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "related_letters": []
+  },
+  "1525": {
+    "id": 1525,
+    "order": "812.00000000000000000000",
+    "lb_id": "",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Adolf Wratislaw von Sternberg",
+        "lb_id": "lb-person-38",
+        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Adolf Wratislaw von",
+        "last_name": "Sternberg",
+        "maiden_name": null
+      }
+    ],
+    "not_before": null,
+    "not_after": null,
+    "written_date": "",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "abbr": "ANM",
+        "label": "Archiv Národního muzea",
+        "lb_id": "lb-org-36",
+        "kind": {
+          "id": 23014,
+          "value": "archiv/library",
+          "color": "dark-cyan"
+        },
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 69,
+            "order": "11.00000000000000000000",
+            "label": "Prag",
+            "lb_id": "lb-place-69",
+            "geonames_url": "https://www.geonames.org/3067696/prague.html",
+            "latitude": "50.08804",
+            "longitude": "14.42076",
+            "gnd_url": "",
+            "endonym": "Praha"
+          }
+        ],
+        "has_license": "",
+        "translation": "Archiv des Nationalmuseums"
+      }
+    ],
+    "collection": "RA Sternberg-Manderscheid",
+    "signatur": "K. 197",
+    "kind": [
+      {
+        "id": 23077,
+        "value": "spätere Abschrift",
+        "color": "purple"
       }
     ],
     "main_language": {

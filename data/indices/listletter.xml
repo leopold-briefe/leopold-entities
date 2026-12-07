@@ -32667,6 +32667,865 @@
             <correspAction type="received">
                <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
             </correspAction>
+            <!--             <correspContext>
+               <ref target="#lb-01272" type="Kopie von">spätere Abschrift</ref>
+            </correspContext>
+ -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01272" n="Leopold I. an Adolf Wratislaw von Sternberg am 20. Juni 1672 (aus Wien)">
+            <noteGrp type="metadata">
+               <note type="not_before">1672-06-20</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">spätere Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="copy_of">lb-01271</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="hand">František Palacký</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
+               <date when="1672-06-20">20. Juni 1672</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01273" n="Leopold I. an Adolf Wratislaw von Sternberg am 9. April 1677 (aus Wien)">
+            <noteGrp type="metadata">
+               <note type="not_before">1677-04-09</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
+               <placeName type="written">Wienn</placeName>
+               <date when="1677-04-09">9. April 1677</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--             <correspContext>
+               <ref target="#lb-01274" type="Kopie von">spätere Abschrift</ref>
+               <ref target="#lb-01275" type="Kopie von">spätere Abschrift</ref>
+            </correspContext>
+ -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01274" n="Leopold I. an Adolf Wratislaw von Sternberg am 9. April 1677 (aus Wien)">
+            <noteGrp type="metadata">
+               <note type="not_before">1677-04-09</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">spätere Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="copy_of">lb-01273</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
+               <date when="1677-04-09">9. April 1677</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01275" n="Leopold I. an Adolf Wratislaw von Sternberg am 9. April 1677 (aus Wien)">
+            <noteGrp type="metadata">
+               <note type="not_before">1677-04-09</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">spätere Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="copy_of">lb-01273</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
+               <date when="1677-04-09">9. April 1677</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01276" n="Leopold I. an Adolf Wratislaw von Sternberg am 14. August 1678 (aus Wien)">
+            <noteGrp type="metadata">
+               <note type="not_before">1678-08-14</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
+               <placeName type="written">Wienn</placeName>
+               <date when="1678-08-14">14. August 1678</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--             <correspContext>
+               <ref target="#lb-01277" type="Kopie von">spätere Abschrift</ref>
+               <ref target="#lb-01278" type="Kopie von">spätere Abschrift</ref>
+            </correspContext>
+ -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01277" n="Leopold I. an Adolf Wratislaw von Sternberg am 14. August 1678 (aus Wien)">
+            <noteGrp type="metadata">
+               <note type="not_before">1678-08-14</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">spätere Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="copy_of">lb-01276</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
+               <date when="1678-08-14">14. August 1678</date>
+               <note type="date">irrtümlich: 1. August 1678</note>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01278" n="Leopold I. an Adolf Wratislaw von Sternberg am 14. August 1678 (aus Wien)">
+            <noteGrp type="metadata">
+               <note type="not_before">1678-08-14</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">spätere Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="copy_of">lb-01276</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
+               <date when="1678-08-14">14. August 1678</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01279" n="Leopold I. an Adolf Wratislaw von Sternberg am 4. Dezember 1678 (aus Wien)">
+            <noteGrp type="metadata">
+               <note type="not_before">1678-12-04</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
+               <placeName type="written">Wienn</placeName>
+               <date when="1678-12-04">4. Dezember 1678</date>
+               <note type="date">Datum unsicher: eventuell 14. Dezember</note>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01280" n="Leopold I. an Adolf Wratislaw von Sternberg am 4. Dezember 1678 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1678-12-04</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">spätere Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <date when="1678-12-04">4. Dezember 1678</date>
+               <note type="date">wohl irrtümlich: 14. Dezember 1678</note>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01281" n="Leopold I. an Adolf Wratislaw von Sternberg am 4. Dezember 1678 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1678-12-04</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">spätere Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <date when="1678-12-04">4. Dezember 1678</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01282" n="Leopold I. an Adolf Wratislaw von Sternberg am 16. Februar 1680 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1680-02-16</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <date when="1680-02-16">16. Februar 1680</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--             <correspContext>
+               <ref target="#lb-01283" type="Kopie von">spätere Abschrift</ref>
+            </correspContext>
+ -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01283" n="Leopold I. an Adolf Wratislaw von Sternberg am 16. Februar 1680 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1680-02-16</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">spätere Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="copy_of">lb-01282</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="hand">František Palacký</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <date when="1680-02-16">16. Februar 1680</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01284" n="Leopold I. an Adolf Wratislaw von Sternberg am 7. Juni 1680 (aus Pardubitz)">
+            <noteGrp type="metadata">
+               <note type="not_before">1680-06-07</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-163">Pardubitz</placeName>
+               <placeName type="written">Parduwiz</placeName>
+               <date when="1680-06-07">7. Juni 1680</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--             <correspContext>
+               <ref target="#lb-01285" type="Kopie von">spätere Abschrift</ref>
+            </correspContext>
+ -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01285" n="Leopold I. an Adolf Wratislaw von Sternberg am 7. Juni 1680 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1680-06-07</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">spätere Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="copy_of">lb-01284</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <date when="1680-06-07">7. Juni 1680</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01286" n="Leopold I. an Adolf Wratislaw von Sternberg am 21. August 1680 (aus Linz)">
+            <noteGrp type="metadata">
+               <note type="not_before">1680-08-21</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-2" ref="https://sws.geonames.org/2772400/">Linz</placeName>
+               <placeName type="written">Lintz</placeName>
+               <date when="1680-08-21">21. August 1680</date>
+               <note type="date">Datum unsicher</note>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--             <correspContext>
+               <ref target="#lb-01287" type="Kopie von">spätere Abschrift</ref>
+            </correspContext>
+ -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01287" n="Leopold I. an Adolf Wratislaw von Sternberg am 21. August 1680 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1680-08-21</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">spätere Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="copy_of">lb-01286</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <date when="1680-08-21">21. August 1680</date>
+               <note type="date">Datum unsicher</note>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01288" n="Leopold I. an Adolf Wratislaw von Sternberg am 28. Oktober 1682 (aus Wien)">
+            <noteGrp type="metadata">
+               <note type="not_before">1682-10-28</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
+               <placeName type="written">Wienn</placeName>
+               <date when="1682-10-28">28. Oktober 1682</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--             <correspContext>
+               <ref target="#lb-01289" type="Kopie von">spätere Abschrift</ref>
+            </correspContext>
+ -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01289" n="Leopold I. an Adolf Wratislaw von Sternberg am 28. Oktober 1682 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1682-10-28</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">spätere Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="copy_of">lb-01288</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <date when="1682-10-28">28. Oktober 1682</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01290" n="Leopold I. an Adolf Wratislaw von Sternberg am 1. März 1685 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1685-03-01</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <date when="1685-03-01">1. März 1685</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--             <correspContext>
+               <ref target="#lb-01291" type="Kopie von">zeitgenössische Abschrift</ref>
+               <ref target="#lb-01292" type="Kopie von">spätere Abschrift</ref>
+            </correspContext>
+ -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01291" n="Leopold I. an Adolf Wratislaw von Sternberg am 1. März 1685 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1685-03-01</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">zeitgenössische Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="copy_of">lb-01290</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <date when="1685-03-01">1. März 1685</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01292" n="Leopold I. an Adolf Wratislaw von Sternberg am 1. März 1685 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1685-03-01</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">spätere Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="copy_of">lb-01290</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <date when="1685-03-01">1. März 1685</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01293" n="Leopold I. an Adolf Wratislaw von Sternberg am 5. September 1683 (aus Linz)">
+            <noteGrp type="metadata">
+               <note type="not_before">1683-09-05</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-2" ref="https://sws.geonames.org/2772400/">Linz</placeName>
+               <placeName type="written">Lintz</placeName>
+               <date when="1683-09-05">5. September 1683</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--             <correspContext>
+               <ref target="#lb-01294" type="Kopie von">spätere Abschrift</ref>
+            </correspContext>
+ -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01294" n="Leopold I. an Adolf Wratislaw von Sternberg am 5. September 1683 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1683-09-05</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">spätere Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="copy_of">lb-01293</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <date when="1683-09-05">5. September 1683</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01295" n="Leopold I. an Adolf Wratislaw von Sternberg am Unbekannt (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--             <correspContext>
+               <ref target="#lb-01296" type="Kopie von">spätere Abschrift</ref>
+            </correspContext>
+ -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01296" n="Leopold I. an Adolf Wratislaw von Sternberg am Unbekannt (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">spätere Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="copy_of">lb-01295</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01297" n="Leopold I. an Adolf Wratislaw von Sternberg am 1. April 1685 (aus Wien)">
+            <noteGrp type="metadata">
+               <note type="not_before">1685-04-01</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
+               <placeName type="written">Wienn</placeName>
+               <date when="1685-04-01">1. April 1685</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--             <correspContext>
+               <ref target="#lb-01298" type="Kopie von">zeitgenössische Abschrift</ref>
+               <ref target="#lb-01299" type="Kopie von">spätere Abschrift</ref>
+            </correspContext>
+ -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01298" n="Leopold I. an Adolf Wratislaw von Sternberg am 1. April 1685 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1685-04-01</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">zeitgenössische Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="copy_of">lb-01297</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <date when="1685-04-01">1. April 1685</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01299" n="Leopold I. an Adolf Wratislaw von Sternberg am 1. April 1685 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1685-04-01</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">spätere Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="copy_of">lb-01297</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <date when="1685-04-01">1. April 1685</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01300" n="Leopold I. an Adolf Wratislaw von Sternberg am 12. Mai 1685 (aus Wiener Neustadt)">
+            <noteGrp type="metadata">
+               <note type="not_before">1685-05-12</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-144">Wiener Neustadt</placeName>
+               <placeName type="written">Neystatt</placeName>
+               <date when="1685-05-12">12. Mai 1685</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--             <correspContext>
+               <ref target="#lb-01301" type="Kopie von">zeitgenössische Abschrift</ref>
+               <ref target="#lb-01302" type="Kopie von">spätere Abschrift</ref>
+            </correspContext>
+ -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01301" n="Leopold I. an Adolf Wratislaw von Sternberg am 12. Mai 1685 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1685-05-12</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">zeitgenössische Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="copy_of">lb-01300</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <date when="1685-05-12">12. Mai 1685</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-01302" n="Leopold I. an Adolf Wratislaw von Sternberg am 12. Mai 1685 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1685-05-12</note>
+               <note type="archiv">Archiv Národního muzea</note>
+               <note type="collection">RA Sternberg-Manderscheid</note>
+               <note type="signatur">K. 197</note>
+               <note type="kind">spätere Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="copy_of">lb-01300</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="volume">2</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="archiv_abbr">ANM</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <date when="1685-05-12">12. Mai 1685</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+            </correspAction>
             <!--  -->
          </correspDesc>
       </profileDesc>
