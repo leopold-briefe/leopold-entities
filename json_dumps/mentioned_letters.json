@@ -111072,11 +111072,23 @@
   "4113": {
     "id": 4113,
     "order": "3788.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-01-06",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111088,11 +111100,23 @@
   "4114": {
     "id": 4114,
     "order": "3789.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-01-06",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111104,11 +111128,23 @@
   "4115": {
     "id": 4115,
     "order": "3790.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-01-06",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111120,11 +111156,23 @@
   "4116": {
     "id": 4116,
     "order": "3791.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-01-06",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "label": "München",
+        "lb_id": "lb-place-36",
+        "geonames_url": "https://www.geonames.org/2867714/munich.html",
+        "latitude": "48.13743",
+        "longitude": "11.57549",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111136,11 +111184,23 @@
   "4117": {
     "id": 4117,
     "order": "3792.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-01-13",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111152,11 +111212,23 @@
   "4118": {
     "id": 4118,
     "order": "3793.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-01-13",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111168,11 +111240,23 @@
   "4119": {
     "id": 4119,
     "order": "3794.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-01-17",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111184,11 +111268,23 @@
   "4120": {
     "id": 4120,
     "order": "3795.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-01-20",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111200,11 +111296,23 @@
   "4121": {
     "id": 4121,
     "order": "3796.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-01-20",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111216,11 +111324,23 @@
   "4122": {
     "id": 4122,
     "order": "3797.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-01-20",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 179,
+        "order": "57.00000000000000000000",
+        "label": "Köln",
+        "lb_id": "lb-place-179",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111232,11 +111352,23 @@
   "4123": {
     "id": 4123,
     "order": "3798.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-01-23",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 37,
+        "order": "5.00000000000000000000",
+        "label": "Mantua",
+        "lb_id": "lb-place-37",
+        "geonames_url": "https://www.geonames.org/3174051/mantua.html",
+        "latitude": "45.16031",
+        "longitude": "10.79784",
+        "gnd_url": "",
+        "endonym": "Mantova"
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111248,11 +111380,23 @@
   "4124": {
     "id": 4124,
     "order": "3799.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-01-23",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111264,11 +111408,23 @@
   "4125": {
     "id": 4125,
     "order": "3800.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-01-27",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111280,11 +111436,23 @@
   "4126": {
     "id": 4126,
     "order": "3801.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-01-27",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111296,11 +111464,23 @@
   "4127": {
     "id": 4127,
     "order": "3802.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-01-30",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111312,11 +111492,23 @@
   "4128": {
     "id": 4128,
     "order": "3803.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-03",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111328,11 +111520,23 @@
   "4129": {
     "id": 4129,
     "order": "3804.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-03",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111344,11 +111548,23 @@
   "4130": {
     "id": 4130,
     "order": "3805.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-03",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111360,11 +111576,23 @@
   "4131": {
     "id": 4131,
     "order": "3806.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-06",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 142,
+        "order": "20.00000000000000000000",
+        "label": "Sachsen",
+        "lb_id": "lb-place-142",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111376,11 +111604,23 @@
   "4132": {
     "id": 4132,
     "order": "3807.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-06",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 142,
+        "order": "20.00000000000000000000",
+        "label": "Sachsen",
+        "lb_id": "lb-place-142",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111392,11 +111632,23 @@
   "4133": {
     "id": 4133,
     "order": "3808.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-06",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 37,
+        "order": "5.00000000000000000000",
+        "label": "Mantua",
+        "lb_id": "lb-place-37",
+        "geonames_url": "https://www.geonames.org/3174051/mantua.html",
+        "latitude": "45.16031",
+        "longitude": "10.79784",
+        "gnd_url": "",
+        "endonym": "Mantova"
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111408,11 +111660,23 @@
   "4134": {
     "id": 4134,
     "order": "3809.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-06",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111424,11 +111688,23 @@
   "4135": {
     "id": 4135,
     "order": "3810.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-07",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111440,11 +111716,29 @@
   "4136": {
     "id": 4136,
     "order": "3811.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-09",
     "not_after": null,
     "addressee_stated": [],
-    "courier": [],
-    "destination": [],
+    "courier": [
+      {
+        "id": 286,
+        "value": "Du Chateau",
+        "order": "60.00000000000000000000"
+      }
+    ],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111456,11 +111750,29 @@
   "4137": {
     "id": 4137,
     "order": "3812.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-09",
     "not_after": null,
     "addressee_stated": [],
-    "courier": [],
-    "destination": [],
+    "courier": [
+      {
+        "id": 286,
+        "value": "Du Chateau",
+        "order": "60.00000000000000000000"
+      }
+    ],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111472,11 +111784,23 @@
   "4138": {
     "id": 4138,
     "order": "3813.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-09",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111488,11 +111812,23 @@
   "4139": {
     "id": 4139,
     "order": "3814.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-09",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111504,11 +111840,23 @@
   "4140": {
     "id": 4140,
     "order": "3815.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-09",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Bayern",
+        "lb_id": "lb-place-38",
+        "geonames_url": "https://www.geonames.org/2951839/bavaria.html",
+        "latitude": "49.00000",
+        "longitude": "11.50000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111520,11 +111868,23 @@
   "4141": {
     "id": 4141,
     "order": "3816.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-09",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Bayern",
+        "lb_id": "lb-place-38",
+        "geonames_url": "https://www.geonames.org/2951839/bavaria.html",
+        "latitude": "49.00000",
+        "longitude": "11.50000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111536,11 +111896,23 @@
   "4142": {
     "id": 4142,
     "order": "3817.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-10",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 41,
+        "order": "9.00000000000000000000",
+        "label": "Frankreich",
+        "lb_id": "lb-place-41",
+        "geonames_url": "https://www.geonames.org/3017382/republic-of-france.html",
+        "latitude": "46.00000",
+        "longitude": "2.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111552,11 +111924,23 @@
   "4143": {
     "id": 4143,
     "order": "3818.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-10",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 41,
+        "order": "9.00000000000000000000",
+        "label": "Frankreich",
+        "lb_id": "lb-place-41",
+        "geonames_url": "https://www.geonames.org/3017382/republic-of-france.html",
+        "latitude": "46.00000",
+        "longitude": "2.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111568,11 +111952,23 @@
   "4144": {
     "id": 4144,
     "order": "3819.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-10",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111584,11 +111980,23 @@
   "4145": {
     "id": 4145,
     "order": "3820.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-10",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111600,11 +112008,23 @@
   "4146": {
     "id": 4146,
     "order": "3821.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-10",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111616,11 +112036,23 @@
   "4147": {
     "id": 4147,
     "order": "3822.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-10",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111632,11 +112064,23 @@
   "4148": {
     "id": 4148,
     "order": "3823.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-10",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111648,11 +112092,23 @@
   "4149": {
     "id": 4149,
     "order": "3824.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-10",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111664,11 +112120,23 @@
   "4150": {
     "id": 4150,
     "order": "3825.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-10",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111680,11 +112148,23 @@
   "4151": {
     "id": 4151,
     "order": "3826.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-17",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111696,11 +112176,23 @@
   "4152": {
     "id": 4152,
     "order": "3827.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-17",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111712,11 +112204,23 @@
   "4153": {
     "id": 4153,
     "order": "3828.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-24",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111728,11 +112232,23 @@
   "4154": {
     "id": 4154,
     "order": "3829.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-24",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111744,11 +112260,23 @@
   "4155": {
     "id": 4155,
     "order": "3830.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-24",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111760,11 +112288,23 @@
   "4156": {
     "id": 4156,
     "order": "3831.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-02-24",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Bayern",
+        "lb_id": "lb-place-38",
+        "geonames_url": "https://www.geonames.org/2951839/bavaria.html",
+        "latitude": "49.00000",
+        "longitude": "11.50000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111776,11 +112316,23 @@
   "4157": {
     "id": 4157,
     "order": "3832.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-03-02",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 41,
+        "order": "9.00000000000000000000",
+        "label": "Frankreich",
+        "lb_id": "lb-place-41",
+        "geonames_url": "https://www.geonames.org/3017382/republic-of-france.html",
+        "latitude": "46.00000",
+        "longitude": "2.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111792,11 +112344,23 @@
   "4158": {
     "id": 4158,
     "order": "3833.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-03-02",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 41,
+        "order": "9.00000000000000000000",
+        "label": "Frankreich",
+        "lb_id": "lb-place-41",
+        "geonames_url": "https://www.geonames.org/3017382/republic-of-france.html",
+        "latitude": "46.00000",
+        "longitude": "2.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111808,11 +112372,23 @@
   "4159": {
     "id": 4159,
     "order": "3834.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-03-02",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111824,11 +112400,23 @@
   "4160": {
     "id": 4160,
     "order": "3835.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-03-02",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111840,11 +112428,23 @@
   "4161": {
     "id": 4161,
     "order": "3836.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-03-09",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111856,11 +112456,23 @@
   "4162": {
     "id": 4162,
     "order": "3837.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-03-09",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111872,11 +112484,23 @@
   "4163": {
     "id": 4163,
     "order": "3838.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-03-16",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111888,11 +112512,23 @@
   "4164": {
     "id": 4164,
     "order": "3839.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-03-19",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111904,11 +112540,23 @@
   "4165": {
     "id": 4165,
     "order": "3840.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-03-19",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 37,
+        "order": "5.00000000000000000000",
+        "label": "Mantua",
+        "lb_id": "lb-place-37",
+        "geonames_url": "https://www.geonames.org/3174051/mantua.html",
+        "latitude": "45.16031",
+        "longitude": "10.79784",
+        "gnd_url": "",
+        "endonym": "Mantova"
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111920,9 +112568,26 @@
   "4166": {
     "id": 4166,
     "order": "3841.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-03-19",
     "not_after": null,
-    "addressee_stated": [],
+    "addressee_stated": [
+      {
+        "id": 287,
+        "order": "61.00000000000000000000",
+        "label": "Pater Urbano",
+        "lb_id": "lb-person-287",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "",
+        "last_name": "",
+        "maiden_name": ""
+      }
+    ],
     "courier": [],
     "destination": [],
     "dictated_letter": false,
@@ -111936,11 +112601,23 @@
   "4167": {
     "id": 4167,
     "order": "3842.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-03-22",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111952,11 +112629,23 @@
   "4168": {
     "id": 4168,
     "order": "3843.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-03-22",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111968,11 +112657,23 @@
   "4169": {
     "id": 4169,
     "order": "3844.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-03-23",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -111984,11 +112685,23 @@
   "4170": {
     "id": 4170,
     "order": "3845.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-03-23",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112000,11 +112713,23 @@
   "4171": {
     "id": 4171,
     "order": "3846.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-03-23",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112016,11 +112741,23 @@
   "4172": {
     "id": 4172,
     "order": "3847.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-04-03",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112032,11 +112769,23 @@
   "4173": {
     "id": 4173,
     "order": "3848.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-04-03",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112048,11 +112797,23 @@
   "4174": {
     "id": 4174,
     "order": "3849.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-04-06",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112064,11 +112825,23 @@
   "4175": {
     "id": 4175,
     "order": "3850.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-04-06",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112080,11 +112853,23 @@
   "4176": {
     "id": 4176,
     "order": "3851.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-04-06",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 41,
+        "order": "9.00000000000000000000",
+        "label": "Frankreich",
+        "lb_id": "lb-place-41",
+        "geonames_url": "https://www.geonames.org/3017382/republic-of-france.html",
+        "latitude": "46.00000",
+        "longitude": "2.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112096,11 +112881,23 @@
   "4177": {
     "id": 4177,
     "order": "3852.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-04-09",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112112,11 +112909,23 @@
   "4178": {
     "id": 4178,
     "order": "3853.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-04-09",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112128,11 +112937,23 @@
   "4179": {
     "id": 4179,
     "order": "3854.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-04-13",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112144,11 +112965,23 @@
   "4180": {
     "id": 4180,
     "order": "3855.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-04-13",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112160,11 +112993,23 @@
   "4181": {
     "id": 4181,
     "order": "3856.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-04-13",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112176,11 +113021,23 @@
   "4182": {
     "id": 4182,
     "order": "3857.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-04-20",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112192,11 +113049,23 @@
   "4183": {
     "id": 4183,
     "order": "3858.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-04-20",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112208,11 +113077,23 @@
   "4184": {
     "id": 4184,
     "order": "3859.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-04-20",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112224,11 +113105,23 @@
   "4185": {
     "id": 4185,
     "order": "3860.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-04-24",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112240,11 +113133,23 @@
   "4186": {
     "id": 4186,
     "order": "3861.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-04-27",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112256,11 +113161,23 @@
   "4187": {
     "id": 4187,
     "order": "3862.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-04-27",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112272,11 +113189,23 @@
   "4188": {
     "id": 4188,
     "order": "3863.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-04-27",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112288,11 +113217,23 @@
   "4189": {
     "id": 4189,
     "order": "3864.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-05-04",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112304,11 +113245,23 @@
   "4190": {
     "id": 4190,
     "order": "3865.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-05-04",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112320,11 +113273,23 @@
   "4191": {
     "id": 4191,
     "order": "3866.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-05-09",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112336,11 +113301,23 @@
   "4192": {
     "id": 4192,
     "order": "3867.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-05-09",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112352,11 +113329,23 @@
   "4193": {
     "id": 4193,
     "order": "3868.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-05-11",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112368,11 +113357,23 @@
   "4194": {
     "id": 4194,
     "order": "3869.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-05-14",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112384,11 +113385,23 @@
   "4195": {
     "id": 4195,
     "order": "3870.00000000000000000000",
-    "not_before": null,
+    "not_before": "1672-05-16",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
-    "destination": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -112400,6 +113413,3602 @@
   "4196": {
     "id": 4196,
     "order": "3871.00000000000000000000",
+    "not_before": "1672-05-16",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4196",
+    "addressee_worked_out_source": []
+  },
+  "4198": {
+    "id": 4198,
+    "order": "3872.00000000000000000000",
+    "not_before": "1672-05-18",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4198",
+    "addressee_worked_out_source": []
+  },
+  "4199": {
+    "id": 4199,
+    "order": "3873.00000000000000000000",
+    "not_before": "1672-05-18",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4199",
+    "addressee_worked_out_source": []
+  },
+  "4200": {
+    "id": 4200,
+    "order": "3874.00000000000000000000",
+    "not_before": "1672-05-25",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4200",
+    "addressee_worked_out_source": []
+  },
+  "4201": {
+    "id": 4201,
+    "order": "3875.00000000000000000000",
+    "not_before": "1672-05-28",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4201",
+    "addressee_worked_out_source": []
+  },
+  "4202": {
+    "id": 4202,
+    "order": "3876.00000000000000000000",
+    "not_before": "1672-05-28",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4202",
+    "addressee_worked_out_source": []
+  },
+  "4203": {
+    "id": 4203,
+    "order": "3877.00000000000000000000",
+    "not_before": "1672-06-01",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4203",
+    "addressee_worked_out_source": []
+  },
+  "4204": {
+    "id": 4204,
+    "order": "3878.00000000000000000000",
+    "not_before": "1672-06-01",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4204",
+    "addressee_worked_out_source": []
+  },
+  "4205": {
+    "id": 4205,
+    "order": "3879.00000000000000000000",
+    "not_before": "1672-06-15",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4205",
+    "addressee_worked_out_source": []
+  },
+  "4206": {
+    "id": 4206,
+    "order": "3880.00000000000000000000",
+    "not_before": "1672-06-15",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4206",
+    "addressee_worked_out_source": []
+  },
+  "4207": {
+    "id": 4207,
+    "order": "3881.00000000000000000000",
+    "not_before": "1672-06-15",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4207",
+    "addressee_worked_out_source": []
+  },
+  "4208": {
+    "id": 4208,
+    "order": "3882.00000000000000000000",
+    "not_before": "1672-06-15",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4208",
+    "addressee_worked_out_source": []
+  },
+  "4209": {
+    "id": 4209,
+    "order": "3883.00000000000000000000",
+    "not_before": "1672-06-16",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4209",
+    "addressee_worked_out_source": []
+  },
+  "4210": {
+    "id": 4210,
+    "order": "3884.00000000000000000000",
+    "not_before": "1672-06-16",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4210",
+    "addressee_worked_out_source": []
+  },
+  "4211": {
+    "id": 4211,
+    "order": "3885.00000000000000000000",
+    "not_before": "1672-06-18",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4211",
+    "addressee_worked_out_source": []
+  },
+  "4212": {
+    "id": 4212,
+    "order": "3886.00000000000000000000",
+    "not_before": "1672-06-18",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4212",
+    "addressee_worked_out_source": []
+  },
+  "4213": {
+    "id": 4213,
+    "order": "3887.00000000000000000000",
+    "not_before": "1672-06-19",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4213",
+    "addressee_worked_out_source": []
+  },
+  "4214": {
+    "id": 4214,
+    "order": "3888.00000000000000000000",
+    "not_before": "1672-06-29",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4214",
+    "addressee_worked_out_source": []
+  },
+  "4215": {
+    "id": 4215,
+    "order": "3889.00000000000000000000",
+    "not_before": "1672-06-29",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4215",
+    "addressee_worked_out_source": []
+  },
+  "4216": {
+    "id": 4216,
+    "order": "3890.00000000000000000000",
+    "not_before": "1672-07-05",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4216",
+    "addressee_worked_out_source": []
+  },
+  "4218": {
+    "id": 4218,
+    "order": "3892.00000000000000000000",
+    "not_before": "1672-07-05",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4218",
+    "addressee_worked_out_source": []
+  },
+  "4219": {
+    "id": 4219,
+    "order": "3893.00000000000000000000",
+    "not_before": "1672-07-05",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4219",
+    "addressee_worked_out_source": []
+  },
+  "4220": {
+    "id": 4220,
+    "order": "3894.00000000000000000000",
+    "not_before": "1672-07-13",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4220",
+    "addressee_worked_out_source": []
+  },
+  "4221": {
+    "id": 4221,
+    "order": "3895.00000000000000000000",
+    "not_before": "1672-07-16",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4221",
+    "addressee_worked_out_source": []
+  },
+  "4222": {
+    "id": 4222,
+    "order": "3896.00000000000000000000",
+    "not_before": "1672-07-16",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4222",
+    "addressee_worked_out_source": []
+  },
+  "4223": {
+    "id": 4223,
+    "order": "3897.00000000000000000000",
+    "not_before": "1672-07-18",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4223",
+    "addressee_worked_out_source": []
+  },
+  "4224": {
+    "id": 4224,
+    "order": "3898.00000000000000000000",
+    "not_before": "1672-07-18",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4224",
+    "addressee_worked_out_source": []
+  },
+  "4225": {
+    "id": 4225,
+    "order": "3899.00000000000000000000",
+    "not_before": "1672-07-20",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4225",
+    "addressee_worked_out_source": []
+  },
+  "4226": {
+    "id": 4226,
+    "order": "3900.00000000000000000000",
+    "not_before": "1672-07-20",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Bayern",
+        "lb_id": "lb-place-38",
+        "geonames_url": "https://www.geonames.org/2951839/bavaria.html",
+        "latitude": "49.00000",
+        "longitude": "11.50000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4226",
+    "addressee_worked_out_source": []
+  },
+  "4227": {
+    "id": 4227,
+    "order": "3901.00000000000000000000",
+    "not_before": "1672-07-27",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4227",
+    "addressee_worked_out_source": []
+  },
+  "4228": {
+    "id": 4228,
+    "order": "3902.00000000000000000000",
+    "not_before": "1672-07-27",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4228",
+    "addressee_worked_out_source": []
+  },
+  "4229": {
+    "id": 4229,
+    "order": "3903.00000000000000000000",
+    "not_before": "1672-08-10",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4229",
+    "addressee_worked_out_source": []
+  },
+  "4230": {
+    "id": 4230,
+    "order": "3904.00000000000000000000",
+    "not_before": "1672-08-10",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4230",
+    "addressee_worked_out_source": []
+  },
+  "4231": {
+    "id": 4231,
+    "order": "3905.00000000000000000000",
+    "not_before": "1672-08-12",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4231",
+    "addressee_worked_out_source": []
+  },
+  "4232": {
+    "id": 4232,
+    "order": "3906.00000000000000000000",
+    "not_before": "1672-08-12",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4232",
+    "addressee_worked_out_source": []
+  },
+  "4233": {
+    "id": 4233,
+    "order": "3907.00000000000000000000",
+    "not_before": "1672-08-12",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4233",
+    "addressee_worked_out_source": []
+  },
+  "4234": {
+    "id": 4234,
+    "order": "3908.00000000000000000000",
+    "not_before": "1672-08-12",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 142,
+        "order": "20.00000000000000000000",
+        "label": "Sachsen",
+        "lb_id": "lb-place-142",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4234",
+    "addressee_worked_out_source": []
+  },
+  "4235": {
+    "id": 4235,
+    "order": "3909.00000000000000000000",
+    "not_before": "1672-08-12",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 142,
+        "order": "20.00000000000000000000",
+        "label": "Sachsen",
+        "lb_id": "lb-place-142",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4235",
+    "addressee_worked_out_source": []
+  },
+  "4236": {
+    "id": 4236,
+    "order": "3910.00000000000000000000",
+    "not_before": "1672-08-17",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4236",
+    "addressee_worked_out_source": []
+  },
+  "4237": {
+    "id": 4237,
+    "order": "3911.00000000000000000000",
+    "not_before": "1672-08-17",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4237",
+    "addressee_worked_out_source": []
+  },
+  "4238": {
+    "id": 4238,
+    "order": "3912.00000000000000000000",
+    "not_before": "1672-08-17",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4238",
+    "addressee_worked_out_source": []
+  },
+  "4239": {
+    "id": 4239,
+    "order": "3913.00000000000000000000",
+    "not_before": "1672-08-24",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4239",
+    "addressee_worked_out_source": []
+  },
+  "4240": {
+    "id": 4240,
+    "order": "3914.00000000000000000000",
+    "not_before": "1672-08-24",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4240",
+    "addressee_worked_out_source": []
+  },
+  "4241": {
+    "id": 4241,
+    "order": "3915.00000000000000000000",
+    "not_before": "1672-08-28",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4241",
+    "addressee_worked_out_source": []
+  },
+  "4242": {
+    "id": 4242,
+    "order": "3916.00000000000000000000",
+    "not_before": "1672-08-28",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4242",
+    "addressee_worked_out_source": []
+  },
+  "4243": {
+    "id": 4243,
+    "order": "3917.00000000000000000000",
+    "not_before": "1672-08-28",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4243",
+    "addressee_worked_out_source": []
+  },
+  "4244": {
+    "id": 4244,
+    "order": "3918.00000000000000000000",
+    "not_before": "1672-08-28",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4244",
+    "addressee_worked_out_source": []
+  },
+  "4245": {
+    "id": 4245,
+    "order": "3919.00000000000000000000",
+    "not_before": "1672-08-31",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4245",
+    "addressee_worked_out_source": []
+  },
+  "4246": {
+    "id": 4246,
+    "order": "3920.00000000000000000000",
+    "not_before": "1672-08-31",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4246",
+    "addressee_worked_out_source": []
+  },
+  "4247": {
+    "id": 4247,
+    "order": "3921.00000000000000000000",
+    "not_before": "1672-09-05",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 41,
+        "order": "9.00000000000000000000",
+        "label": "Frankreich",
+        "lb_id": "lb-place-41",
+        "geonames_url": "https://www.geonames.org/3017382/republic-of-france.html",
+        "latitude": "46.00000",
+        "longitude": "2.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4247",
+    "addressee_worked_out_source": []
+  },
+  "4248": {
+    "id": 4248,
+    "order": "3922.00000000000000000000",
+    "not_before": "1672-09-07",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4248",
+    "addressee_worked_out_source": []
+  },
+  "4249": {
+    "id": 4249,
+    "order": "3923.00000000000000000000",
+    "not_before": "1672-09-07",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4249",
+    "addressee_worked_out_source": []
+  },
+  "4250": {
+    "id": 4250,
+    "order": "3924.00000000000000000000",
+    "not_before": "1672-09-11",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 142,
+        "order": "20.00000000000000000000",
+        "label": "Sachsen",
+        "lb_id": "lb-place-142",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4250",
+    "addressee_worked_out_source": []
+  },
+  "4251": {
+    "id": 4251,
+    "order": "3925.00000000000000000000",
+    "not_before": "1672-09-14",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4251",
+    "addressee_worked_out_source": []
+  },
+  "4252": {
+    "id": 4252,
+    "order": "3926.00000000000000000000",
+    "not_before": "1672-09-14",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 160,
+        "order": "38.00000000000000000000",
+        "label": "Innsbruck",
+        "lb_id": "lb-place-160",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4252",
+    "addressee_worked_out_source": []
+  },
+  "4253": {
+    "id": 4253,
+    "order": "3927.00000000000000000000",
+    "not_before": "1672-09-21",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4253",
+    "addressee_worked_out_source": []
+  },
+  "4254": {
+    "id": 4254,
+    "order": "3928.00000000000000000000",
+    "not_before": "1672-09-21",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4254",
+    "addressee_worked_out_source": []
+  },
+  "4255": {
+    "id": 4255,
+    "order": "3929.00000000000000000000",
+    "not_before": "1672-09-25",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4255",
+    "addressee_worked_out_source": []
+  },
+  "4256": {
+    "id": 4256,
+    "order": "3930.00000000000000000000",
+    "not_before": "1672-09-25",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4256",
+    "addressee_worked_out_source": []
+  },
+  "4257": {
+    "id": 4257,
+    "order": "3931.00000000000000000000",
+    "not_before": "1672-09-25",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4257",
+    "addressee_worked_out_source": []
+  },
+  "4332": {
+    "id": 4332,
+    "order": "3931.50000000000000000000",
+    "not_before": "1672-09-25",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4332",
+    "addressee_worked_out_source": []
+  },
+  "4258": {
+    "id": 4258,
+    "order": "3932.00000000000000000000",
+    "not_before": "1672-09-28",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4258",
+    "addressee_worked_out_source": []
+  },
+  "4259": {
+    "id": 4259,
+    "order": "3933.00000000000000000000",
+    "not_before": "1672-09-28",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 275,
+        "order": "88.00000000000000000000",
+        "label": "Böhmen",
+        "lb_id": "lb-place-275",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4259",
+    "addressee_worked_out_source": []
+  },
+  "4260": {
+    "id": 4260,
+    "order": "3934.00000000000000000000",
+    "not_before": "1672-10-02",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4260",
+    "addressee_worked_out_source": []
+  },
+  "4261": {
+    "id": 4261,
+    "order": "3935.00000000000000000000",
+    "not_before": "1672-10-02",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4261",
+    "addressee_worked_out_source": []
+  },
+  "4262": {
+    "id": 4262,
+    "order": "3936.00000000000000000000",
+    "not_before": "1672-10-05",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4262",
+    "addressee_worked_out_source": []
+  },
+  "4263": {
+    "id": 4263,
+    "order": "3937.00000000000000000000",
+    "not_before": "1672-10-05",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4263",
+    "addressee_worked_out_source": []
+  },
+  "4264": {
+    "id": 4264,
+    "order": "3938.00000000000000000000",
+    "not_before": "1672-10-12",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4264",
+    "addressee_worked_out_source": []
+  },
+  "4265": {
+    "id": 4265,
+    "order": "3939.00000000000000000000",
+    "not_before": "1672-10-15",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4265",
+    "addressee_worked_out_source": []
+  },
+  "4266": {
+    "id": 4266,
+    "order": "3940.00000000000000000000",
+    "not_before": "1672-10-15",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4266",
+    "addressee_worked_out_source": []
+  },
+  "4267": {
+    "id": 4267,
+    "order": "3941.00000000000000000000",
+    "not_before": "1672-10-19",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4267",
+    "addressee_worked_out_source": []
+  },
+  "4268": {
+    "id": 4268,
+    "order": "3942.00000000000000000000",
+    "not_before": "1672-10-19",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4268",
+    "addressee_worked_out_source": []
+  },
+  "4269": {
+    "id": 4269,
+    "order": "3943.00000000000000000000",
+    "not_before": "1672-10-23",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 228,
+        "order": "75.00000000000000000000",
+        "label": "Rom",
+        "lb_id": "lb-place-228",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4269",
+    "addressee_worked_out_source": []
+  },
+  "4270": {
+    "id": 4270,
+    "order": "3944.00000000000000000000",
+    "not_before": "1672-10-23",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Bayern",
+        "lb_id": "lb-place-38",
+        "geonames_url": "https://www.geonames.org/2951839/bavaria.html",
+        "latitude": "49.00000",
+        "longitude": "11.50000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4270",
+    "addressee_worked_out_source": []
+  },
+  "4271": {
+    "id": 4271,
+    "order": "3945.00000000000000000000",
+    "not_before": "1672-10-24",
+    "not_after": null,
+    "addressee_stated": [
+      {
+        "id": 79,
+        "order": "14.00000000000000000000",
+        "label": "Raimondo Montecuccoli",
+        "lb_id": "lb-person-79",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [
+          {
+            "id": 2816,
+            "value": "1666-05-26",
+            "order": "2570.00000000000000000000"
+          },
+          {
+            "id": 2817,
+            "value": "1666-05-26",
+            "order": "2571.00000000000000000000"
+          },
+          {
+            "id": 2823,
+            "value": "1666-05-27",
+            "order": "2577.00000000000000000000"
+          }
+        ],
+        "first_name": "Raimondo",
+        "last_name": "Montecuccoli",
+        "maiden_name": ""
+      }
+    ],
+    "courier": [],
+    "destination": [],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4271",
+    "addressee_worked_out_source": []
+  },
+  "4272": {
+    "id": 4272,
+    "order": "3946.00000000000000000000",
+    "not_before": "1672-10-26",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4272",
+    "addressee_worked_out_source": []
+  },
+  "4273": {
+    "id": 4273,
+    "order": "3947.00000000000000000000",
+    "not_before": "1672-10-26",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4273",
+    "addressee_worked_out_source": []
+  },
+  "4274": {
+    "id": 4274,
+    "order": "3948.00000000000000000000",
+    "not_before": "1672-10-26",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4274",
+    "addressee_worked_out_source": []
+  },
+  "4275": {
+    "id": 4275,
+    "order": "3949.00000000000000000000",
+    "not_before": "1672-10-26",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4275",
+    "addressee_worked_out_source": []
+  },
+  "4276": {
+    "id": 4276,
+    "order": "3950.00000000000000000000",
+    "not_before": "1672-10-26",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4276",
+    "addressee_worked_out_source": []
+  },
+  "4277": {
+    "id": 4277,
+    "order": "3951.00000000000000000000",
+    "not_before": "1672-10-26",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 36,
+        "order": "4.00000000000000000000",
+        "label": "München",
+        "lb_id": "lb-place-36",
+        "geonames_url": "https://www.geonames.org/2867714/munich.html",
+        "latitude": "48.13743",
+        "longitude": "11.57549",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4277",
+    "addressee_worked_out_source": []
+  },
+  "4278": {
+    "id": 4278,
+    "order": "3952.00000000000000000000",
+    "not_before": "1672-10-30",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4278",
+    "addressee_worked_out_source": []
+  },
+  "4279": {
+    "id": 4279,
+    "order": "3953.00000000000000000000",
+    "not_before": "1672-11-02",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4279",
+    "addressee_worked_out_source": []
+  },
+  "4280": {
+    "id": 4280,
+    "order": "3954.00000000000000000000",
+    "not_before": "1672-11-02",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4280",
+    "addressee_worked_out_source": []
+  },
+  "4281": {
+    "id": 4281,
+    "order": "3955.00000000000000000000",
+    "not_before": "1672-11-09",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4281",
+    "addressee_worked_out_source": []
+  },
+  "4282": {
+    "id": 4282,
+    "order": "3956.00000000000000000000",
+    "not_before": "1672-11-09",
+    "not_after": null,
+    "addressee_stated": [
+      {
+        "id": 79,
+        "order": "14.00000000000000000000",
+        "label": "Raimondo Montecuccoli",
+        "lb_id": "lb-person-79",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [
+          {
+            "id": 2816,
+            "value": "1666-05-26",
+            "order": "2570.00000000000000000000"
+          },
+          {
+            "id": 2817,
+            "value": "1666-05-26",
+            "order": "2571.00000000000000000000"
+          },
+          {
+            "id": 2823,
+            "value": "1666-05-27",
+            "order": "2577.00000000000000000000"
+          }
+        ],
+        "first_name": "Raimondo",
+        "last_name": "Montecuccoli",
+        "maiden_name": ""
+      }
+    ],
+    "courier": [],
+    "destination": [],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4282",
+    "addressee_worked_out_source": []
+  },
+  "4283": {
+    "id": 4283,
+    "order": "3957.00000000000000000000",
+    "not_before": "1672-11-13",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4283",
+    "addressee_worked_out_source": []
+  },
+  "4284": {
+    "id": 4284,
+    "order": "3958.00000000000000000000",
+    "not_before": "1672-11-13",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4284",
+    "addressee_worked_out_source": []
+  },
+  "4285": {
+    "id": 4285,
+    "order": "3959.00000000000000000000",
+    "not_before": "1672-11-13",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4285",
+    "addressee_worked_out_source": []
+  },
+  "4286": {
+    "id": 4286,
+    "order": "3960.00000000000000000000",
+    "not_before": "1672-11-13",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 308,
+        "order": "90.00000000000000000000",
+        "label": "Dresden",
+        "lb_id": "lb-place-308",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4286",
+    "addressee_worked_out_source": []
+  },
+  "4287": {
+    "id": 4287,
+    "order": "3961.00000000000000000000",
+    "not_before": "1672-11-16",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4287",
+    "addressee_worked_out_source": []
+  },
+  "4288": {
+    "id": 4288,
+    "order": "3962.00000000000000000000",
+    "not_before": "1672-11-16",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4288",
+    "addressee_worked_out_source": []
+  },
+  "4289": {
+    "id": 4289,
+    "order": "3963.00000000000000000000",
+    "not_before": "1672-11-23",
+    "not_after": null,
+    "addressee_stated": [
+      {
+        "id": 79,
+        "order": "14.00000000000000000000",
+        "label": "Raimondo Montecuccoli",
+        "lb_id": "lb-person-79",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [
+          {
+            "id": 2816,
+            "value": "1666-05-26",
+            "order": "2570.00000000000000000000"
+          },
+          {
+            "id": 2817,
+            "value": "1666-05-26",
+            "order": "2571.00000000000000000000"
+          },
+          {
+            "id": 2823,
+            "value": "1666-05-27",
+            "order": "2577.00000000000000000000"
+          }
+        ],
+        "first_name": "Raimondo",
+        "last_name": "Montecuccoli",
+        "maiden_name": ""
+      }
+    ],
+    "courier": [],
+    "destination": [],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4289",
+    "addressee_worked_out_source": []
+  },
+  "4290": {
+    "id": 4290,
+    "order": "3964.00000000000000000000",
+    "not_before": "1672-11-23",
+    "not_after": null,
+    "addressee_stated": [
+      {
+        "id": 288,
+        "order": "62.00000000000000000000",
+        "label": "Leopold Wilhelm Graf von Königsegg-Rothenfels",
+        "lb_id": "lb-person-288",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "",
+        "last_name": "",
+        "maiden_name": ""
+      }
+    ],
+    "courier": [],
+    "destination": [],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4290",
+    "addressee_worked_out_source": []
+  },
+  "4291": {
+    "id": 4291,
+    "order": "3965.00000000000000000000",
+    "not_before": "1672-11-27",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4291",
+    "addressee_worked_out_source": []
+  },
+  "4331": {
+    "id": 4331,
+    "order": "3965.50000000000000000000",
+    "not_before": "1672-11-27",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4331",
+    "addressee_worked_out_source": []
+  },
+  "4292": {
+    "id": 4292,
+    "order": "3966.00000000000000000000",
+    "not_before": "1672-11-30",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4292",
+    "addressee_worked_out_source": []
+  },
+  "4293": {
+    "id": 4293,
+    "order": "3967.00000000000000000000",
+    "not_before": "1672-11-30",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4293",
+    "addressee_worked_out_source": []
+  },
+  "4294": {
+    "id": 4294,
+    "order": "3968.00000000000000000000",
+    "not_before": "1672-11-30",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4294",
+    "addressee_worked_out_source": []
+  },
+  "4295": {
+    "id": 4295,
+    "order": "3969.00000000000000000000",
+    "not_before": "1672-12-05",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4295",
+    "addressee_worked_out_source": []
+  },
+  "4296": {
+    "id": 4296,
+    "order": "3970.00000000000000000000",
+    "not_before": "1672-12-05",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4296",
+    "addressee_worked_out_source": []
+  },
+  "4297": {
+    "id": 4297,
+    "order": "3971.00000000000000000000",
+    "not_before": "1672-12-08",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4297",
+    "addressee_worked_out_source": []
+  },
+  "4298": {
+    "id": 4298,
+    "order": "3972.00000000000000000000",
+    "not_before": "1672-12-08",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 41,
+        "order": "9.00000000000000000000",
+        "label": "Frankreich",
+        "lb_id": "lb-place-41",
+        "geonames_url": "https://www.geonames.org/3017382/republic-of-france.html",
+        "latitude": "46.00000",
+        "longitude": "2.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4298",
+    "addressee_worked_out_source": []
+  },
+  "4299": {
+    "id": 4299,
+    "order": "3973.00000000000000000000",
+    "not_before": "1672-12-08",
+    "not_after": null,
+    "addressee_stated": [
+      {
+        "id": 79,
+        "order": "14.00000000000000000000",
+        "label": "Raimondo Montecuccoli",
+        "lb_id": "lb-person-79",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [
+          {
+            "id": 2816,
+            "value": "1666-05-26",
+            "order": "2570.00000000000000000000"
+          },
+          {
+            "id": 2817,
+            "value": "1666-05-26",
+            "order": "2571.00000000000000000000"
+          },
+          {
+            "id": 2823,
+            "value": "1666-05-27",
+            "order": "2577.00000000000000000000"
+          }
+        ],
+        "first_name": "Raimondo",
+        "last_name": "Montecuccoli",
+        "maiden_name": ""
+      }
+    ],
+    "courier": [],
+    "destination": [],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4299",
+    "addressee_worked_out_source": []
+  },
+  "4300": {
+    "id": 4300,
+    "order": "3974.00000000000000000000",
+    "not_before": "1672-12-08",
+    "not_after": null,
+    "addressee_stated": [
+      {
+        "id": 288,
+        "order": "62.00000000000000000000",
+        "label": "Leopold Wilhelm Graf von Königsegg-Rothenfels",
+        "lb_id": "lb-person-288",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "",
+        "last_name": "",
+        "maiden_name": ""
+      }
+    ],
+    "courier": [],
+    "destination": [],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4300",
+    "addressee_worked_out_source": []
+  },
+  "4301": {
+    "id": 4301,
+    "order": "3975.00000000000000000000",
+    "not_before": "1672-12-15",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4301",
+    "addressee_worked_out_source": []
+  },
+  "4302": {
+    "id": 4302,
+    "order": "3976.00000000000000000000",
+    "not_before": "1672-12-15",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4302",
+    "addressee_worked_out_source": []
+  },
+  "4303": {
+    "id": 4303,
+    "order": "3977.00000000000000000000",
+    "not_before": "1672-12-17",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4303",
+    "addressee_worked_out_source": []
+  },
+  "4330": {
+    "id": 4330,
+    "order": "3977.50000000000000000000",
+    "not_before": "1672-12-17",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4330",
+    "addressee_worked_out_source": []
+  },
+  "4304": {
+    "id": 4304,
+    "order": "3978.00000000000000000000",
+    "not_before": "1672-12-17",
+    "not_after": null,
+    "addressee_stated": [
+      {
+        "id": 288,
+        "order": "62.00000000000000000000",
+        "label": "Leopold Wilhelm Graf von Königsegg-Rothenfels",
+        "lb_id": "lb-person-288",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "",
+        "last_name": "",
+        "maiden_name": ""
+      }
+    ],
+    "courier": [],
+    "destination": [],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4304",
+    "addressee_worked_out_source": []
+  },
+  "4305": {
+    "id": 4305,
+    "order": "3979.00000000000000000000",
+    "not_before": "1672-12-21",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4305",
+    "addressee_worked_out_source": []
+  },
+  "4306": {
+    "id": 4306,
+    "order": "3980.00000000000000000000",
+    "not_before": "1672-12-23",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Bayern",
+        "lb_id": "lb-place-38",
+        "geonames_url": "https://www.geonames.org/2951839/bavaria.html",
+        "latitude": "49.00000",
+        "longitude": "11.50000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4306",
+    "addressee_worked_out_source": []
+  },
+  "4307": {
+    "id": 4307,
+    "order": "3981.00000000000000000000",
+    "not_before": "1672-12-23",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 38,
+        "order": "6.00000000000000000000",
+        "label": "Bayern",
+        "lb_id": "lb-place-38",
+        "geonames_url": "https://www.geonames.org/2951839/bavaria.html",
+        "latitude": "49.00000",
+        "longitude": "11.50000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4307",
+    "addressee_worked_out_source": []
+  },
+  "4308": {
+    "id": 4308,
+    "order": "3982.00000000000000000000",
+    "not_before": "1672-12-23",
+    "not_after": null,
+    "addressee_stated": [
+      {
+        "id": 79,
+        "order": "14.00000000000000000000",
+        "label": "Raimondo Montecuccoli",
+        "lb_id": "lb-person-79",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [
+          {
+            "id": 2816,
+            "value": "1666-05-26",
+            "order": "2570.00000000000000000000"
+          },
+          {
+            "id": 2817,
+            "value": "1666-05-26",
+            "order": "2571.00000000000000000000"
+          },
+          {
+            "id": 2823,
+            "value": "1666-05-27",
+            "order": "2577.00000000000000000000"
+          }
+        ],
+        "first_name": "Raimondo",
+        "last_name": "Montecuccoli",
+        "maiden_name": ""
+      }
+    ],
+    "courier": [],
+    "destination": [],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4308",
+    "addressee_worked_out_source": []
+  },
+  "4309": {
+    "id": 4309,
+    "order": "3983.00000000000000000000",
+    "not_before": "1672-12-24",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4309",
+    "addressee_worked_out_source": []
+  },
+  "4310": {
+    "id": 4310,
+    "order": "3984.00000000000000000000",
+    "not_before": "1672-12-24",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 161,
+        "order": "39.00000000000000000000",
+        "label": "Tirol",
+        "lb_id": "lb-place-161",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4310",
+    "addressee_worked_out_source": []
+  },
+  "4311": {
+    "id": 4311,
+    "order": "3985.00000000000000000000",
+    "not_before": "1672-12-26",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4311",
+    "addressee_worked_out_source": []
+  },
+  "4312": {
+    "id": 4312,
+    "order": "3986.00000000000000000000",
+    "not_before": "1672-12-26",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4312",
+    "addressee_worked_out_source": []
+  },
+  "4313": {
+    "id": 4313,
+    "order": "3987.00000000000000000000",
+    "not_before": "1672-12-28",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4313",
+    "addressee_worked_out_source": []
+  },
+  "4314": {
+    "id": 4314,
+    "order": "3988.00000000000000000000",
+    "not_before": "1672-12-28",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4314",
+    "addressee_worked_out_source": []
+  },
+  "4315": {
+    "id": 4315,
+    "order": "3989.00000000000000000000",
+    "not_before": "1672-12-30",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4315",
+    "addressee_worked_out_source": []
+  },
+  "4316": {
+    "id": 4316,
+    "order": "3990.00000000000000000000",
+    "not_before": "1672-12-30",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4316",
+    "addressee_worked_out_source": []
+  },
+  "4317": {
+    "id": 4317,
+    "order": "3991.00000000000000000000",
+    "not_before": "1672-12-30",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4317",
+    "addressee_worked_out_source": []
+  },
+  "4318": {
+    "id": 4318,
+    "order": "3992.00000000000000000000",
+    "not_before": "1672-12-30",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 229,
+        "order": "76.00000000000000000000",
+        "label": "Italien",
+        "lb_id": "lb-place-229",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4318",
+    "addressee_worked_out_source": []
+  },
+  "4319": {
+    "id": 4319,
+    "order": "3993.00000000000000000000",
+    "not_before": "1672-12-30",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 229,
+        "order": "76.00000000000000000000",
+        "label": "Italien",
+        "lb_id": "lb-place-229",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4319",
+    "addressee_worked_out_source": []
+  },
+  "4320": {
+    "id": 4320,
+    "order": "3994.00000000000000000000",
     "not_before": null,
     "not_after": null,
     "addressee_stated": [],
@@ -112410,7 +117019,151 @@
     "addressee_worked_out": [],
     "original_letter": [],
     "correct_date": null,
-    "lb_id": "lb-ml-4196",
+    "lb_id": "lb-ml-4320",
+    "addressee_worked_out_source": []
+  },
+  "4321": {
+    "id": 4321,
+    "order": "3995.00000000000000000000",
+    "not_before": null,
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4321",
+    "addressee_worked_out_source": []
+  },
+  "4322": {
+    "id": 4322,
+    "order": "3996.00000000000000000000",
+    "not_before": null,
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4322",
+    "addressee_worked_out_source": []
+  },
+  "4323": {
+    "id": 4323,
+    "order": "3997.00000000000000000000",
+    "not_before": null,
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4323",
+    "addressee_worked_out_source": []
+  },
+  "4324": {
+    "id": 4324,
+    "order": "3998.00000000000000000000",
+    "not_before": null,
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4324",
+    "addressee_worked_out_source": []
+  },
+  "4325": {
+    "id": 4325,
+    "order": "3999.00000000000000000000",
+    "not_before": null,
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4325",
+    "addressee_worked_out_source": []
+  },
+  "4326": {
+    "id": 4326,
+    "order": "4000.00000000000000000000",
+    "not_before": null,
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4326",
+    "addressee_worked_out_source": []
+  },
+  "4327": {
+    "id": 4327,
+    "order": "4001.00000000000000000000",
+    "not_before": null,
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4327",
+    "addressee_worked_out_source": []
+  },
+  "4328": {
+    "id": 4328,
+    "order": "4002.00000000000000000000",
+    "not_before": null,
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4328",
+    "addressee_worked_out_source": []
+  },
+  "4329": {
+    "id": 4329,
+    "order": "4003.00000000000000000000",
+    "not_before": null,
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "correct_date": null,
+    "lb_id": "lb-ml-4329",
     "addressee_worked_out_source": []
   }
 }
