@@ -27,8 +27,8 @@
          <correspDesc xml:id="{{ x.lb_id }}"{% if x.original_letter %} corresp="{% for y in x.original_letter %}#{{ y.value }}{% if not loop.last %} {% endif %}{% endfor %}"{% endif %}>
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-            {% if x.correct_date %}
-            <date when="{{ x.correct_date }}">{{ x.correct_date }}</date>
+            {% if x.divergent_letter_date %}
+            <date when="{{ x.divergent_letter_date }}">{{ x.divergent_letter_date }}</date>
             {% else %}
                <date when="{{ x.not_before }}">{{ x.not_before }}</date>
             {% endif %}
