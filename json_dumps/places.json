@@ -1098,5 +1098,38 @@
     "longitude": null,
     "gnd_url": "",
     "endonym": ""
+  },
+  "386": {
+    "id": 386,
+    "order": "103.00000000000000000000",
+    "label": "Augsburg",
+    "lb_id": "lb-place-386",
+    "geonames_url": "",
+    "latitude": null,
+    "longitude": null,
+    "gnd_url": "",
+    "endonym": ""
+  },
+  "387": {
+    "id": 387,
+    "order": "104.00000000000000000000",
+    "label": "Zangberg",
+    "lb_id": "lb-place-387",
+    "geonames_url": "",
+    "latitude": null,
+    "longitude": null,
+    "gnd_url": "",
+    "endonym": ""
+  },
+  "388": {
+    "id": 388,
+    "order": "105.00000000000000000000",
+    "label": "Groß-Enzersdorf",
+    "lb_id": "lb-place-388",
+    "geonames_url": "",
+    "latitude": null,
+    "longitude": null,
+    "gnd_url": "",
+    "endonym": "Städtel-Enzersdorf"
   }
 }
