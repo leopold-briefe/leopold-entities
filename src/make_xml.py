@@ -2,6 +2,7 @@ import glob
 import json
 import os
 import re
+import sys
 
 import jinja2
 import lxml.etree as ET
@@ -14,7 +15,6 @@ templateEnv = jinja2.Environment(
     loader=templateLoader, trim_blocks=True, lstrip_blocks=True
 )
 out_dir = os.path.join("data/indices")
-
 
 LETTER_CORE_FIELDS = {
     "id",
@@ -83,7 +83,12 @@ def add_letter_label(file, mentioned=False):
     received = ".//tei:correspAction[@type='received']"
     for x in doc.any_xpath(".//tei:correspDesc[@xml:id]"):
         sender = (any_xpath(x, f"{sent}/tei:persName/text()") or ["Leopold I."])[0]
-        receiver = (any_xpath(x, f"{received}/tei:persName[not(@type='addressee_worked_out')]/text()") or ["Ungenannt"])[0]
+        receiver = (
+            any_xpath(
+                x, f"{received}/tei:persName[not(@type='addressee_worked_out')]/text()"
+            )
+            or ["Ungenannt"]
+        )[0]
         date = (any_xpath(x, f"{sent}/tei:date/text()") or ["Unbekannt"])[0]
         # place: sent for original letters, received for mentioned letters ("destination" column)
         place_corresp_action = received if mentioned else sent
@@ -95,10 +100,12 @@ def add_letter_label(file, mentioned=False):
 
     doc.tree_to_file(file)
 
+
 os.makedirs(out_dir, exist_ok=True)
 files = glob.glob("./json_dumps/*.json")
 
 for x in files:
+    print(f"processing {x}")
     _, tail = os.path.split(x)
     with open(x, "r") as f:
         data = json.load(f)
@@ -118,7 +125,14 @@ for x in files:
         for item in context["objects"]:
             item["text"] = convert_event_markup(item.get("text"))
     xml_data = template.render(context).replace("&", "&amp;")
-    doc = TeiReader(xml_data)
+    try:
+        doc = TeiReader(xml_data)
+    except Exception as e:  # noqa
+        print(x, e)
+        with open("debug.xml", "w", encoding="utf-8") as fp:
+            fp.write(xml_data)
+        sys.exit(1)
+
     for idno in doc.any_xpath(".//tei:body//tei:idno"):
         old_uri = idno.text
         try:
@@ -148,4 +162,6 @@ os.rename("data/indices/listmentioned_letter.xml", "data/indices/mentioned-lette
 
 
 add_letter_label(os.path.join("data", "indices", "listletter.xml"))
-add_letter_label(os.path.join("data", "indices", "mentioned-letters.xml"), mentioned=True)
+add_letter_label(
+    os.path.join("data", "indices", "mentioned-letters.xml"), mentioned=True
+)

@@ -1054,5 +1054,49 @@
     "longitude": null,
     "gnd_url": "",
     "endonym": ""
+  },
+  "381": {
+    "id": 381,
+    "order": "99.00000000000000000000",
+    "label": "Schlesien",
+    "lb_id": "lb-place-381",
+    "geonames_url": "",
+    "latitude": null,
+    "longitude": null,
+    "gnd_url": "",
+    "endonym": ""
+  },
+  "382": {
+    "id": 382,
+    "order": "100.00000000000000000000",
+    "label": "Passau",
+    "lb_id": "lb-place-382",
+    "geonames_url": "",
+    "latitude": null,
+    "longitude": null,
+    "gnd_url": "",
+    "endonym": ""
+  },
+  "384": {
+    "id": 384,
+    "order": "101.00000000000000000000",
+    "label": "Ödenburg",
+    "lb_id": "lb-place-384",
+    "geonames_url": "",
+    "latitude": null,
+    "longitude": null,
+    "gnd_url": "",
+    "endonym": "Sopron"
+  },
+  "385": {
+    "id": 385,
+    "order": "102.00000000000000000000",
+    "label": "Mannersdorf",
+    "lb_id": "lb-place-385",
+    "geonames_url": "",
+    "latitude": null,
+    "longitude": null,
+    "gnd_url": "",
+    "endonym": ""
   }
 }

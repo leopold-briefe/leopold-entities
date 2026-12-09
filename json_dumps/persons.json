@@ -1352,5 +1352,193 @@
     "first_name": "",
     "last_name": "",
     "maiden_name": ""
+  },
+  "280": {
+    "id": 280,
+    "order": "54.00000000000000000000",
+    "label": "",
+    "lb_id": "lb-person-280",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
+  },
+  "281": {
+    "id": 281,
+    "order": "55.00000000000000000000",
+    "label": "Clemens X.",
+    "lb_id": "lb-person-281",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
+  },
+  "282": {
+    "id": 282,
+    "order": "56.00000000000000000000",
+    "label": "Gottlieb von Windisch-Graetz",
+    "lb_id": "lb-person-282",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [
+      {
+        "id": 3930,
+        "value": "1670-11-13",
+        "order": "3607.00000000000000000000"
+      },
+      {
+        "id": 3931,
+        "value": "1670-11-13",
+        "order": "3608.00000000000000000000"
+      }
+    ],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
+  },
+  "283": {
+    "id": 283,
+    "order": "57.00000000000000000000",
+    "label": "Cristoval de Santa Cruz",
+    "lb_id": "lb-person-283",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [
+      {
+        "id": 4030,
+        "value": "1671-08-08",
+        "order": "3705.00000000000000000000"
+      },
+      {
+        "id": 4031,
+        "value": "1671-08-08",
+        "order": "3706.00000000000000000000"
+      }
+    ],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
+  },
+  "284": {
+    "id": 284,
+    "order": "58.00000000000000000000",
+    "label": "Balbazes",
+    "lb_id": "lb-person-284",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
+  },
+  "285": {
+    "id": 285,
+    "order": "59.00000000000000000000",
+    "label": "Juan del Molino",
+    "lb_id": "lb-person-285",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": "1685-01-01",
+    "wikidata_url": "",
+    "mentioned_letters - courier": [
+      {
+        "id": 4054,
+        "value": "1671-09-11",
+        "order": "3729.00000000000000000000"
+      },
+      {
+        "id": 4055,
+        "value": "1671-09-11",
+        "order": "3730.00000000000000000000"
+      }
+    ],
+    "first_name": "Juan",
+    "last_name": "del Molino",
+    "maiden_name": ""
+  },
+  "286": {
+    "id": 286,
+    "order": "60.00000000000000000000",
+    "label": "Du Chateau",
+    "lb_id": "lb-person-286",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [
+      {
+        "id": 4136,
+        "value": "1672-02-09",
+        "order": "3811.00000000000000000000"
+      },
+      {
+        "id": 4137,
+        "value": "1672-02-09",
+        "order": "3812.00000000000000000000"
+      }
+    ],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
+  },
+  "287": {
+    "id": 287,
+    "order": "61.00000000000000000000",
+    "label": "Pater Urbano",
+    "lb_id": "lb-person-287",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
+  },
+  "288": {
+    "id": 288,
+    "order": "62.00000000000000000000",
+    "label": "Leopold Wilhelm Graf von Königsegg-Rothenfels",
+    "lb_id": "lb-person-288",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
   }
 }
