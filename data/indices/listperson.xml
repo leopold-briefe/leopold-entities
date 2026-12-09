@@ -539,12 +539,6 @@
                      <surname>Offeral</surname>
                   </persName>
                </person>
-               <person xml:id="lb-person-279" n="">
-                  <persName type="preferred"/>
-               </person>
-               <person xml:id="lb-person-280" n="">
-                  <persName type="preferred"/>
-               </person>
                <person xml:id="lb-person-281" n="Clemens X.">
                   <persName type="preferred">Clemens X.</persName>
                </person>
@@ -570,11 +564,21 @@
                <person xml:id="lb-person-286" n="Du Chateau">
                   <persName type="preferred">Du Chateau</persName>
                </person>
-               <person xml:id="lb-person-287" n="Pater Urbano">
-                  <persName type="preferred">Pater Urbano</persName>
+               <person xml:id="lb-person-287" n="Pater Urban">
+                  <persName type="preferred">Pater Urban</persName>
                </person>
                <person xml:id="lb-person-288" n="Leopold Wilhelm Graf von Königsegg-Rothenfels">
                   <persName type="preferred">Leopold Wilhelm Graf von Königsegg-Rothenfels</persName>
+               </person>
+               <person xml:id="lb-person-289" n="Mariana Engracia Marquise de Los Vélez">
+                  <persName type="preferred">Mariana Engracia Marquise de Los Vélez</persName>
+                  <persName type="parts">
+                     <forename>Mariana Engracia</forename>
+                     <surname>Marquise de Los Vélez</surname>
+                  </persName>
+                  <death>
+                     <date>1686-07-01</date>
+                  </death>
                </person>
             </listPerson>
          </div>

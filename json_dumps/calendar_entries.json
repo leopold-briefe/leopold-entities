@@ -52057,9 +52057,15 @@
           }
         ],
         "dictated_letter": false,
-        "note": "Das Original noch nicht digitalisiert, RAČ 165",
+        "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 760,
+            "value": "lb-00672",
+            "order": "229.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-2073",
         "addressee_worked_out_source": []
@@ -52406,9 +52412,15 @@
         "courier": [],
         "destination": [],
         "dictated_letter": false,
-        "note": "Das Original noch nicht digitalisiert, RAČ 165",
+        "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 762,
+            "value": "lb-00673",
+            "order": "229.50000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-2087",
         "addressee_worked_out_source": []
@@ -62092,6 +62104,11 @@
             "id": 580,
             "value": "lb-00494",
             "order": "53.00000000000000000000"
+          },
+          {
+            "id": 761,
+            "value": "lb-00674",
+            "order": "230.00000000000000000000"
           }
         ],
         "correct_date": null,
@@ -92913,7 +92930,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 763,
+            "value": "lb-00675",
+            "order": "231.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-3752",
         "addressee_worked_out_source": []
@@ -99428,9 +99451,15 @@
           }
         ],
         "dictated_letter": false,
-        "note": "",
+        "note": "Das Original nicht überliefert. Die zeitgenössische Kopie auf den 28. März 1671 datiert.",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 764,
+            "value": "lb-00676",
+            "order": "232.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-3981",
         "addressee_worked_out_source": []
@@ -103431,8 +103460,14 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
-        "correct_date": null,
+        "original_letter": [
+          {
+            "id": 1410,
+            "value": "lb-01203",
+            "order": "712.00000000000000000000"
+          }
+        ],
+        "correct_date": "1672-01-14",
         "lb_id": "lb-ml-4117",
         "addressee_worked_out_source": []
       },
@@ -103659,7 +103694,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1411,
+            "value": "lb-01204",
+            "order": "713.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4125",
         "addressee_worked_out_source": []
@@ -103680,11 +103721,23 @@
         ],
         "dictated_letter": false,
         "note": "",
-        "addressee_worked_out": [],
+        "addressee_worked_out": [
+          {
+            "id": 75,
+            "value": "Maria Anna (Mariana) von Österreich",
+            "order": "11.00000000000000000000"
+          }
+        ],
         "original_letter": [],
         "correct_date": null,
         "lb_id": "lb-ml-4126",
-        "addressee_worked_out_source": []
+        "addressee_worked_out_source": [
+          {
+            "id": 1411,
+            "value": "lb-01204",
+            "order": "713.00000000000000000000"
+          }
+        ]
       }
     ]
   },
@@ -103972,7 +104025,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1412,
+            "value": "lb-01205",
+            "order": "714.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4136",
         "addressee_worked_out_source": []
@@ -103999,11 +104058,23 @@
         ],
         "dictated_letter": false,
         "note": "",
-        "addressee_worked_out": [],
+        "addressee_worked_out": [
+          {
+            "id": 75,
+            "value": "Maria Anna (Mariana) von Österreich",
+            "order": "11.00000000000000000000"
+          }
+        ],
         "original_letter": [],
         "correct_date": null,
         "lb_id": "lb-ml-4137",
-        "addressee_worked_out_source": []
+        "addressee_worked_out_source": [
+          {
+            "id": 1412,
+            "value": "lb-01205",
+            "order": "714.00000000000000000000"
+          }
+        ]
       },
       {
         "id": 4138,
@@ -104099,7 +104170,7 @@
     "id": 1384,
     "order": "1273.00000000000000000000",
     "not_before": "1672-02-10",
-    "text": "Den 10ten […]. Eodem die 2 brieff in Franchraich, 2 in Tyrol, 3 auf Prag et per ordinariam, 2 in Spanien geschriben.",
+    "text": "Den 10ten \\[…\\]. Eodem die 2 brieff in Franchraich, 2 in Tyrol, 3 auf Prag et per ordinariam, 2 in Spanien geschriben.",
     "not_after": null,
     "folio": "8r",
     "file_name": "",
@@ -104277,8 +104348,14 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
-        "correct_date": null,
+        "original_letter": [
+          {
+            "id": 1413,
+            "value": "lb-01206",
+            "order": "715.00000000000000000000"
+          }
+        ],
+        "correct_date": "1672-02-11",
         "lb_id": "lb-ml-4149",
         "addressee_worked_out_source": []
       },
@@ -104391,8 +104468,14 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
-        "correct_date": null,
+        "original_letter": [
+          {
+            "id": 1414,
+            "value": "lb-01207",
+            "order": "716.00000000000000000000"
+          }
+        ],
+        "correct_date": "1672-02-25",
         "lb_id": "lb-ml-4153",
         "addressee_worked_out_source": []
       },
@@ -104593,7 +104676,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1415,
+            "value": "lb-01208",
+            "order": "717.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4161",
         "addressee_worked_out_source": []
@@ -104720,7 +104809,7 @@
         "addressee_stated": [
           {
             "id": 287,
-            "value": "Pater Urbano",
+            "value": "Pater Urban",
             "order": "61.00000000000000000000"
           }
         ],
@@ -104764,7 +104853,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1416,
+            "value": "lb-01209",
+            "order": "718.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4167",
         "addressee_worked_out_source": []
@@ -104821,8 +104916,14 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
-        "correct_date": null,
+        "original_letter": [
+          {
+            "id": 1417,
+            "value": "lb-01210",
+            "order": "720.00000000000000000000"
+          }
+        ],
+        "correct_date": "1672-03-24",
         "lb_id": "lb-ml-4169",
         "addressee_worked_out_source": []
       },
@@ -104900,8 +105001,14 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
-        "correct_date": null,
+        "original_letter": [
+          {
+            "id": 662,
+            "value": "lb-00575",
+            "order": "132.00000000000000000000"
+          }
+        ],
+        "correct_date": "1672-04-02",
         "lb_id": "lb-ml-4172",
         "addressee_worked_out_source": []
       },
@@ -104957,7 +105064,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1420,
+            "value": "lb-01211",
+            "order": "720.50000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4174",
         "addressee_worked_out_source": []
@@ -104978,11 +105091,23 @@
         ],
         "dictated_letter": false,
         "note": "",
-        "addressee_worked_out": [],
+        "addressee_worked_out": [
+          {
+            "id": 75,
+            "value": "Maria Anna (Mariana) von Österreich",
+            "order": "11.00000000000000000000"
+          }
+        ],
         "original_letter": [],
         "correct_date": null,
         "lb_id": "lb-ml-4175",
-        "addressee_worked_out_source": []
+        "addressee_worked_out_source": [
+          {
+            "id": 1420,
+            "value": "lb-01211",
+            "order": "720.50000000000000000000"
+          }
+        ]
       },
       {
         "id": 4176,
@@ -105172,7 +105297,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1421,
+            "value": "lb-01212",
+            "order": "722.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4182",
         "addressee_worked_out_source": []
@@ -105215,11 +105346,23 @@
         ],
         "dictated_letter": false,
         "note": "",
-        "addressee_worked_out": [],
+        "addressee_worked_out": [
+          {
+            "id": 289,
+            "value": "Mariana Engracia Marquise de Los Vélez",
+            "order": "63.00000000000000000000"
+          }
+        ],
         "original_letter": [],
         "correct_date": null,
         "lb_id": "lb-ml-4184",
-        "addressee_worked_out_source": []
+        "addressee_worked_out_source": [
+          {
+            "id": 1421,
+            "value": "lb-01212",
+            "order": "722.00000000000000000000"
+          }
+        ]
       }
     ]
   },
@@ -105308,7 +105451,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 663,
+            "value": "lb-00576",
+            "order": "133.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4187",
         "addressee_worked_out_source": []
@@ -105341,7 +105490,7 @@
     "id": 1400,
     "order": "1289.00000000000000000000",
     "not_before": "1672-05-04",
-    "text": "Den 4ten May 1672 habe ich 1 2 brieff in Spanien geschriben.",
+    "text": "Den 4ten May 1672 habe ich ~~1~~ 2 brieff in Spanien geschriben.",
     "not_after": null,
     "folio": "24r",
     "file_name": "",
@@ -105365,7 +105514,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1422,
+            "value": "lb-01213",
+            "order": "723.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4189",
         "addressee_worked_out_source": []
@@ -105422,7 +105577,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1423,
+            "value": "lb-01214",
+            "order": "724.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4191",
         "addressee_worked_out_source": []
@@ -105606,7 +105767,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1424,
+            "value": "lb-01215",
+            "order": "725.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4198",
         "addressee_worked_out_source": []
@@ -105698,7 +105865,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 664,
+            "value": "lb-00577",
+            "order": "134.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4201",
         "addressee_worked_out_source": []
@@ -105755,7 +105928,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1425,
+            "value": "lb-01216",
+            "order": "726.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4203",
         "addressee_worked_out_source": []
@@ -105812,7 +105991,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1426,
+            "value": "lb-01217",
+            "order": "727.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4205",
         "addressee_worked_out_source": []
@@ -105833,11 +106018,23 @@
         ],
         "dictated_letter": false,
         "note": "",
-        "addressee_worked_out": [],
+        "addressee_worked_out": [
+          {
+            "id": 75,
+            "value": "Maria Anna (Mariana) von Österreich",
+            "order": "11.00000000000000000000"
+          }
+        ],
         "original_letter": [],
         "correct_date": null,
         "lb_id": "lb-ml-4206",
-        "addressee_worked_out_source": []
+        "addressee_worked_out_source": [
+          {
+            "id": 1426,
+            "value": "lb-01217",
+            "order": "727.00000000000000000000"
+          }
+        ]
       },
       {
         "id": 4207,
@@ -105913,7 +106110,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1427,
+            "value": "lb-01218",
+            "order": "728.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4209",
         "addressee_worked_out_source": []
@@ -105970,7 +106173,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 665,
+            "value": "lb-00578",
+            "order": "135.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4211",
         "addressee_worked_out_source": []
@@ -106062,7 +106271,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1428,
+            "value": "lb-01219",
+            "order": "729.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4214",
         "addressee_worked_out_source": []
@@ -106083,11 +106298,23 @@
         ],
         "dictated_letter": false,
         "note": "",
-        "addressee_worked_out": [],
+        "addressee_worked_out": [
+          {
+            "id": 75,
+            "value": "Maria Anna (Mariana) von Österreich",
+            "order": "11.00000000000000000000"
+          }
+        ],
         "original_letter": [],
         "correct_date": null,
         "lb_id": "lb-ml-4215",
-        "addressee_worked_out_source": []
+        "addressee_worked_out_source": [
+          {
+            "id": 1428,
+            "value": "lb-01219",
+            "order": "729.00000000000000000000"
+          }
+        ]
       }
     ]
   },
@@ -106198,9 +106425,37 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1429,
+            "value": "lb-01220",
+            "order": "730.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4220",
+        "addressee_worked_out_source": []
+      },
+      {
+        "id": 4334,
+        "order": "3894.50000000000000000000",
+        "not_before": "1672-07-13",
+        "not_after": null,
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
+          {
+            "id": 39,
+            "value": "Spanien",
+            "order": "7.00000000000000000000"
+          }
+        ],
+        "dictated_letter": false,
+        "note": "",
+        "addressee_worked_out": [],
+        "original_letter": [],
+        "correct_date": null,
+        "lb_id": "lb-ml-4334",
         "addressee_worked_out_source": []
       }
     ]
@@ -106223,12 +106478,24 @@
         "not_after": null,
         "addressee_stated": [],
         "courier": [],
-        "destination": [],
+        "destination": [
+          {
+            "id": 39,
+            "value": "Spanien",
+            "order": "7.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
-        "correct_date": null,
+        "original_letter": [
+          {
+            "id": 1430,
+            "value": "lb-01221",
+            "order": "731.00000000000000000000"
+          }
+        ],
+        "correct_date": "1672-07-15",
         "lb_id": "lb-ml-4221",
         "addressee_worked_out_source": []
       },
@@ -106239,7 +106506,13 @@
         "not_after": null,
         "addressee_stated": [],
         "courier": [],
-        "destination": [],
+        "destination": [
+          {
+            "id": 39,
+            "value": "Spanien",
+            "order": "7.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -106278,7 +106551,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 666,
+            "value": "lb-00579",
+            "order": "136.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4223",
         "addressee_worked_out_source": []
@@ -106392,7 +106671,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1431,
+            "value": "lb-01222",
+            "order": "732.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4227",
         "addressee_worked_out_source": []
@@ -106413,11 +106698,23 @@
         ],
         "dictated_letter": false,
         "note": "",
-        "addressee_worked_out": [],
+        "addressee_worked_out": [
+          {
+            "id": 75,
+            "value": "Maria Anna (Mariana) von Österreich",
+            "order": "11.00000000000000000000"
+          }
+        ],
         "original_letter": [],
         "correct_date": null,
         "lb_id": "lb-ml-4228",
-        "addressee_worked_out_source": []
+        "addressee_worked_out_source": [
+          {
+            "id": 1431,
+            "value": "lb-01222",
+            "order": "732.00000000000000000000"
+          }
+        ]
       }
     ]
   },
@@ -106449,7 +106746,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1432,
+            "value": "lb-01223",
+            "order": "733.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4229",
         "addressee_worked_out_source": []
@@ -106629,7 +106932,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 667,
+            "value": "lb-00580",
+            "order": "137.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4236",
         "addressee_worked_out_source": []
@@ -106708,7 +107017,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1433,
+            "value": "lb-01224",
+            "order": "734.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4239",
         "addressee_worked_out_source": []
@@ -106729,11 +107044,23 @@
         ],
         "dictated_letter": false,
         "note": "",
-        "addressee_worked_out": [],
+        "addressee_worked_out": [
+          {
+            "id": 75,
+            "value": "Maria Anna (Mariana) von Österreich",
+            "order": "11.00000000000000000000"
+          }
+        ],
         "original_letter": [],
         "correct_date": null,
         "lb_id": "lb-ml-4240",
-        "addressee_worked_out_source": []
+        "addressee_worked_out_source": [
+          {
+            "id": 1434,
+            "value": "lb-01225",
+            "order": "735.00000000000000000000"
+          }
+        ]
       }
     ]
   },
@@ -106743,7 +107070,7 @@
     "not_before": "1672-08-28",
     "text": "~~Den 28. 2 in Pohln vnd 1 in Spanien.~~ Den 28. 2 brieff in Pohln vnd 2 in Spanien geschriben.",
     "not_after": null,
-    "folio": "38v-39r",
+    "folio": "38v‒39r",
     "file_name": "",
     "lb_id": "lb-cal-1424",
     "places": [],
@@ -106809,7 +107136,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1434,
+            "value": "lb-01225",
+            "order": "735.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4243",
         "addressee_worked_out_source": []
@@ -106911,7 +107244,13 @@
         "order": "3921.00000000000000000000",
         "not_before": "1672-09-05",
         "not_after": null,
-        "addressee_stated": [],
+        "addressee_stated": [
+          {
+            "id": 118,
+            "value": "Ludwig XIV.",
+            "order": "20.00000000000000000000"
+          }
+        ],
         "courier": [],
         "destination": [
           {
@@ -106958,7 +107297,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1435,
+            "value": "lb-01226",
+            "order": "736.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4248",
         "addressee_worked_out_source": []
@@ -107107,7 +107452,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1436,
+            "value": "lb-01227",
+            "order": "737.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4253",
         "addressee_worked_out_source": []
@@ -107212,28 +107563,6 @@
         "correct_date": null,
         "lb_id": "lb-ml-4257",
         "addressee_worked_out_source": []
-      },
-      {
-        "id": 4332,
-        "order": "3931.50000000000000000000",
-        "not_before": "1672-09-25",
-        "not_after": null,
-        "addressee_stated": [],
-        "courier": [],
-        "destination": [
-          {
-            "id": 40,
-            "value": "Polen",
-            "order": "8.00000000000000000000"
-          }
-        ],
-        "dictated_letter": false,
-        "note": "",
-        "addressee_worked_out": [],
-        "original_letter": [],
-        "correct_date": null,
-        "lb_id": "lb-ml-4332",
-        "addressee_worked_out_source": []
       }
     ]
   },
@@ -107322,7 +107651,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 668,
+            "value": "lb-00581",
+            "order": "138.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4260",
         "addressee_worked_out_source": []
@@ -107379,7 +107714,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1437,
+            "value": "lb-01228",
+            "order": "738.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4262",
         "addressee_worked_out_source": []
@@ -107471,7 +107812,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 669,
+            "value": "lb-00582",
+            "order": "139.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4265",
         "addressee_worked_out_source": []
@@ -107528,8 +107875,14 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
-        "correct_date": null,
+        "original_letter": [
+          {
+            "id": 1438,
+            "value": "lb-01229",
+            "order": "739.00000000000000000000"
+          }
+        ],
+        "correct_date": "1672-10-18",
         "lb_id": "lb-ml-4267",
         "addressee_worked_out_source": []
       },
@@ -107721,7 +108074,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 670,
+            "value": "lb-00583",
+            "order": "140.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4274",
         "addressee_worked_out_source": []
@@ -107822,7 +108181,18 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 671,
+            "value": "lb-00584",
+            "order": "141.00000000000000000000"
+          },
+          {
+            "id": 672,
+            "value": "lb-00585",
+            "order": "142.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4278",
         "addressee_worked_out_source": []
@@ -107857,7 +108227,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1439,
+            "value": "lb-01230",
+            "order": "740.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4279",
         "addressee_worked_out_source": []
@@ -107971,7 +108347,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 673,
+            "value": "lb-00586",
+            "order": "143.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4283",
         "addressee_worked_out_source": []
@@ -108072,7 +108454,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1441,
+            "value": "lb-01231",
+            "order": "741.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4287",
         "addressee_worked_out_source": []
@@ -108243,7 +108631,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1443,
+            "value": "lb-01233",
+            "order": "743.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4292",
         "addressee_worked_out_source": []
@@ -108389,7 +108783,13 @@
         "order": "3972.00000000000000000000",
         "not_before": "1672-12-08",
         "not_after": null,
-        "addressee_stated": [],
+        "addressee_stated": [
+          {
+            "id": 118,
+            "value": "Ludwig XIV.",
+            "order": "20.00000000000000000000"
+          }
+        ],
         "courier": [],
         "destination": [
           {
@@ -108480,8 +108880,14 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
-        "correct_date": null,
+        "original_letter": [
+          {
+            "id": 1444,
+            "value": "lb-01234",
+            "order": "744.00000000000000000000"
+          }
+        ],
+        "correct_date": "1672-12-14",
         "lb_id": "lb-ml-4301",
         "addressee_worked_out_source": []
       },
@@ -108537,8 +108943,14 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
-        "correct_date": null,
+        "original_letter": [
+          {
+            "id": 674,
+            "value": "lb-00587",
+            "order": "144.00000000000000000000"
+          }
+        ],
+        "correct_date": "1672-12-18",
         "lb_id": "lb-ml-4303",
         "addressee_worked_out_source": []
       },
@@ -108844,7 +109256,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 1445,
+            "value": "lb-01235",
+            "order": "745.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4313",
         "addressee_worked_out_source": []
@@ -108901,7 +109319,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 675,
+            "value": "lb-00588",
+            "order": "145.00000000000000000000"
+          }
+        ],
         "correct_date": null,
         "lb_id": "lb-ml-4315",
         "addressee_worked_out_source": []
@@ -108924,7 +109348,7 @@
         "note": "",
         "addressee_worked_out": [],
         "original_letter": [],
-        "correct_date": null,
+        "correct_date": "1672-12-31",
         "lb_id": "lb-ml-4316",
         "addressee_worked_out_source": []
       },
