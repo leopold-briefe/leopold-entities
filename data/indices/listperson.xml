@@ -566,9 +566,17 @@
                </person>
                <person xml:id="lb-person-287" n="Pater Urban">
                   <persName type="preferred">Pater Urban</persName>
+                  <persName type="parts">
+                     <forename>Urban</forename>
+                     <surname/>
+                  </persName>
                </person>
                <person xml:id="lb-person-288" n="Leopold Wilhelm Graf von Königsegg-Rothenfels">
                   <persName type="preferred">Leopold Wilhelm Graf von Königsegg-Rothenfels</persName>
+                  <persName type="parts">
+                     <forename>Leopold Wilhelm</forename>
+                     <surname>Königsegg-Rothenfels</surname>
+                  </persName>
                </person>
                <person xml:id="lb-person-289" n="Mariana Engracia Marquise de Los Vélez">
                   <persName type="preferred">Mariana Engracia Marquise de Los Vélez</persName>
