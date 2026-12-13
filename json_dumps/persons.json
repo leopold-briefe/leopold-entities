@@ -1504,7 +1504,18 @@
     "place_of_death": [],
     "date_of_death": null,
     "wikidata_url": "",
-    "mentioned_letters - courier": [],
+    "mentioned_letters - courier": [
+      {
+        "id": 4469,
+        "value": "1673-07-04",
+        "order": "4132.00000000000000000000"
+      },
+      {
+        "id": 4470,
+        "value": "1673-07-04",
+        "order": "4133.00000000000000000000"
+      }
+    ],
     "first_name": "Leopold Wilhelm",
     "last_name": "Königsegg-Rothenfels",
     "maiden_name": ""
@@ -1524,5 +1535,170 @@
     "first_name": "Mariana Engracia",
     "last_name": "Marquise de Los Vélez",
     "maiden_name": "de Toledo y Portugal"
+  },
+  "290": {
+    "id": 290,
+    "order": "64.00000000000000000000",
+    "label": "Alexandre II. Hippolyte Balthazar de Bournonville",
+    "lb_id": "lb-person-290",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
+  },
+  "291": {
+    "id": 291,
+    "order": "65.00000000000000000000",
+    "label": "Johann von Goëss",
+    "lb_id": "lb-person-291",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
+  },
+  "292": {
+    "id": 292,
+    "order": "66.00000000000000000000",
+    "label": "Ferdinand von Dietrichstein",
+    "lb_id": "lb-person-292",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [
+      {
+        "id": 4471,
+        "value": "1673-08-04",
+        "order": "4134.00000000000000000000"
+      },
+      {
+        "id": 4472,
+        "value": "1673-08-04",
+        "order": "4135.00000000000000000000"
+      },
+      {
+        "id": 4473,
+        "value": "1673-08-04",
+        "order": "4136.00000000000000000000"
+      },
+      {
+        "id": 4474,
+        "value": "1673-08-04",
+        "order": "4137.00000000000000000000"
+      },
+      {
+        "id": 4475,
+        "value": "1673-08-04",
+        "order": "4138.00000000000000000000"
+      },
+      {
+        "id": 4476,
+        "value": "1673-08-04",
+        "order": "4139.00000000000000000000"
+      }
+    ],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
+  },
+  "293": {
+    "id": 293,
+    "order": "67.00000000000000000000",
+    "label": "Claudia Felizitas von Österreich",
+    "lb_id": "lb-person-293",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
+  },
+  "294": {
+    "id": 294,
+    "order": "68.00000000000000000000",
+    "label": "Anna de’ Medici",
+    "lb_id": "lb-person-294",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
+  },
+  "295": {
+    "id": 295,
+    "order": "69.00000000000000000000",
+    "label": "Franz Paris Graf von Spaur",
+    "lb_id": "lb-person-295",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [
+      {
+        "id": 4627,
+        "value": "1673-11-07",
+        "order": "4290.00000000000000000000"
+      }
+    ],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
+  },
+  "296": {
+    "id": 296,
+    "order": "70.00000000000000000000",
+    "label": "Pedro Antonio de Aragón",
+    "lb_id": "lb-person-296",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [
+      {
+        "id": 4636,
+        "value": "1673-11-25",
+        "order": "4299.00000000000000000000"
+      },
+      {
+        "id": 4637,
+        "value": "1673-11-25",
+        "order": "4300.00000000000000000000"
+      },
+      {
+        "id": 4638,
+        "value": "1673-11-25",
+        "order": "4301.00000000000000000000"
+      }
+    ],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
   }
 }
