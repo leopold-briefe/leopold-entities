@@ -37073,6 +37073,15 @@
                <placeName type="destination" key="lb-place-39" ref="https://www.geonames.org/2510769/kingdom-of-spain.html">Spanien</placeName>
             </correspAction>
          </correspDesc>
+         <correspDesc xml:id="lb-ml-4664" n="Leopold I. an Ungenannt am 1673-05-31 (Spanien)">
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <date when="1673-05-31">1673-05-31</date>
+            </correspAction>
+            <correspAction type="received">
+               <placeName type="destination" key="lb-place-39" ref="https://www.geonames.org/2510769/kingdom-of-spain.html">Spanien</placeName>
+            </correspAction>
+         </correspDesc>
          <correspDesc xml:id="lb-ml-4425" n="Leopold I. an Ungenannt am 1673-06-07 (Tirol)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
@@ -37424,10 +37433,10 @@
                <placeName type="destination" key="lb-place-69" ref="https://www.geonames.org/3067696/prague.html">Prag</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4464" n="Leopold I. an Ungenannt am 1673-07-31 (Prag)">
+         <correspDesc xml:id="lb-ml-4464" n="Leopold I. an Ungenannt am 1673-07-30 (Prag)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <date when="1673-07-31">1673-07-31</date>
+               <date when="1673-07-30">1673-07-30</date>
             </correspAction>
             <correspAction type="received">
                <placeName type="destination" key="lb-place-69" ref="https://www.geonames.org/3067696/prague.html">Prag</placeName>
@@ -37467,19 +37476,19 @@
             <correspAction type="received">
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4469" n="Leopold I. an Ungenannt am 1673-07-04 (Bayern)">
+         <correspDesc xml:id="lb-ml-4469" n="Leopold I. an Ungenannt am 1673-08-04 (Bayern)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <date when="1673-07-04">1673-07-04</date>
+               <date when="1673-08-04">1673-08-04</date>
             </correspAction>
             <correspAction type="received">
                <placeName type="destination" key="lb-place-38" ref="https://www.geonames.org/2951839/bavaria.html">Bayern</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4470" n="Leopold I. an Ungenannt am 1673-07-04 (Bayern)">
+         <correspDesc xml:id="lb-ml-4470" n="Leopold I. an Ungenannt am 1673-08-04 (Bayern)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <date when="1673-07-04">1673-07-04</date>
+               <date when="1673-08-04">1673-08-04</date>
             </correspAction>
             <correspAction type="received">
                <placeName type="destination" key="lb-place-38" ref="https://www.geonames.org/2951839/bavaria.html">Bayern</placeName>
@@ -37583,27 +37592,27 @@
             <correspAction type="received">
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4482" n="Leopold I. an Ungenannt am 1673-08-05 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-ml-4482" n="Leopold I. an Ungenannt am 1673-08-07 (ohne Ortsangabe)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <date when="1673-08-05">1673-08-05</date>
+               <date when="1673-08-07">1673-08-07</date>
             </correspAction>
             <correspAction type="received">
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4483" n="Leopold I. an Ungenannt am 1673-08-05 (Prag)">
+         <correspDesc xml:id="lb-ml-4483" n="Leopold I. an Ungenannt am 1673-08-07 (Prag)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <date when="1673-08-05">1673-08-05</date>
+               <date when="1673-08-07">1673-08-07</date>
             </correspAction>
             <correspAction type="received">
                <placeName type="destination" key="lb-place-69" ref="https://www.geonames.org/3067696/prague.html">Prag</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4484" n="Leopold I. an Ungenannt am 1673-08-05 (Prag)">
+         <correspDesc xml:id="lb-ml-4484" n="Leopold I. an Ungenannt am 1673-08-07 (Prag)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <date when="1673-08-05">1673-08-05</date>
+               <date when="1673-08-07">1673-08-07</date>
             </correspAction>
             <correspAction type="received">
                <placeName type="destination" key="lb-place-69" ref="https://www.geonames.org/3067696/prague.html">Prag</placeName>
@@ -37681,13 +37690,13 @@
                <placeName type="destination" key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4493" n="Leopold I. an Ungenannt am 1673-08-16 (Steyr)">
+         <correspDesc xml:id="lb-ml-4493" n="Leopold I. an Ungenannt am 1673-08-16 (Steiermark)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-08-16">1673-08-16</date>
             </correspAction>
             <correspAction type="received">
-               <placeName type="destination" key="lb-place-146" ref="https://www.geonames.org/2764359/steyr.html">Steyr</placeName>
+               <placeName type="destination" key="lb-place-392">Steiermark</placeName>
             </correspAction>
          </correspDesc>
          <correspDesc xml:id="lb-ml-4494" n="Leopold I. an Ungenannt am 1673-08-17 (Wien)">
@@ -38212,31 +38221,31 @@
                <placeName type="destination" key="lb-place-161">Tirol</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4552" n="Leopold I. an Claudia Felizitas von Österreich am 1673-09-27 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-ml-4552" n="Leopold I. an Ungenannt am 1673-09-27 (Hof der Kaiserin Claudia Felizitas)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-09-27">1673-09-27</date>
             </correspAction>
             <correspAction type="received">
-               <persName type="addressee_stated" key="lb-person-293">Claudia Felizitas von Österreich</persName>
+               <placeName type="destination" key="lb-place-393">Hof der Kaiserin Claudia Felizitas</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4553" n="Leopold I. an Claudia Felizitas von Österreich am 1673-09-27 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-ml-4553" n="Leopold I. an Ungenannt am 1673-09-27 (Hof der Kaiserin Claudia Felizitas)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-09-27">1673-09-27</date>
             </correspAction>
             <correspAction type="received">
-               <persName type="addressee_stated" key="lb-person-293">Claudia Felizitas von Österreich</persName>
+               <placeName type="destination" key="lb-place-393">Hof der Kaiserin Claudia Felizitas</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4554" n="Leopold I. an Claudia Felizitas von Österreich am 1673-09-27 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-ml-4554" n="Leopold I. an Ungenannt am 1673-09-27 (Hof der Kaiserin Claudia Felizitas)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-09-27">1673-09-27</date>
             </correspAction>
             <correspAction type="received">
-               <persName type="addressee_stated" key="lb-person-293">Claudia Felizitas von Österreich</persName>
+               <placeName type="destination" key="lb-place-393">Hof der Kaiserin Claudia Felizitas</placeName>
             </correspAction>
          </correspDesc>
          <correspDesc xml:id="lb-ml-4555" n="Leopold I. an Ungenannt am 1673-09-28 (Wien)">
@@ -38311,31 +38320,31 @@
                <placeName type="destination" key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4563" n="Leopold I. an Claudia Felizitas von Österreich am 1673-09-29 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-ml-4563" n="Leopold I. an Ungenannt am 1673-09-29 (Hof der Kaiserin Claudia Felizitas)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-09-29">1673-09-29</date>
             </correspAction>
             <correspAction type="received">
-               <persName type="addressee_stated" key="lb-person-293">Claudia Felizitas von Österreich</persName>
+               <placeName type="destination" key="lb-place-393">Hof der Kaiserin Claudia Felizitas</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4564" n="Leopold I. an Claudia Felizitas von Österreich am 1673-09-29 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-ml-4564" n="Leopold I. an Ungenannt am 1673-09-29 (Hof der Kaiserin Claudia Felizitas)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-09-29">1673-09-29</date>
             </correspAction>
             <correspAction type="received">
-               <persName type="addressee_stated" key="lb-person-293">Claudia Felizitas von Österreich</persName>
+               <placeName type="destination" key="lb-place-393">Hof der Kaiserin Claudia Felizitas</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4565" n="Leopold I. an Claudia Felizitas von Österreich am 1673-09-29 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-ml-4565" n="Leopold I. an Ungenannt am 1673-09-29 (Hof der Kaiserin Claudia Felizitas)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-09-29">1673-09-29</date>
             </correspAction>
             <correspAction type="received">
-               <persName type="addressee_stated" key="lb-person-293">Claudia Felizitas von Österreich</persName>
+               <placeName type="destination" key="lb-place-393">Hof der Kaiserin Claudia Felizitas</placeName>
             </correspAction>
          </correspDesc>
          <correspDesc xml:id="lb-ml-4566" n="Leopold I. an Ungenannt am 1673-10-02 (Wien)">
@@ -38392,31 +38401,31 @@
                <placeName type="destination" key="lb-place-39" ref="https://www.geonames.org/2510769/kingdom-of-spain.html">Spanien</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4572" n="Leopold I. an Claudia Felizitas von Österreich am 1673-10-05 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-ml-4572" n="Leopold I. an Ungenannt am 1673-10-05 (Hof der Kaiserin Claudia Felizitas)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-10-05">1673-10-05</date>
             </correspAction>
             <correspAction type="received">
-               <persName type="addressee_stated" key="lb-person-293">Claudia Felizitas von Österreich</persName>
+               <placeName type="destination" key="lb-place-393">Hof der Kaiserin Claudia Felizitas</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4573" n="Leopold I. an Claudia Felizitas von Österreich am 1673-10-05 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-ml-4573" n="Leopold I. an Ungenannt am 1673-10-05 (Hof der Kaiserin Claudia Felizitas)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-10-05">1673-10-05</date>
             </correspAction>
             <correspAction type="received">
-               <persName type="addressee_stated" key="lb-person-293">Claudia Felizitas von Österreich</persName>
+               <placeName type="destination" key="lb-place-393">Hof der Kaiserin Claudia Felizitas</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4574" n="Leopold I. an Claudia Felizitas von Österreich am 1673-10-05 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-ml-4574" n="Leopold I. an Ungenannt am 1673-10-05 (Hof der Kaiserin Claudia Felizitas)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-10-05">1673-10-05</date>
             </correspAction>
             <correspAction type="received">
-               <persName type="addressee_stated" key="lb-person-293">Claudia Felizitas von Österreich</persName>
+               <placeName type="destination" key="lb-place-393">Hof der Kaiserin Claudia Felizitas</placeName>
             </correspAction>
          </correspDesc>
          <correspDesc xml:id="lb-ml-4575" n="Leopold I. an Ungenannt am 1673-10-05 (Wien)">
@@ -38473,40 +38482,31 @@
                <persName type="addressee_stated" key="lb-person-292">Ferdinand von Dietrichstein</persName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4662" n="Leopold I. an Ferdinand von Dietrichstein am 1673-10-07 (ohne Ortsangabe)">
-            <correspAction type="sent">
-               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <date when="1673-10-07">1673-10-07</date>
-            </correspAction>
-            <correspAction type="received">
-               <persName type="addressee_stated" key="lb-person-292">Ferdinand von Dietrichstein</persName>
-            </correspAction>
-         </correspDesc>
-         <correspDesc xml:id="lb-ml-4581" n="Leopold I. an Claudia Felizitas von Österreich am 1673-10-08 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-ml-4581" n="Leopold I. an Ungenannt am 1673-10-08 (Hof der Kaiserin Claudia Felizitas)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-10-08">1673-10-08</date>
             </correspAction>
             <correspAction type="received">
-               <persName type="addressee_stated" key="lb-person-293">Claudia Felizitas von Österreich</persName>
+               <placeName type="destination" key="lb-place-393">Hof der Kaiserin Claudia Felizitas</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4582" n="Leopold I. an Claudia Felizitas von Österreich am 1673-10-08 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-ml-4582" n="Leopold I. an Ungenannt am 1673-10-08 (Hof der Kaiserin Claudia Felizitas)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-10-08">1673-10-08</date>
             </correspAction>
             <correspAction type="received">
-               <persName type="addressee_stated" key="lb-person-293">Claudia Felizitas von Österreich</persName>
+               <placeName type="destination" key="lb-place-393">Hof der Kaiserin Claudia Felizitas</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4583" n="Leopold I. an Claudia Felizitas von Österreich am 1673-10-08 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-ml-4583" n="Leopold I. an Ungenannt am 1673-10-08 (Hof der Kaiserin Claudia Felizitas)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-10-08">1673-10-08</date>
             </correspAction>
             <correspAction type="received">
-               <persName type="addressee_stated" key="lb-person-293">Claudia Felizitas von Österreich</persName>
+               <placeName type="destination" key="lb-place-393">Hof der Kaiserin Claudia Felizitas</placeName>
             </correspAction>
          </correspDesc>
          <correspDesc xml:id="lb-ml-4584" n="Leopold I. an Ungenannt am 1673-10-09 (Wien)">
@@ -38527,58 +38527,58 @@
                <placeName type="destination" key="lb-place-228">Rom</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4586" n="Leopold I. an Claudia Felizitas von Österreich am 1673-10-10 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-ml-4586" n="Leopold I. an Ungenannt am 1673-10-10 (Hof der Kaiserin Claudia Felizitas)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-10-10">1673-10-10</date>
             </correspAction>
             <correspAction type="received">
-               <persName type="addressee_stated" key="lb-person-293">Claudia Felizitas von Österreich</persName>
+               <placeName type="destination" key="lb-place-393">Hof der Kaiserin Claudia Felizitas</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4587" n="Leopold I. an Claudia Felizitas von Österreich am 1673-10-10 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-ml-4587" n="Leopold I. an Ungenannt am 1673-10-10 (Hof der Kaiserin Claudia Felizitas)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-10-10">1673-10-10</date>
             </correspAction>
             <correspAction type="received">
-               <persName type="addressee_stated" key="lb-person-293">Claudia Felizitas von Österreich</persName>
+               <placeName type="destination" key="lb-place-393">Hof der Kaiserin Claudia Felizitas</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4588" n="Leopold I. an Claudia Felizitas von Österreich am 1673-10-11 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-ml-4588" n="Leopold I. an Ungenannt am 1673-10-11 (Hof der Kaiserin Claudia Felizitas)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-10-11">1673-10-11</date>
             </correspAction>
             <correspAction type="received">
-               <persName type="addressee_stated" key="lb-person-293">Claudia Felizitas von Österreich</persName>
+               <placeName type="destination" key="lb-place-393">Hof der Kaiserin Claudia Felizitas</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4589" n="Leopold I. an Claudia Felizitas von Österreich am 1673-10-11 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-ml-4589" n="Leopold I. an Ungenannt am 1673-10-11 (Hof der Kaiserin Claudia Felizitas)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-10-11">1673-10-11</date>
             </correspAction>
             <correspAction type="received">
-               <persName type="addressee_stated" key="lb-person-293">Claudia Felizitas von Österreich</persName>
+               <placeName type="destination" key="lb-place-393">Hof der Kaiserin Claudia Felizitas</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4590" n="Leopold I. an Claudia Felizitas von Österreich am 1673-10-13 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-ml-4590" n="Leopold I. an Ungenannt am 1673-10-13 (Hof der Kaiserin Claudia Felizitas)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-10-13">1673-10-13</date>
             </correspAction>
             <correspAction type="received">
-               <persName type="addressee_stated" key="lb-person-293">Claudia Felizitas von Österreich</persName>
+               <placeName type="destination" key="lb-place-393">Hof der Kaiserin Claudia Felizitas</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4591" n="Leopold I. an Claudia Felizitas von Österreich am 1673-10-13 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-ml-4591" n="Leopold I. an Ungenannt am 1673-10-13 (Hof der Kaiserin Claudia Felizitas)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-10-13">1673-10-13</date>
             </correspAction>
             <correspAction type="received">
-               <persName type="addressee_stated" key="lb-person-293">Claudia Felizitas von Österreich</persName>
+               <placeName type="destination" key="lb-place-393">Hof der Kaiserin Claudia Felizitas</placeName>
             </correspAction>
          </correspDesc>
          <correspDesc xml:id="lb-ml-4592" n="Leopold I. an Ungenannt am 1673-10-14 (ohne Ortsangabe)">

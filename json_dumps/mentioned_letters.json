@@ -116656,12 +116656,12 @@
         "mentioned_letters - courier": [
           {
             "id": 4469,
-            "value": "1673-07-04",
+            "value": "1673-08-04",
             "order": "4132.00000000000000000000"
           },
           {
             "id": 4470,
-            "value": "1673-07-04",
+            "value": "1673-08-04",
             "order": "4133.00000000000000000000"
           }
         ],
@@ -117024,12 +117024,12 @@
         "mentioned_letters - courier": [
           {
             "id": 4469,
-            "value": "1673-07-04",
+            "value": "1673-08-04",
             "order": "4132.00000000000000000000"
           },
           {
             "id": 4470,
-            "value": "1673-07-04",
+            "value": "1673-08-04",
             "order": "4133.00000000000000000000"
           }
         ],
@@ -117192,12 +117192,12 @@
         "mentioned_letters - courier": [
           {
             "id": 4469,
-            "value": "1673-07-04",
+            "value": "1673-08-04",
             "order": "4132.00000000000000000000"
           },
           {
             "id": 4470,
-            "value": "1673-07-04",
+            "value": "1673-08-04",
             "order": "4133.00000000000000000000"
           }
         ],
@@ -120563,6 +120563,34 @@
     "lb_id": "lb-ml-4424",
     "addressee_worked_out_source": []
   },
+  "4664": {
+    "id": 4664,
+    "order": "4087.50000000000000000000",
+    "not_before": "1673-05-31",
+    "not_after": null,
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
+      {
+        "id": 39,
+        "order": "7.00000000000000000000",
+        "label": "Spanien",
+        "lb_id": "lb-place-39",
+        "geonames_url": "https://www.geonames.org/2510769/kingdom-of-spain.html",
+        "latitude": "40.00000",
+        "longitude": "-4.00000",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "dictated_letter": false,
+    "note": "",
+    "addressee_worked_out": [],
+    "original_letter": [],
+    "divergent_letter_date": null,
+    "lb_id": "lb-ml-4664",
+    "addressee_worked_out_source": []
+  },
   "4425": {
     "id": 4425,
     "order": "4088.00000000000000000000",
@@ -121658,7 +121686,7 @@
   "4464": {
     "id": 4464,
     "order": "4127.00000000000000000000",
-    "not_before": "1673-07-31",
+    "not_before": "1673-07-30",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
@@ -121774,7 +121802,7 @@
   "4469": {
     "id": 4469,
     "order": "4132.00000000000000000000",
-    "not_before": "1673-07-04",
+    "not_before": "1673-08-04",
     "not_after": null,
     "addressee_stated": [],
     "courier": [
@@ -121808,7 +121836,7 @@
   "4470": {
     "id": 4470,
     "order": "4133.00000000000000000000",
-    "not_before": "1673-07-04",
+    "not_before": "1673-08-04",
     "not_after": null,
     "addressee_stated": [],
     "courier": [
@@ -122174,7 +122202,7 @@
   "4482": {
     "id": 4482,
     "order": "4145.00000000000000000000",
-    "not_before": "1673-08-05",
+    "not_before": "1673-08-07",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
@@ -122190,7 +122218,7 @@
   "4483": {
     "id": 4483,
     "order": "4146.00000000000000000000",
-    "not_before": "1673-08-05",
+    "not_before": "1673-08-07",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
@@ -122218,7 +122246,7 @@
   "4484": {
     "id": 4484,
     "order": "4147.00000000000000000000",
-    "not_before": "1673-08-05",
+    "not_before": "1673-08-07",
     "not_after": null,
     "addressee_stated": [],
     "courier": [],
@@ -122476,15 +122504,15 @@
     "courier": [],
     "destination": [
       {
-        "id": 146,
-        "order": "24.00000000000000000000",
-        "label": "Steyr",
-        "lb_id": "lb-place-146",
-        "geonames_url": "https://www.geonames.org/2764359/steyr.html",
-        "latitude": "48.04274",
-        "longitude": "14.42127",
+        "id": 392,
+        "order": "107.00000000000000000000",
+        "label": "Steiermark",
+        "lb_id": "lb-place-392",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
         "gnd_url": "",
-        "endonym": null
+        "endonym": ""
       }
     ],
     "dictated_letter": false,
@@ -124166,26 +124194,21 @@
     "order": "4215.00000000000000000000",
     "not_before": "1673-09-27",
     "not_after": null,
-    "addressee_stated": [
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
       {
-        "id": 293,
-        "order": "67.00000000000000000000",
-        "label": "Claudia Felizitas von Österreich",
-        "lb_id": "lb-person-293",
+        "id": 393,
+        "order": "108.00000000000000000000",
+        "label": "Hof der Kaiserin Claudia Felizitas",
+        "lb_id": "lb-place-393",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
         "gnd_url": "",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [],
-        "first_name": "",
-        "last_name": "",
-        "maiden_name": ""
+        "endonym": ""
       }
     ],
-    "courier": [],
-    "destination": [],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -124199,26 +124222,21 @@
     "order": "4216.00000000000000000000",
     "not_before": "1673-09-27",
     "not_after": null,
-    "addressee_stated": [
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
       {
-        "id": 293,
-        "order": "67.00000000000000000000",
-        "label": "Claudia Felizitas von Österreich",
-        "lb_id": "lb-person-293",
+        "id": 393,
+        "order": "108.00000000000000000000",
+        "label": "Hof der Kaiserin Claudia Felizitas",
+        "lb_id": "lb-place-393",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
         "gnd_url": "",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [],
-        "first_name": "",
-        "last_name": "",
-        "maiden_name": ""
+        "endonym": ""
       }
     ],
-    "courier": [],
-    "destination": [],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -124232,26 +124250,21 @@
     "order": "4217.00000000000000000000",
     "not_before": "1673-09-27",
     "not_after": null,
-    "addressee_stated": [
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
       {
-        "id": 293,
-        "order": "67.00000000000000000000",
-        "label": "Claudia Felizitas von Österreich",
-        "lb_id": "lb-person-293",
+        "id": 393,
+        "order": "108.00000000000000000000",
+        "label": "Hof der Kaiserin Claudia Felizitas",
+        "lb_id": "lb-place-393",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
         "gnd_url": "",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [],
-        "first_name": "",
-        "last_name": "",
-        "maiden_name": ""
+        "endonym": ""
       }
     ],
-    "courier": [],
-    "destination": [],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -124489,26 +124502,21 @@
     "order": "4226.00000000000000000000",
     "not_before": "1673-09-29",
     "not_after": null,
-    "addressee_stated": [
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
       {
-        "id": 293,
-        "order": "67.00000000000000000000",
-        "label": "Claudia Felizitas von Österreich",
-        "lb_id": "lb-person-293",
+        "id": 393,
+        "order": "108.00000000000000000000",
+        "label": "Hof der Kaiserin Claudia Felizitas",
+        "lb_id": "lb-place-393",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
         "gnd_url": "",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [],
-        "first_name": "",
-        "last_name": "",
-        "maiden_name": ""
+        "endonym": ""
       }
     ],
-    "courier": [],
-    "destination": [],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -124522,26 +124530,21 @@
     "order": "4227.00000000000000000000",
     "not_before": "1673-09-29",
     "not_after": null,
-    "addressee_stated": [
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
       {
-        "id": 293,
-        "order": "67.00000000000000000000",
-        "label": "Claudia Felizitas von Österreich",
-        "lb_id": "lb-person-293",
+        "id": 393,
+        "order": "108.00000000000000000000",
+        "label": "Hof der Kaiserin Claudia Felizitas",
+        "lb_id": "lb-place-393",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
         "gnd_url": "",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [],
-        "first_name": "",
-        "last_name": "",
-        "maiden_name": ""
+        "endonym": ""
       }
     ],
-    "courier": [],
-    "destination": [],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -124555,26 +124558,21 @@
     "order": "4228.00000000000000000000",
     "not_before": "1673-09-29",
     "not_after": null,
-    "addressee_stated": [
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
       {
-        "id": 293,
-        "order": "67.00000000000000000000",
-        "label": "Claudia Felizitas von Österreich",
-        "lb_id": "lb-person-293",
+        "id": 393,
+        "order": "108.00000000000000000000",
+        "label": "Hof der Kaiserin Claudia Felizitas",
+        "lb_id": "lb-place-393",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
         "gnd_url": "",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [],
-        "first_name": "",
-        "last_name": "",
-        "maiden_name": ""
+        "endonym": ""
       }
     ],
-    "courier": [],
-    "destination": [],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -124792,26 +124790,21 @@
     "order": "4235.00000000000000000000",
     "not_before": "1673-10-05",
     "not_after": null,
-    "addressee_stated": [
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
       {
-        "id": 293,
-        "order": "67.00000000000000000000",
-        "label": "Claudia Felizitas von Österreich",
-        "lb_id": "lb-person-293",
+        "id": 393,
+        "order": "108.00000000000000000000",
+        "label": "Hof der Kaiserin Claudia Felizitas",
+        "lb_id": "lb-place-393",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
         "gnd_url": "",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [],
-        "first_name": "",
-        "last_name": "",
-        "maiden_name": ""
+        "endonym": ""
       }
     ],
-    "courier": [],
-    "destination": [],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -124825,26 +124818,21 @@
     "order": "4236.00000000000000000000",
     "not_before": "1673-10-05",
     "not_after": null,
-    "addressee_stated": [
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
       {
-        "id": 293,
-        "order": "67.00000000000000000000",
-        "label": "Claudia Felizitas von Österreich",
-        "lb_id": "lb-person-293",
+        "id": 393,
+        "order": "108.00000000000000000000",
+        "label": "Hof der Kaiserin Claudia Felizitas",
+        "lb_id": "lb-place-393",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
         "gnd_url": "",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [],
-        "first_name": "",
-        "last_name": "",
-        "maiden_name": ""
+        "endonym": ""
       }
     ],
-    "courier": [],
-    "destination": [],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -124858,26 +124846,21 @@
     "order": "4237.00000000000000000000",
     "not_before": "1673-10-05",
     "not_after": null,
-    "addressee_stated": [
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
       {
-        "id": 293,
-        "order": "67.00000000000000000000",
-        "label": "Claudia Felizitas von Österreich",
-        "lb_id": "lb-person-293",
+        "id": 393,
+        "order": "108.00000000000000000000",
+        "label": "Hof der Kaiserin Claudia Felizitas",
+        "lb_id": "lb-place-393",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
         "gnd_url": "",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [],
-        "first_name": "",
-        "last_name": "",
-        "maiden_name": ""
+        "endonym": ""
       }
     ],
-    "courier": [],
-    "destination": [],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -125090,95 +125073,26 @@
     "lb_id": "lb-ml-4580",
     "addressee_worked_out_source": []
   },
-  "4662": {
-    "id": 4662,
-    "order": "4243.50000000000000000000",
-    "not_before": "1673-10-07",
-    "not_after": null,
-    "addressee_stated": [
-      {
-        "id": 292,
-        "order": "66.00000000000000000000",
-        "label": "Ferdinand von Dietrichstein",
-        "lb_id": "lb-person-292",
-        "gnd_url": "",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [
-          {
-            "id": 4471,
-            "value": "1673-08-04",
-            "order": "4134.00000000000000000000"
-          },
-          {
-            "id": 4472,
-            "value": "1673-08-04",
-            "order": "4135.00000000000000000000"
-          },
-          {
-            "id": 4473,
-            "value": "1673-08-04",
-            "order": "4136.00000000000000000000"
-          },
-          {
-            "id": 4474,
-            "value": "1673-08-04",
-            "order": "4137.00000000000000000000"
-          },
-          {
-            "id": 4475,
-            "value": "1673-08-04",
-            "order": "4138.00000000000000000000"
-          },
-          {
-            "id": 4476,
-            "value": "1673-08-04",
-            "order": "4139.00000000000000000000"
-          }
-        ],
-        "first_name": "",
-        "last_name": "",
-        "maiden_name": ""
-      }
-    ],
-    "courier": [],
-    "destination": [],
-    "dictated_letter": false,
-    "note": "",
-    "addressee_worked_out": [],
-    "original_letter": [],
-    "divergent_letter_date": null,
-    "lb_id": "lb-ml-4662",
-    "addressee_worked_out_source": []
-  },
   "4581": {
     "id": 4581,
     "order": "4244.00000000000000000000",
     "not_before": "1673-10-08",
     "not_after": null,
-    "addressee_stated": [
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
       {
-        "id": 293,
-        "order": "67.00000000000000000000",
-        "label": "Claudia Felizitas von Österreich",
-        "lb_id": "lb-person-293",
+        "id": 393,
+        "order": "108.00000000000000000000",
+        "label": "Hof der Kaiserin Claudia Felizitas",
+        "lb_id": "lb-place-393",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
         "gnd_url": "",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [],
-        "first_name": "",
-        "last_name": "",
-        "maiden_name": ""
+        "endonym": ""
       }
     ],
-    "courier": [],
-    "destination": [],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -125192,26 +125106,21 @@
     "order": "4245.00000000000000000000",
     "not_before": "1673-10-08",
     "not_after": null,
-    "addressee_stated": [
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
       {
-        "id": 293,
-        "order": "67.00000000000000000000",
-        "label": "Claudia Felizitas von Österreich",
-        "lb_id": "lb-person-293",
+        "id": 393,
+        "order": "108.00000000000000000000",
+        "label": "Hof der Kaiserin Claudia Felizitas",
+        "lb_id": "lb-place-393",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
         "gnd_url": "",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [],
-        "first_name": "",
-        "last_name": "",
-        "maiden_name": ""
+        "endonym": ""
       }
     ],
-    "courier": [],
-    "destination": [],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -125225,26 +125134,21 @@
     "order": "4246.00000000000000000000",
     "not_before": "1673-10-08",
     "not_after": null,
-    "addressee_stated": [
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
       {
-        "id": 293,
-        "order": "67.00000000000000000000",
-        "label": "Claudia Felizitas von Österreich",
-        "lb_id": "lb-person-293",
+        "id": 393,
+        "order": "108.00000000000000000000",
+        "label": "Hof der Kaiserin Claudia Felizitas",
+        "lb_id": "lb-place-393",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
         "gnd_url": "",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [],
-        "first_name": "",
-        "last_name": "",
-        "maiden_name": ""
+        "endonym": ""
       }
     ],
-    "courier": [],
-    "destination": [],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -125314,26 +125218,21 @@
     "order": "4249.00000000000000000000",
     "not_before": "1673-10-10",
     "not_after": null,
-    "addressee_stated": [
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
       {
-        "id": 293,
-        "order": "67.00000000000000000000",
-        "label": "Claudia Felizitas von Österreich",
-        "lb_id": "lb-person-293",
+        "id": 393,
+        "order": "108.00000000000000000000",
+        "label": "Hof der Kaiserin Claudia Felizitas",
+        "lb_id": "lb-place-393",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
         "gnd_url": "",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [],
-        "first_name": "",
-        "last_name": "",
-        "maiden_name": ""
+        "endonym": ""
       }
     ],
-    "courier": [],
-    "destination": [],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -125347,26 +125246,21 @@
     "order": "4250.00000000000000000000",
     "not_before": "1673-10-10",
     "not_after": null,
-    "addressee_stated": [
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
       {
-        "id": 293,
-        "order": "67.00000000000000000000",
-        "label": "Claudia Felizitas von Österreich",
-        "lb_id": "lb-person-293",
+        "id": 393,
+        "order": "108.00000000000000000000",
+        "label": "Hof der Kaiserin Claudia Felizitas",
+        "lb_id": "lb-place-393",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
         "gnd_url": "",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [],
-        "first_name": "",
-        "last_name": "",
-        "maiden_name": ""
+        "endonym": ""
       }
     ],
-    "courier": [],
-    "destination": [],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -125380,26 +125274,21 @@
     "order": "4251.00000000000000000000",
     "not_before": "1673-10-11",
     "not_after": null,
-    "addressee_stated": [
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
       {
-        "id": 293,
-        "order": "67.00000000000000000000",
-        "label": "Claudia Felizitas von Österreich",
-        "lb_id": "lb-person-293",
+        "id": 393,
+        "order": "108.00000000000000000000",
+        "label": "Hof der Kaiserin Claudia Felizitas",
+        "lb_id": "lb-place-393",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
         "gnd_url": "",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [],
-        "first_name": "",
-        "last_name": "",
-        "maiden_name": ""
+        "endonym": ""
       }
     ],
-    "courier": [],
-    "destination": [],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -125413,26 +125302,21 @@
     "order": "4252.00000000000000000000",
     "not_before": "1673-10-11",
     "not_after": null,
-    "addressee_stated": [
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
       {
-        "id": 293,
-        "order": "67.00000000000000000000",
-        "label": "Claudia Felizitas von Österreich",
-        "lb_id": "lb-person-293",
+        "id": 393,
+        "order": "108.00000000000000000000",
+        "label": "Hof der Kaiserin Claudia Felizitas",
+        "lb_id": "lb-place-393",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
         "gnd_url": "",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [],
-        "first_name": "",
-        "last_name": "",
-        "maiden_name": ""
+        "endonym": ""
       }
     ],
-    "courier": [],
-    "destination": [],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -125446,26 +125330,21 @@
     "order": "4253.00000000000000000000",
     "not_before": "1673-10-13",
     "not_after": null,
-    "addressee_stated": [
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
       {
-        "id": 293,
-        "order": "67.00000000000000000000",
-        "label": "Claudia Felizitas von Österreich",
-        "lb_id": "lb-person-293",
+        "id": 393,
+        "order": "108.00000000000000000000",
+        "label": "Hof der Kaiserin Claudia Felizitas",
+        "lb_id": "lb-place-393",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
         "gnd_url": "",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [],
-        "first_name": "",
-        "last_name": "",
-        "maiden_name": ""
+        "endonym": ""
       }
     ],
-    "courier": [],
-    "destination": [],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
@@ -125479,26 +125358,21 @@
     "order": "4254.00000000000000000000",
     "not_before": "1673-10-13",
     "not_after": null,
-    "addressee_stated": [
+    "addressee_stated": [],
+    "courier": [],
+    "destination": [
       {
-        "id": 293,
-        "order": "67.00000000000000000000",
-        "label": "Claudia Felizitas von Österreich",
-        "lb_id": "lb-person-293",
+        "id": 393,
+        "order": "108.00000000000000000000",
+        "label": "Hof der Kaiserin Claudia Felizitas",
+        "lb_id": "lb-place-393",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
         "gnd_url": "",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [],
-        "first_name": "",
-        "last_name": "",
-        "maiden_name": ""
+        "endonym": ""
       }
     ],
-    "courier": [],
-    "destination": [],
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],

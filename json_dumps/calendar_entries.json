@@ -111026,7 +111026,7 @@
     "id": 1479,
     "order": "1368.00000000000000000000",
     "not_before": "1673-04-03",
-    "text": "Den 3ten Aprill 1673 3 brieff an Wienn vnd 2 in Pol Pohln geschriben.",
+    "text": "Den 3ten Aprill 1673 3 brieff an Wienn vnd 2 in ~~Pol~~ Pohln geschriben.",
     "not_after": null,
     "folio": "19r",
     "file_name": "",
@@ -112058,6 +112058,28 @@
         "original_letter": [],
         "divergent_letter_date": null,
         "lb_id": "lb-ml-4424",
+        "addressee_worked_out_source": []
+      },
+      {
+        "id": 4664,
+        "order": "4087.50000000000000000000",
+        "not_before": "1673-05-31",
+        "not_after": null,
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
+          {
+            "id": 39,
+            "value": "Spanien",
+            "order": "7.00000000000000000000"
+          }
+        ],
+        "dictated_letter": false,
+        "note": "",
+        "addressee_worked_out": [],
+        "original_letter": [],
+        "divergent_letter_date": null,
+        "lb_id": "lb-ml-4664",
         "addressee_worked_out_source": []
       }
     ]
@@ -113118,8 +113140,8 @@
   "1508": {
     "id": 1508,
     "order": "1397.00000000000000000000",
-    "not_before": "1673-07-31",
-    "text": "Den 31. ein brieff auff Prag geschriben.",
+    "not_before": "1673-07-30",
+    "text": "Den 30. ein brieff auff Prag geschriben.",
     "not_after": null,
     "folio": "35v",
     "file_name": "",
@@ -113129,7 +113151,7 @@
       {
         "id": 4464,
         "order": "4127.00000000000000000000",
-        "not_before": "1673-07-31",
+        "not_before": "1673-07-30",
         "not_after": null,
         "addressee_stated": [],
         "courier": [],
@@ -113146,28 +113168,6 @@
         "original_letter": [],
         "divergent_letter_date": null,
         "lb_id": "lb-ml-4464",
-        "addressee_worked_out_source": []
-      },
-      {
-        "id": 4465,
-        "order": "4128.00000000000000000000",
-        "not_before": "1673-07-31",
-        "not_after": null,
-        "addressee_stated": [],
-        "courier": [],
-        "destination": [
-          {
-            "id": 40,
-            "value": "Polen",
-            "order": "8.00000000000000000000"
-          }
-        ],
-        "dictated_letter": false,
-        "note": "",
-        "addressee_worked_out": [],
-        "original_letter": [],
-        "divergent_letter_date": null,
-        "lb_id": "lb-ml-4465",
         "addressee_worked_out_source": []
       }
     ]
@@ -113183,28 +113183,6 @@
     "lb_id": "lb-cal-1509",
     "places": [],
     "mentioned_letters": [
-      {
-        "id": 4464,
-        "order": "4127.00000000000000000000",
-        "not_before": "1673-07-31",
-        "not_after": null,
-        "addressee_stated": [],
-        "courier": [],
-        "destination": [
-          {
-            "id": 69,
-            "value": "Prag",
-            "order": "11.00000000000000000000"
-          }
-        ],
-        "dictated_letter": false,
-        "note": "",
-        "addressee_worked_out": [],
-        "original_letter": [],
-        "divergent_letter_date": null,
-        "lb_id": "lb-ml-4464",
-        "addressee_worked_out_source": []
-      },
       {
         "id": 4465,
         "order": "4128.00000000000000000000",
@@ -113307,6 +113285,62 @@
     "lb_id": "lb-cal-1511",
     "places": [],
     "mentioned_letters": [
+      {
+        "id": 4469,
+        "order": "4132.00000000000000000000",
+        "not_before": "1673-08-04",
+        "not_after": null,
+        "addressee_stated": [],
+        "courier": [
+          {
+            "id": 288,
+            "value": "Leopold Wilhelm Graf von Königsegg-Rothenfels",
+            "order": "62.00000000000000000000"
+          }
+        ],
+        "destination": [
+          {
+            "id": 38,
+            "value": "Bayern",
+            "order": "6.00000000000000000000"
+          }
+        ],
+        "dictated_letter": false,
+        "note": "",
+        "addressee_worked_out": [],
+        "original_letter": [],
+        "divergent_letter_date": null,
+        "lb_id": "lb-ml-4469",
+        "addressee_worked_out_source": []
+      },
+      {
+        "id": 4470,
+        "order": "4133.00000000000000000000",
+        "not_before": "1673-08-04",
+        "not_after": null,
+        "addressee_stated": [],
+        "courier": [
+          {
+            "id": 288,
+            "value": "Leopold Wilhelm Graf von Königsegg-Rothenfels",
+            "order": "62.00000000000000000000"
+          }
+        ],
+        "destination": [
+          {
+            "id": 38,
+            "value": "Bayern",
+            "order": "6.00000000000000000000"
+          }
+        ],
+        "dictated_letter": false,
+        "note": "",
+        "addressee_worked_out": [],
+        "original_letter": [],
+        "divergent_letter_date": null,
+        "lb_id": "lb-ml-4470",
+        "addressee_worked_out_source": []
+      },
       {
         "id": 4471,
         "order": "4134.00000000000000000000",
@@ -113481,7 +113515,7 @@
     "id": 1512,
     "order": "1401.00000000000000000000",
     "not_before": "1673-08-05",
-    "text": "Den 5. […]. Alda nach dem essen 2 3 brieff in Spanien vnd ein auff Wien geschriben.",
+    "text": "Den 5. \\[…\\]. Alda nach dem essen ~~2~~ 3 brieff in Spanien vnd ein auff Wien geschriben.",
     "not_after": null,
     "folio": "39r",
     "file_name": "",
@@ -113575,66 +113609,6 @@
         "divergent_letter_date": null,
         "lb_id": "lb-ml-4480",
         "addressee_worked_out_source": []
-      },
-      {
-        "id": 4482,
-        "order": "4145.00000000000000000000",
-        "not_before": "1673-08-05",
-        "not_after": null,
-        "addressee_stated": [],
-        "courier": [],
-        "destination": [],
-        "dictated_letter": false,
-        "note": "",
-        "addressee_worked_out": [],
-        "original_letter": [],
-        "divergent_letter_date": null,
-        "lb_id": "lb-ml-4482",
-        "addressee_worked_out_source": []
-      },
-      {
-        "id": 4483,
-        "order": "4146.00000000000000000000",
-        "not_before": "1673-08-05",
-        "not_after": null,
-        "addressee_stated": [],
-        "courier": [],
-        "destination": [
-          {
-            "id": 69,
-            "value": "Prag",
-            "order": "11.00000000000000000000"
-          }
-        ],
-        "dictated_letter": false,
-        "note": "",
-        "addressee_worked_out": [],
-        "original_letter": [],
-        "divergent_letter_date": null,
-        "lb_id": "lb-ml-4483",
-        "addressee_worked_out_source": []
-      },
-      {
-        "id": 4484,
-        "order": "4147.00000000000000000000",
-        "not_before": "1673-08-05",
-        "not_after": null,
-        "addressee_stated": [],
-        "courier": [],
-        "destination": [
-          {
-            "id": 69,
-            "value": "Prag",
-            "order": "11.00000000000000000000"
-          }
-        ],
-        "dictated_letter": false,
-        "note": "",
-        "addressee_worked_out": [],
-        "original_letter": [],
-        "divergent_letter_date": null,
-        "lb_id": "lb-ml-4484",
-        "addressee_worked_out_source": []
       }
     ]
   },
@@ -113663,6 +113637,66 @@
         "original_letter": [],
         "divergent_letter_date": null,
         "lb_id": "lb-ml-4481",
+        "addressee_worked_out_source": []
+      },
+      {
+        "id": 4482,
+        "order": "4145.00000000000000000000",
+        "not_before": "1673-08-07",
+        "not_after": null,
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [],
+        "dictated_letter": false,
+        "note": "",
+        "addressee_worked_out": [],
+        "original_letter": [],
+        "divergent_letter_date": null,
+        "lb_id": "lb-ml-4482",
+        "addressee_worked_out_source": []
+      },
+      {
+        "id": 4483,
+        "order": "4146.00000000000000000000",
+        "not_before": "1673-08-07",
+        "not_after": null,
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
+          {
+            "id": 69,
+            "value": "Prag",
+            "order": "11.00000000000000000000"
+          }
+        ],
+        "dictated_letter": false,
+        "note": "",
+        "addressee_worked_out": [],
+        "original_letter": [],
+        "divergent_letter_date": null,
+        "lb_id": "lb-ml-4483",
+        "addressee_worked_out_source": []
+      },
+      {
+        "id": 4484,
+        "order": "4147.00000000000000000000",
+        "not_before": "1673-08-07",
+        "not_after": null,
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
+          {
+            "id": 69,
+            "value": "Prag",
+            "order": "11.00000000000000000000"
+          }
+        ],
+        "dictated_letter": false,
+        "note": "",
+        "addressee_worked_out": [],
+        "original_letter": [],
+        "divergent_letter_date": null,
+        "lb_id": "lb-ml-4484",
         "addressee_worked_out_source": []
       }
     ]
@@ -113902,9 +113936,9 @@
         "courier": [],
         "destination": [
           {
-            "id": 146,
-            "value": "Steyr",
-            "order": "24.00000000000000000000"
+            "id": 392,
+            "value": "Steiermark",
+            "order": "107.00000000000000000000"
           }
         ],
         "dictated_letter": false,
@@ -114375,7 +114409,7 @@
     "not_before": "1673-08-31",
     "text": "Den lezten […]. Item 3 brieff auff Wien, ein in Pohln vnd ei 2 in Spanien geschriben.",
     "not_after": null,
-    "folio": "44r",
+    "folio": "41v",
     "file_name": "",
     "lb_id": "lb-cal-1524",
     "places": [],
@@ -115443,15 +115477,15 @@
         "order": "4215.00000000000000000000",
         "not_before": "1673-09-27",
         "not_after": null,
-        "addressee_stated": [
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
           {
-            "id": 293,
-            "value": "Claudia Felizitas von Österreich",
-            "order": "67.00000000000000000000"
+            "id": 393,
+            "value": "Hof der Kaiserin Claudia Felizitas",
+            "order": "108.00000000000000000000"
           }
         ],
-        "courier": [],
-        "destination": [],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -115465,15 +115499,15 @@
         "order": "4216.00000000000000000000",
         "not_before": "1673-09-27",
         "not_after": null,
-        "addressee_stated": [
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
           {
-            "id": 293,
-            "value": "Claudia Felizitas von Österreich",
-            "order": "67.00000000000000000000"
+            "id": 393,
+            "value": "Hof der Kaiserin Claudia Felizitas",
+            "order": "108.00000000000000000000"
           }
         ],
-        "courier": [],
-        "destination": [],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -115487,15 +115521,15 @@
         "order": "4217.00000000000000000000",
         "not_before": "1673-09-27",
         "not_after": null,
-        "addressee_stated": [
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
           {
-            "id": 293,
-            "value": "Claudia Felizitas von Österreich",
-            "order": "67.00000000000000000000"
+            "id": 393,
+            "value": "Hof der Kaiserin Claudia Felizitas",
+            "order": "108.00000000000000000000"
           }
         ],
-        "courier": [],
-        "destination": [],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -115711,15 +115745,15 @@
         "order": "4226.00000000000000000000",
         "not_before": "1673-09-29",
         "not_after": null,
-        "addressee_stated": [
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
           {
-            "id": 293,
-            "value": "Claudia Felizitas von Österreich",
-            "order": "67.00000000000000000000"
+            "id": 393,
+            "value": "Hof der Kaiserin Claudia Felizitas",
+            "order": "108.00000000000000000000"
           }
         ],
-        "courier": [],
-        "destination": [],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -115733,15 +115767,15 @@
         "order": "4227.00000000000000000000",
         "not_before": "1673-09-29",
         "not_after": null,
-        "addressee_stated": [
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
           {
-            "id": 293,
-            "value": "Claudia Felizitas von Österreich",
-            "order": "67.00000000000000000000"
+            "id": 393,
+            "value": "Hof der Kaiserin Claudia Felizitas",
+            "order": "108.00000000000000000000"
           }
         ],
-        "courier": [],
-        "destination": [],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -115755,15 +115789,15 @@
         "order": "4228.00000000000000000000",
         "not_before": "1673-09-29",
         "not_after": null,
-        "addressee_stated": [
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
           {
-            "id": 293,
-            "value": "Claudia Felizitas von Österreich",
-            "order": "67.00000000000000000000"
+            "id": 393,
+            "value": "Hof der Kaiserin Claudia Felizitas",
+            "order": "108.00000000000000000000"
           }
         ],
-        "courier": [],
-        "destination": [],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -115948,15 +115982,15 @@
         "order": "4235.00000000000000000000",
         "not_before": "1673-10-05",
         "not_after": null,
-        "addressee_stated": [
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
           {
-            "id": 293,
-            "value": "Claudia Felizitas von Österreich",
-            "order": "67.00000000000000000000"
+            "id": 393,
+            "value": "Hof der Kaiserin Claudia Felizitas",
+            "order": "108.00000000000000000000"
           }
         ],
-        "courier": [],
-        "destination": [],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -115970,15 +116004,15 @@
         "order": "4236.00000000000000000000",
         "not_before": "1673-10-05",
         "not_after": null,
-        "addressee_stated": [
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
           {
-            "id": 293,
-            "value": "Claudia Felizitas von Österreich",
-            "order": "67.00000000000000000000"
+            "id": 393,
+            "value": "Hof der Kaiserin Claudia Felizitas",
+            "order": "108.00000000000000000000"
           }
         ],
-        "courier": [],
-        "destination": [],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -115992,15 +116026,15 @@
         "order": "4237.00000000000000000000",
         "not_before": "1673-10-05",
         "not_after": null,
-        "addressee_stated": [
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
           {
-            "id": 293,
-            "value": "Claudia Felizitas von Österreich",
-            "order": "67.00000000000000000000"
+            "id": 393,
+            "value": "Hof der Kaiserin Claudia Felizitas",
+            "order": "108.00000000000000000000"
           }
         ],
-        "courier": [],
-        "destination": [],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -116153,28 +116187,6 @@
         "divergent_letter_date": null,
         "lb_id": "lb-ml-4580",
         "addressee_worked_out_source": []
-      },
-      {
-        "id": 4662,
-        "order": "4243.50000000000000000000",
-        "not_before": "1673-10-07",
-        "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 292,
-            "value": "Ferdinand von Dietrichstein",
-            "order": "66.00000000000000000000"
-          }
-        ],
-        "courier": [],
-        "destination": [],
-        "dictated_letter": false,
-        "note": "",
-        "addressee_worked_out": [],
-        "original_letter": [],
-        "divergent_letter_date": null,
-        "lb_id": "lb-ml-4662",
-        "addressee_worked_out_source": []
       }
     ]
   },
@@ -116194,15 +116206,15 @@
         "order": "4244.00000000000000000000",
         "not_before": "1673-10-08",
         "not_after": null,
-        "addressee_stated": [
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
           {
-            "id": 293,
-            "value": "Claudia Felizitas von Österreich",
-            "order": "67.00000000000000000000"
+            "id": 393,
+            "value": "Hof der Kaiserin Claudia Felizitas",
+            "order": "108.00000000000000000000"
           }
         ],
-        "courier": [],
-        "destination": [],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -116216,15 +116228,15 @@
         "order": "4245.00000000000000000000",
         "not_before": "1673-10-08",
         "not_after": null,
-        "addressee_stated": [
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
           {
-            "id": 293,
-            "value": "Claudia Felizitas von Österreich",
-            "order": "67.00000000000000000000"
+            "id": 393,
+            "value": "Hof der Kaiserin Claudia Felizitas",
+            "order": "108.00000000000000000000"
           }
         ],
-        "courier": [],
-        "destination": [],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -116238,15 +116250,15 @@
         "order": "4246.00000000000000000000",
         "not_before": "1673-10-08",
         "not_after": null,
-        "addressee_stated": [
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
           {
-            "id": 293,
-            "value": "Claudia Felizitas von Österreich",
-            "order": "67.00000000000000000000"
+            "id": 393,
+            "value": "Hof der Kaiserin Claudia Felizitas",
+            "order": "108.00000000000000000000"
           }
         ],
-        "courier": [],
-        "destination": [],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -116330,15 +116342,15 @@
         "order": "4249.00000000000000000000",
         "not_before": "1673-10-10",
         "not_after": null,
-        "addressee_stated": [
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
           {
-            "id": 293,
-            "value": "Claudia Felizitas von Österreich",
-            "order": "67.00000000000000000000"
+            "id": 393,
+            "value": "Hof der Kaiserin Claudia Felizitas",
+            "order": "108.00000000000000000000"
           }
         ],
-        "courier": [],
-        "destination": [],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -116352,15 +116364,15 @@
         "order": "4250.00000000000000000000",
         "not_before": "1673-10-10",
         "not_after": null,
-        "addressee_stated": [
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
           {
-            "id": 293,
-            "value": "Claudia Felizitas von Österreich",
-            "order": "67.00000000000000000000"
+            "id": 393,
+            "value": "Hof der Kaiserin Claudia Felizitas",
+            "order": "108.00000000000000000000"
           }
         ],
-        "courier": [],
-        "destination": [],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -116387,15 +116399,15 @@
         "order": "4251.00000000000000000000",
         "not_before": "1673-10-11",
         "not_after": null,
-        "addressee_stated": [
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
           {
-            "id": 293,
-            "value": "Claudia Felizitas von Österreich",
-            "order": "67.00000000000000000000"
+            "id": 393,
+            "value": "Hof der Kaiserin Claudia Felizitas",
+            "order": "108.00000000000000000000"
           }
         ],
-        "courier": [],
-        "destination": [],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -116409,15 +116421,15 @@
         "order": "4252.00000000000000000000",
         "not_before": "1673-10-11",
         "not_after": null,
-        "addressee_stated": [
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
           {
-            "id": 293,
-            "value": "Claudia Felizitas von Österreich",
-            "order": "67.00000000000000000000"
+            "id": 393,
+            "value": "Hof der Kaiserin Claudia Felizitas",
+            "order": "108.00000000000000000000"
           }
         ],
-        "courier": [],
-        "destination": [],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -116444,15 +116456,15 @@
         "order": "4253.00000000000000000000",
         "not_before": "1673-10-13",
         "not_after": null,
-        "addressee_stated": [
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
           {
-            "id": 293,
-            "value": "Claudia Felizitas von Österreich",
-            "order": "67.00000000000000000000"
+            "id": 393,
+            "value": "Hof der Kaiserin Claudia Felizitas",
+            "order": "108.00000000000000000000"
           }
         ],
-        "courier": [],
-        "destination": [],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -116466,15 +116478,15 @@
         "order": "4254.00000000000000000000",
         "not_before": "1673-10-13",
         "not_after": null,
-        "addressee_stated": [
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
           {
-            "id": 293,
-            "value": "Claudia Felizitas von Österreich",
-            "order": "67.00000000000000000000"
+            "id": 393,
+            "value": "Hof der Kaiserin Claudia Felizitas",
+            "order": "108.00000000000000000000"
           }
         ],
-        "courier": [],
-        "destination": [],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -116879,9 +116891,9 @@
     "id": 1554,
     "order": "1443.00000000000000000000",
     "not_before": "1673-11-01",
-    "text": "Den ersten Novemb[ris] 1673 3 4 briev auff Wien geschriben.",
+    "text": "Den ersten Novemb\\[ris\\] 1673 ~~3~~ 4 briev auff Wien geschriben.",
     "not_after": null,
-    "folio": "54",
+    "folio": "54r",
     "file_name": "",
     "lb_id": "lb-cal-1554",
     "places": [],
@@ -116982,7 +116994,7 @@
     "not_before": "1673-11-02",
     "text": "Den 2ten 3 brieff in Spanien, ein auf Wien, 1 zue armada vnd ein auff Prag geschriben.",
     "not_after": null,
-    "folio": "54",
+    "folio": "54r",
     "file_name": "",
     "lb_id": "lb-cal-1555",
     "places": [],
@@ -117127,7 +117139,7 @@
     "not_before": "1673-11-03",
     "text": "Veneris den 3ten Novemb[ris] 1673 [...]. Alda 3 brieff in Pohln geschriben.",
     "not_after": null,
-    "folio": "54",
+    "folio": "54r",
     "file_name": "",
     "lb_id": "lb-cal-1556",
     "places": [],
@@ -117206,7 +117218,7 @@
     "not_before": "1673-11-04",
     "text": "Sabathi den 4ten […]  vnd auch 2 brieff auff Wien vnd 1 in Saxen geschriben.",
     "not_after": null,
-    "folio": "54",
+    "folio": "54r",
     "file_name": "",
     "lb_id": "lb-cal-1557",
     "places": [],
@@ -117285,7 +117297,7 @@
     "not_before": "1673-11-05",
     "text": "Solis den 5ten [...] Vnd habe ich von hir aus ein brieff der erzherzogin Anna geschriben.",
     "not_after": null,
-    "folio": "54",
+    "folio": "54r",
     "file_name": "",
     "lb_id": "lb-cal-1558",
     "places": [],

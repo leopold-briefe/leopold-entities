@@ -28383,7 +28383,7 @@
                </event>
                <event xml:id="lb-cal-1479">
                   <label>1673-04-03</label>
-                  <desc>Den 3ten Aprill 1673 3 brieff an Wienn vnd 2 in Pol Pohln geschriben.</desc>
+                  <desc>Den 3ten Aprill 1673 3 brieff an Wienn vnd 2 in <hi rend="del">Pol</hi> Pohln geschriben.</desc>
                   <listBibl>
                      <bibl>
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
@@ -28653,6 +28653,11 @@
                   <label>1673-05-31</label>
                   <desc>Den 31. 2 brieff in Spanien geschriben.</desc>
                   <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1673-05-31</date>
+                     </bibl>
                      <bibl>
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
@@ -28946,18 +28951,13 @@
                   </listBibl>
                </event>
                <event xml:id="lb-cal-1508">
-                  <label>1673-07-31</label>
-                  <desc>Den 31. ein brieff auff Prag geschriben.</desc>
+                  <label>1673-07-30</label>
+                  <desc>Den 30. ein brieff auff Prag geschriben.</desc>
                   <listBibl>
                      <bibl>
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
-                        <date>1673-07-31</date>
-                     </bibl>
-                     <bibl>
-                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-40">Polen</rs>
-                        </title>
-                        <date>1673-07-31</date>
+                        <date>1673-07-30</date>
                      </bibl>
                   </listBibl>
                </event>
@@ -28965,11 +28965,6 @@
                   <label>1673-07-31</label>
                   <desc>Den 31. ein in Pohln.</desc>
                   <listBibl>
-                     <bibl>
-                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
-                        </title>
-                        <date>1673-07-31</date>
-                     </bibl>
                      <bibl>
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-40">Polen</rs>
                         </title>
@@ -29000,6 +28995,16 @@
                   <label>1673-08-04</label>
                   <desc>Den 4ten mane 2 in Bayrn per Königseg. <hi rend="unclear">...</hi> Alda den fürsten von Dietrichstain in Tyrol despachirdt et per illum 6 litterae geschriben.</desc>
                   <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-38">Bayern</rs>
+                        </title>
+                        <date>1673-08-04</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-38">Bayern</rs>
+                        </title>
+                        <date>1673-08-04</date>
+                     </bibl>
                      <bibl>
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-161">Tirol</rs>
                         </title>
@@ -29034,7 +29039,7 @@
                </event>
                <event xml:id="lb-cal-1512">
                   <label>1673-08-05</label>
-                  <desc>Den 5. <hi rend="unclear">…</hi>. Alda nach dem essen 2 3 brieff in Spanien vnd ein auff Wien geschriben.</desc>
+                  <desc>Den 5. <hi rend="unclear">…</hi>. Alda nach dem essen <hi rend="del">2</hi> 3 brieff in Spanien vnd ein auff Wien geschriben.</desc>
                   <listBibl>
                      <bibl>
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
@@ -29056,20 +29061,6 @@
                         </title>
                         <date>1673-08-05</date>
                      </bibl>
-                     <bibl>
-                        <title>Leopold an Unbekannt</title>
-                        <date>1673-08-05</date>
-                     </bibl>
-                     <bibl>
-                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
-                        </title>
-                        <date>1673-08-05</date>
-                     </bibl>
-                     <bibl>
-                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
-                        </title>
-                        <date>1673-08-05</date>
-                     </bibl>
                   </listBibl>
                </event>
                <event xml:id="lb-cal-1513">
@@ -29078,6 +29069,20 @@
                   <listBibl>
                      <bibl>
                         <title>Leopold an Unbekannt</title>
+                        <date>1673-08-07</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>1673-08-07</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1673-08-07</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
                         <date>1673-08-07</date>
                      </bibl>
                   </listBibl>
@@ -29145,7 +29150,7 @@
                   <desc>Den 16. <hi rend="unclear">…</hi>. Alda habe ich ein brieff geschriben in Steur.</desc>
                   <listBibl>
                      <bibl>
-                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-146">Steyr</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-392">Steiermark</rs>
                         </title>
                         <date>1673-08-16</date>
                      </bibl>
@@ -29554,17 +29559,17 @@
                   <desc>Mercurij den 27. Sept<hi rend="unclear">embris</hi> 1673 <hi rend="unclear">…</hi>. Auch noch 3 brieff der brautt entgegen geschriben.</desc>
                   <listBibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-293">Claudia Felizitas von Österreich</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-393">Hof der Kaiserin Claudia Felizitas</rs>
                         </title>
                         <date>1673-09-27</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-293">Claudia Felizitas von Österreich</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-393">Hof der Kaiserin Claudia Felizitas</rs>
                         </title>
                         <date>1673-09-27</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-293">Claudia Felizitas von Österreich</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-393">Hof der Kaiserin Claudia Felizitas</rs>
                         </title>
                         <date>1673-09-27</date>
                      </bibl>
@@ -29621,17 +29626,17 @@
                         <date>1673-09-29</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-293">Claudia Felizitas von Österreich</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-393">Hof der Kaiserin Claudia Felizitas</rs>
                         </title>
                         <date>1673-09-29</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-293">Claudia Felizitas von Österreich</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-393">Hof der Kaiserin Claudia Felizitas</rs>
                         </title>
                         <date>1673-09-29</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-293">Claudia Felizitas von Österreich</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-393">Hof der Kaiserin Claudia Felizitas</rs>
                         </title>
                         <date>1673-09-29</date>
                      </bibl>
@@ -29684,17 +29689,17 @@
                   <desc>Den 5. 3 brieff obviam sponsae et 5 auff Wien geschriben.</desc>
                   <listBibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-293">Claudia Felizitas von Österreich</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-393">Hof der Kaiserin Claudia Felizitas</rs>
                         </title>
                         <date>1673-10-05</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-293">Claudia Felizitas von Österreich</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-393">Hof der Kaiserin Claudia Felizitas</rs>
                         </title>
                         <date>1673-10-05</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-293">Claudia Felizitas von Österreich</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-393">Hof der Kaiserin Claudia Felizitas</rs>
                         </title>
                         <date>1673-10-05</date>
                      </bibl>
@@ -29734,11 +29739,6 @@
                         </title>
                         <date>1673-10-07</date>
                      </bibl>
-                     <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-292">Ferdinand von Dietrichstein</rs>
-                        </title>
-                        <date>1673-10-07</date>
-                     </bibl>
                   </listBibl>
                </event>
                <event xml:id="lb-cal-1543">
@@ -29746,17 +29746,17 @@
                   <desc>Den 8. 3 brieff obviam sponsae.</desc>
                   <listBibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-293">Claudia Felizitas von Österreich</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-393">Hof der Kaiserin Claudia Felizitas</rs>
                         </title>
                         <date>1673-10-08</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-293">Claudia Felizitas von Österreich</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-393">Hof der Kaiserin Claudia Felizitas</rs>
                         </title>
                         <date>1673-10-08</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-293">Claudia Felizitas von Österreich</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-393">Hof der Kaiserin Claudia Felizitas</rs>
                         </title>
                         <date>1673-10-08</date>
                      </bibl>
@@ -29783,12 +29783,12 @@
                         <date>1673-10-10</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-293">Claudia Felizitas von Österreich</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-393">Hof der Kaiserin Claudia Felizitas</rs>
                         </title>
                         <date>1673-10-10</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-293">Claudia Felizitas von Österreich</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-393">Hof der Kaiserin Claudia Felizitas</rs>
                         </title>
                         <date>1673-10-10</date>
                      </bibl>
@@ -29799,12 +29799,12 @@
                   <desc>Den 11. abermal 2 obviam sponsae.</desc>
                   <listBibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-293">Claudia Felizitas von Österreich</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-393">Hof der Kaiserin Claudia Felizitas</rs>
                         </title>
                         <date>1673-10-11</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-293">Claudia Felizitas von Österreich</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-393">Hof der Kaiserin Claudia Felizitas</rs>
                         </title>
                         <date>1673-10-11</date>
                      </bibl>
@@ -29815,12 +29815,12 @@
                   <desc>Den 13. abermal 2 eidem.</desc>
                   <listBibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-293">Claudia Felizitas von Österreich</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-393">Hof der Kaiserin Claudia Felizitas</rs>
                         </title>
                         <date>1673-10-13</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-293">Claudia Felizitas von Österreich</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-393">Hof der Kaiserin Claudia Felizitas</rs>
                         </title>
                         <date>1673-10-13</date>
                      </bibl>
@@ -29936,7 +29936,7 @@
                </event>
                <event xml:id="lb-cal-1554">
                   <label>1673-11-01</label>
-                  <desc>Den ersten Novemb<hi rend="unclear">ris</hi> 1673 3 4 briev auff Wien geschriben.</desc>
+                  <desc>Den ersten Novemb<hi rend="unclear">ris</hi> 1673 <hi rend="del">3</hi> 4 briev auff Wien geschriben.</desc>
                   <listBibl>
                      <bibl>
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
