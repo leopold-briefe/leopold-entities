@@ -36200,7 +36200,7 @@
                <placeName type="destination" key="lb-place-179">Köln</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4323" n="Leopold I. an Ungenannt am 1673-01-04 (Prag)">
+         <correspDesc xml:id="lb-ml-4323" corresp="#lb-00590" n="Leopold I. an Ungenannt am 1673-01-04 (Prag)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-01-04">1673-01-04</date>
@@ -36236,7 +36236,7 @@
                <placeName type="destination" key="lb-place-40" ref="https://www.geonames.org/798544/republic-of-poland.html">Polen</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4327" n="Leopold I. an Ungenannt am 1673-01-11 (Spanien)">
+         <correspDesc xml:id="lb-ml-4327" corresp="#lb-01236" n="Leopold I. an Ungenannt am 1673-01-11 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-01-11">1673-01-11</date>
@@ -36281,10 +36281,10 @@
                <placeName type="destination" key="lb-place-40" ref="https://www.geonames.org/798544/republic-of-poland.html">Polen</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4337" n="Leopold I. an Ungenannt am 1673-01-21 (Prag)">
+         <correspDesc xml:id="lb-ml-4337" corresp="#lb-00589" n="Leopold I. an Ungenannt am 1673-01-22 (Prag)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <date when="1673-01-21">1673-01-21</date>
+               <date when="1673-01-22">1673-01-22</date>
             </correspAction>
             <correspAction type="received">
                <placeName type="destination" key="lb-place-69" ref="https://www.geonames.org/3067696/prague.html">Prag</placeName>
@@ -36308,7 +36308,7 @@
                <placeName type="destination" key="lb-place-161">Tirol</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4342" n="Leopold I. an Ungenannt am 1673-01-25 (Spanien)">
+         <correspDesc xml:id="lb-ml-4342" corresp="#lb-01237" n="Leopold I. an Ungenannt am 1673-01-25 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-01-25">1673-01-25</date>
@@ -36389,10 +36389,10 @@
                <persName type="addressee_stated" key="lb-person-79">Raimondo Montecuccoli</persName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4347" n="Leopold I. an Ungenannt am 1673-02-08 (Spanien)">
+         <correspDesc xml:id="lb-ml-4347" corresp="#lb-01238" n="Leopold I. an Ungenannt am 1673-02-09 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <date when="1673-02-08">1673-02-08</date>
+               <date when="1673-02-09">1673-02-09</date>
             </correspAction>
             <correspAction type="received">
                <placeName type="destination" key="lb-place-39" ref="https://www.geonames.org/2510769/kingdom-of-spain.html">Spanien</placeName>
@@ -36407,7 +36407,7 @@
                <placeName type="destination" key="lb-place-39" ref="https://www.geonames.org/2510769/kingdom-of-spain.html">Spanien</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4351" n="Leopold I. an Ungenannt am 1673-02-15 (Prag)">
+         <correspDesc xml:id="lb-ml-4351" corresp="#lb-00596" n="Leopold I. an Ungenannt am 1673-02-15 (Prag)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-02-15">1673-02-15</date>
@@ -36461,7 +36461,7 @@
                <placeName type="destination" key="lb-place-40" ref="https://www.geonames.org/798544/republic-of-poland.html">Polen</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4357" n="Leopold I. an Ungenannt am 1673-02-22 (Spanien)">
+         <correspDesc xml:id="lb-ml-4357" corresp="#lb-01239" n="Leopold I. an Ungenannt am 1673-02-22 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-02-22">1673-02-22</date>
@@ -36506,7 +36506,7 @@
                <placeName type="destination" key="lb-place-161">Tirol</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4362" n="Leopold I. an Ungenannt am 1673-03-08 (Spanien)">
+         <correspDesc xml:id="lb-ml-4362" corresp="#lb-01242" n="Leopold I. an Ungenannt am 1673-03-08 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-03-08">1673-03-08</date>
@@ -36521,6 +36521,7 @@
                <date when="1673-03-08">1673-03-08</date>
             </correspAction>
             <correspAction type="received">
+               <persName type="addressee_worked_out" key="lb-person-75" ref="https://d-nb.info/gnd/118781863">Maria Anna (Mariana) von Österreich</persName>
                <placeName type="destination" key="lb-place-39" ref="https://www.geonames.org/2510769/kingdom-of-spain.html">Spanien</placeName>
             </correspAction>
          </correspDesc>
@@ -36596,7 +36597,7 @@
                <placeName type="destination" key="lb-place-160">Innsbruck</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4372" n="Leopold I. an Ungenannt am 1673-03-14 (Spanien)">
+         <correspDesc xml:id="lb-ml-4372" corresp="#lb-01243" n="Leopold I. an Ungenannt am 1673-03-14 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-03-14">1673-03-14</date>
@@ -36641,7 +36642,7 @@
                <placeName type="destination" key="lb-place-37" ref="https://www.geonames.org/3174051/mantua.html">Mantua</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4377" n="Leopold I. an Ungenannt am 1673-03-22 (Spanien)">
+         <correspDesc xml:id="lb-ml-4377" corresp="#lb-01244" n="Leopold I. an Ungenannt am 1673-03-22 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-03-22">1673-03-22</date>
@@ -36668,7 +36669,7 @@
                <placeName type="destination" key="lb-place-40" ref="https://www.geonames.org/798544/republic-of-poland.html">Polen</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4381" n="Leopold I. an Ungenannt am 1673-03-25 (Prag)">
+         <correspDesc xml:id="lb-ml-4381" corresp="#lb-00597" n="Leopold I. an Ungenannt am 1673-03-25 (Prag)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-03-25">1673-03-25</date>
@@ -36767,10 +36768,10 @@
                <placeName type="destination" key="lb-place-40" ref="https://www.geonames.org/798544/republic-of-poland.html">Polen</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4392" n="Leopold I. an Ungenannt am 1673-04-05 (Spanien)">
+         <correspDesc xml:id="lb-ml-4392" corresp="#lb-01245" n="Leopold I. an Ungenannt am 1673-04-06 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <date when="1673-04-05">1673-04-05</date>
+               <date when="1673-04-06">1673-04-06</date>
             </correspAction>
             <correspAction type="received">
                <placeName type="destination" key="lb-place-39" ref="https://www.geonames.org/2510769/kingdom-of-spain.html">Spanien</placeName>
@@ -36782,6 +36783,7 @@
                <date when="1673-04-05">1673-04-05</date>
             </correspAction>
             <correspAction type="received">
+               <persName type="addressee_worked_out" key="lb-person-75" ref="https://d-nb.info/gnd/118781863">Maria Anna (Mariana) von Österreich</persName>
                <placeName type="destination" key="lb-place-39" ref="https://www.geonames.org/2510769/kingdom-of-spain.html">Spanien</placeName>
             </correspAction>
          </correspDesc>
@@ -36857,7 +36859,7 @@
                <persName type="addressee_stated" key="lb-person-291">Johann von Goëss</persName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4402" n="Leopold I. an Ungenannt am 1673-04-20 (Spanien)">
+         <correspDesc xml:id="lb-ml-4402" corresp="#lb-01246" n="Leopold I. an Ungenannt am 1673-04-20 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-04-20">1673-04-20</date>
@@ -36872,10 +36874,11 @@
                <date when="1673-04-20">1673-04-20</date>
             </correspAction>
             <correspAction type="received">
+               <persName type="addressee_worked_out" key="lb-person-75" ref="https://d-nb.info/gnd/118781863">Maria Anna (Mariana) von Österreich</persName>
                <placeName type="destination" key="lb-place-39" ref="https://www.geonames.org/2510769/kingdom-of-spain.html">Spanien</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4404" n="Leopold I. an Ungenannt am 1673-04-26 (Prag)">
+         <correspDesc xml:id="lb-ml-4404" corresp="#lb-00598" n="Leopold I. an Ungenannt am 1673-04-26 (Prag)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-04-26">1673-04-26</date>
@@ -36929,10 +36932,10 @@
                <placeName type="destination" key="lb-place-40" ref="https://www.geonames.org/798544/republic-of-poland.html">Polen</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4409" n="Leopold I. an Ungenannt am 1673-05-03 (Spanien)">
+         <correspDesc xml:id="lb-ml-4409" corresp="#lb-01247" n="Leopold I. an Ungenannt am 1673-05-04 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <date when="1673-05-03">1673-05-03</date>
+               <date when="1673-05-04">1673-05-04</date>
             </correspAction>
             <correspAction type="received">
                <placeName type="destination" key="lb-place-39" ref="https://www.geonames.org/2510769/kingdom-of-spain.html">Spanien</placeName>
@@ -36944,6 +36947,7 @@
                <date when="1673-05-03">1673-05-03</date>
             </correspAction>
             <correspAction type="received">
+               <persName type="addressee_worked_out" key="lb-person-75" ref="https://d-nb.info/gnd/118781863">Maria Anna (Mariana) von Österreich</persName>
                <placeName type="destination" key="lb-place-39" ref="https://www.geonames.org/2510769/kingdom-of-spain.html">Spanien</placeName>
             </correspAction>
          </correspDesc>
@@ -36965,10 +36969,10 @@
                <placeName type="destination" key="lb-place-69" ref="https://www.geonames.org/3067696/prague.html">Prag</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4413" n="Leopold I. an Ungenannt am 1673-05-17 (Spanien)">
+         <correspDesc xml:id="lb-ml-4413" corresp="#lb-01248" n="Leopold I. an Ungenannt am 1673-05-18 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <date when="1673-05-17">1673-05-17</date>
+               <date when="1673-05-18">1673-05-18</date>
             </correspAction>
             <correspAction type="received">
                <placeName type="destination" key="lb-place-39" ref="https://www.geonames.org/2510769/kingdom-of-spain.html">Spanien</placeName>
@@ -37019,7 +37023,7 @@
                <placeName type="destination" key="lb-place-40" ref="https://www.geonames.org/798544/republic-of-poland.html">Polen</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4419" n="Leopold I. an Ungenannt am 1673-05-24 (Prag)">
+         <correspDesc xml:id="lb-ml-4419" corresp="#lb-00595" n="Leopold I. an Ungenannt am 1673-05-24 (Prag)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-05-24">1673-05-24</date>
@@ -37064,7 +37068,7 @@
                <placeName type="destination" key="lb-place-40" ref="https://www.geonames.org/798544/republic-of-poland.html">Polen</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4424" n="Leopold I. an Ungenannt am 1673-05-31 (Spanien)">
+         <correspDesc xml:id="lb-ml-4424" corresp="#lb-01249" n="Leopold I. an Ungenannt am 1673-05-31 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-05-31">1673-05-31</date>
@@ -37109,7 +37113,7 @@
                <placeName type="destination" key="lb-place-40" ref="https://www.geonames.org/798544/republic-of-poland.html">Polen</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4428" n="Leopold I. an Ungenannt am 1673-06-12 (Spanien)">
+         <correspDesc xml:id="lb-ml-4428" corresp="#lb-01250" n="Leopold I. an Ungenannt am 1673-06-12 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-06-12">1673-06-12</date>
@@ -37145,7 +37149,7 @@
                <placeName type="destination" key="lb-place-39" ref="https://www.geonames.org/2510769/kingdom-of-spain.html">Spanien</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4432" n="Leopold I. an Ungenannt am 1673-06-14 (Prag)">
+         <correspDesc xml:id="lb-ml-4432" corresp="#lb-00594" n="Leopold I. an Ungenannt am 1673-06-14 (Prag)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-06-14">1673-06-14</date>
@@ -37163,7 +37167,7 @@
                <placeName type="destination" key="lb-place-69" ref="https://www.geonames.org/3067696/prague.html">Prag</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4434" n="Leopold I. an Ungenannt am 1673-06-17 (Böhmen)">
+         <correspDesc xml:id="lb-ml-4434" corresp="#lb-00592" n="Leopold I. an Ungenannt am 1673-06-17 (Böhmen)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-06-17">1673-06-17</date>
@@ -37172,7 +37176,7 @@
                <placeName type="destination" key="lb-place-275">Böhmen</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4435" n="Leopold I. an Ungenannt am 1673-06-17 (Böhmen)">
+         <correspDesc xml:id="lb-ml-4435" corresp="#lb-00593" n="Leopold I. an Ungenannt am 1673-06-17 (Böhmen)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-06-17">1673-06-17</date>
@@ -37244,7 +37248,7 @@
                <placeName type="destination" key="lb-place-40" ref="https://www.geonames.org/798544/republic-of-poland.html">Polen</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4443" n="Leopold I. an Ungenannt am 1673-06-29 (Spanien)">
+         <correspDesc xml:id="lb-ml-4443" corresp="#lb-01252" n="Leopold I. an Ungenannt am 1673-06-29 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-06-29">1673-06-29</date>
@@ -37307,7 +37311,7 @@
                <placeName type="destination" key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4450" n="Leopold I. an Ungenannt am 1673-07-05 (Prag)">
+         <correspDesc xml:id="lb-ml-4450" corresp="#lb-00591" n="Leopold I. an Ungenannt am 1673-07-05 (Prag)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-07-05">1673-07-05</date>
@@ -37343,7 +37347,7 @@
                <placeName type="destination" key="lb-place-69" ref="https://www.geonames.org/3067696/prague.html">Prag</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4454" n="Leopold I. an Ungenannt am 1673-07-12 (Spanien)">
+         <correspDesc xml:id="lb-ml-4454" corresp="#lb-01253" n="Leopold I. an Ungenannt am 1673-07-12 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-07-12">1673-07-12</date>
@@ -37388,7 +37392,7 @@
                <placeName type="destination" key="lb-place-275">Böhmen</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4459" n="Leopold I. an Ungenannt am 1673-07-26 (Spanien)">
+         <correspDesc xml:id="lb-ml-4459" corresp="#lb-01254" n="Leopold I. an Ungenannt am 1673-07-26 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-07-26">1673-07-26</date>
@@ -37548,10 +37552,10 @@
                <placeName type="destination" key="lb-place-161">Tirol</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4477" n="Leopold I. an Ungenannt am 1673-08-05 (Spanien)">
+         <correspDesc xml:id="lb-ml-4477" corresp="#lb-01255" n="Leopold I. an Ungenannt am 1673-08-04 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <date when="1673-08-05">1673-08-05</date>
+               <date when="1673-08-04">1673-08-04</date>
             </correspAction>
             <correspAction type="received">
                <placeName type="destination" key="lb-place-39" ref="https://www.geonames.org/2510769/kingdom-of-spain.html">Spanien</placeName>
@@ -37618,7 +37622,7 @@
                <placeName type="destination" key="lb-place-69" ref="https://www.geonames.org/3067696/prague.html">Prag</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4485" n="Leopold I. an Ungenannt am 1673-08-09 (Spanien)">
+         <correspDesc xml:id="lb-ml-4485" corresp="#lb-01256" n="Leopold I. an Ungenannt am 1673-08-09 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-08-09">1673-08-09</date>
@@ -37771,10 +37775,10 @@
                <placeName type="destination" key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4502" n="Leopold I. an Ungenannt am 1673-08-26 (Spanien)">
+         <correspDesc xml:id="lb-ml-4502" corresp="#lb-01257" n="Leopold I. an Ungenannt am 1673-08-25 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <date when="1673-08-26">1673-08-26</date>
+               <date when="1673-08-25">1673-08-25</date>
             </correspAction>
             <correspAction type="received">
                <placeName type="destination" key="lb-place-39" ref="https://www.geonames.org/2510769/kingdom-of-spain.html">Spanien</placeName>
@@ -37888,7 +37892,7 @@
                <placeName type="destination" key="lb-place-40" ref="https://www.geonames.org/798544/republic-of-poland.html">Polen</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4515" n="Leopold I. an Ungenannt am 1673-08-31 (Spanien)">
+         <correspDesc xml:id="lb-ml-4515" corresp="#lb-01258" n="Leopold I. an Ungenannt am 1673-08-31 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-08-31">1673-08-31</date>
@@ -37942,7 +37946,7 @@
                <placeName type="destination" key="lb-place-109" ref="https://www.geonames.org/2778067/graz.html">Graz</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4521" n="Leopold I. an Ungenannt am 1673-09-06 (Spanien)">
+         <correspDesc xml:id="lb-ml-4521" corresp="#lb-01259" n="Leopold I. an Ungenannt am 1673-09-06 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-09-06">1673-09-06</date>
@@ -38176,10 +38180,10 @@
                <placeName type="destination" key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4547" n="Leopold I. an Ungenannt am 1673-09-20 (Spanien)">
+         <correspDesc xml:id="lb-ml-4547" corresp="#lb-01260" n="Leopold I. an Ungenannt am 1673-09-21 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <date when="1673-09-20">1673-09-20</date>
+               <date when="1673-09-21">1673-09-21</date>
             </correspAction>
             <correspAction type="received">
                <placeName type="destination" key="lb-place-39" ref="https://www.geonames.org/2510769/kingdom-of-spain.html">Spanien</placeName>
@@ -38383,7 +38387,7 @@
                <persName type="addressee_stated" key="lb-person-292">Ferdinand von Dietrichstein</persName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4570" n="Leopold I. an Ungenannt am 1673-10-04 (Spanien)">
+         <correspDesc xml:id="lb-ml-4570" corresp="#lb-01261" n="Leopold I. an Ungenannt am 1673-10-04 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-10-04">1673-10-04</date>
@@ -38398,6 +38402,7 @@
                <date when="1673-10-04">1673-10-04</date>
             </correspAction>
             <correspAction type="received">
+               <persName type="addressee_worked_out" key="lb-person-75" ref="https://d-nb.info/gnd/118781863">Maria Anna (Mariana) von Österreich</persName>
                <placeName type="destination" key="lb-place-39" ref="https://www.geonames.org/2510769/kingdom-of-spain.html">Spanien</placeName>
             </correspAction>
          </correspDesc>
@@ -38623,10 +38628,10 @@
                <placeName type="destination" key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4597" n="Leopold I. an Ungenannt am 1673-10-18 (Spanien)">
+         <correspDesc xml:id="lb-ml-4597" corresp="#lb-01262" n="Leopold I. an Ungenannt am 1673-10-19 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <date when="1673-10-18">1673-10-18</date>
+               <date when="1673-10-19">1673-10-19</date>
             </correspAction>
             <correspAction type="received">
                <placeName type="destination" key="lb-place-39" ref="https://www.geonames.org/2510769/kingdom-of-spain.html">Spanien</placeName>
@@ -38749,7 +38754,7 @@
                <placeName type="destination" key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4611" n="Leopold I. an Ungenannt am 1673-11-02 (Spanien)">
+         <correspDesc xml:id="lb-ml-4611" corresp="#lb-01263" n="Leopold I. an Ungenannt am 1673-11-02 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-11-02">1673-11-02</date>
@@ -38929,7 +38934,7 @@
                <placeName type="destination" key="lb-place-161">Tirol</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4631" n="Leopold I. an Ungenannt am 1673-11-16 (Spanien)">
+         <correspDesc xml:id="lb-ml-4631" corresp="#lb-01264" n="Leopold I. an Ungenannt am 1673-11-16 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-11-16">1673-11-16</date>
@@ -39001,7 +39006,7 @@
                <placeName type="destination" key="lb-place-39" ref="https://www.geonames.org/2510769/kingdom-of-spain.html">Spanien</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4639" n="Leopold I. an Ungenannt am 1673-11-30 (Spanien)">
+         <correspDesc xml:id="lb-ml-4639" corresp="#lb-01265" n="Leopold I. an Ungenannt am 1673-11-30 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-11-30">1673-11-30</date>
@@ -39073,7 +39078,7 @@
                <placeName type="destination" key="lb-place-40" ref="https://www.geonames.org/798544/republic-of-poland.html">Polen</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4647" n="Leopold I. an Ungenannt am 1673-12-14 (Spanien)">
+         <correspDesc xml:id="lb-ml-4647" corresp="#lb-01266" n="Leopold I. an Ungenannt am 1673-12-14 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-12-14">1673-12-14</date>
@@ -39145,7 +39150,7 @@
                <placeName type="destination" key="lb-place-69" ref="https://www.geonames.org/3067696/prague.html">Prag</placeName>
             </correspAction>
          </correspDesc>
-         <correspDesc xml:id="lb-ml-4655" n="Leopold I. an Ungenannt am 1673-12-28 (Spanien)">
+         <correspDesc xml:id="lb-ml-4655" corresp="#lb-01267" n="Leopold I. an Ungenannt am 1673-12-28 (Spanien)">
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <date when="1673-12-28">1673-12-28</date>

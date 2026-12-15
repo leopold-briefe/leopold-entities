@@ -606,8 +606,36 @@
                <person xml:id="lb-person-295" n="Franz Paris Graf von Spaur">
                   <persName type="preferred">Franz Paris Graf von Spaur</persName>
                </person>
-               <person xml:id="lb-person-296" n="Pedro Antonio de Aragón">
-                  <persName type="preferred">Pedro Antonio de Aragón</persName>
+               <person xml:id="lb-person-296" n="José Pimentel, Marqués de Povar">
+                  <persName type="preferred">José Pimentel, Marqués de Povar</persName>
+               </person>
+               <person xml:id="lb-person-297" n="Felix Coronino">
+                  <persName type="preferred">Felix Coronino</persName>
+                  <persName type="parts">
+                     <forename>Felix</forename>
+                     <surname>Coronini</surname>
+                  </persName>
+               </person>
+               <person xml:id="lb-person-298" n="Pedro Ronquillo Briceño">
+                  <persName type="preferred">Pedro Ronquillo Briceño</persName>
+                  <persName type="parts">
+                     <forename>Pedro</forename>
+                     <surname>Ronquillo Briceño</surname>
+                  </persName>
+               </person>
+               <person xml:id="lb-person-299" n="Margarita Teresa de Eril">
+                  <persName type="preferred">Margarita Teresa de Eril</persName>
+                  <persName type="parts">
+                     <forename>Margarita Teresa</forename>
+                     <surname>Eril</surname>
+                  </persName>
+               </person>
+               <person xml:id="lb-person-300" n="Peter Ignaz Freiherr von Stomb">
+                  <persName type="preferred">Peter Ignaz Freiherr von Stomb</persName>
+                  <persName type="parts">
+                     <forename>Peter Ignaz</forename>
+                     <surname>Stomb</surname>
+                  </persName>
                </person>
             </listPerson>
          </div>
