@@ -1712,7 +1712,13 @@
     "place_of_death": [],
     "date_of_death": null,
     "wikidata_url": "",
-    "mentioned_letters - courier": [],
+    "mentioned_letters - courier": [
+      {
+        "id": 4721,
+        "value": "1674-02-14",
+        "order": "4349.00000000000000000000"
+      }
+    ],
     "first_name": "Felix",
     "last_name": "Coronini",
     "maiden_name": ""
@@ -1760,9 +1766,106 @@
     "place_of_death": [],
     "date_of_death": null,
     "wikidata_url": "",
-    "mentioned_letters - courier": [],
+    "mentioned_letters - courier": [
+      {
+        "id": 4788,
+        "value": "1674-06-21",
+        "order": "4416.00000000000000000000"
+      },
+      {
+        "id": 4789,
+        "value": "1674-06-21",
+        "order": "4417.00000000000000000000"
+      }
+    ],
     "first_name": "Peter Ignaz",
     "last_name": "Stomb",
+    "maiden_name": ""
+  },
+  "333": {
+    "id": 333,
+    "order": "75.00000000000000000000",
+    "label": "Don Pedro Ronquillo",
+    "lb_id": "lb-person-333",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [
+      {
+        "id": 4748,
+        "value": "1674-04-01",
+        "order": "4376.00000000000000000000"
+      }
+    ],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
+  },
+  "334": {
+    "id": 334,
+    "order": "76.00000000000000000000",
+    "label": "Jean-Louis Raduit de Souches",
+    "lb_id": "lb-person-334",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
+  },
+  "335": {
+    "id": 335,
+    "order": "77.00000000000000000000",
+    "label": "Ernst Adalbert von Harrach",
+    "lb_id": "lb-person-335",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [],
+    "first_name": "Ernst Adalbert",
+    "last_name": "Harrach",
+    "maiden_name": ""
+  },
+  "337": {
+    "id": 337,
+    "order": "79.00000000000000000000",
+    "label": "Aloys Thomas Raimund von Harrach",
+    "lb_id": "lb-person-337",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [],
+    "first_name": "Aloys Thomas Raimund",
+    "last_name": "Harrach",
+    "maiden_name": ""
+  },
+  "338": {
+    "id": 338,
+    "order": "80.00000000000000000000",
+    "label": "",
+    "lb_id": "lb-person-338",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [],
+    "first_name": "",
+    "last_name": "",
     "maiden_name": ""
   }
 }
