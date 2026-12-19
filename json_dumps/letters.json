@@ -183760,6 +183760,636 @@
   "1883": {
     "id": 1883,
     "order": "1128.00000000000000000000",
+    "lb_id": "lb-01620",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 119,
+        "order": "21.00000000000000000000",
+        "label": "Ferdinand Bonaventura von Harrach",
+        "lb_id": "lb-person-119",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [
+          {
+            "id": 968,
+            "value": "1661-04-29",
+            "order": "896.00000000000000000000"
+          },
+          {
+            "id": 969,
+            "value": "1661-04-29",
+            "order": "897.00000000000000000000"
+          },
+          {
+            "id": 970,
+            "value": "1661-04-29",
+            "order": "898.00000000000000000000"
+          }
+        ],
+        "first_name": "Ferdinand Bonaventura von",
+        "last_name": "Harrach",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1665-08-05",
+    "not_after": "1665-08-05",
+    "written_date": "5. August 1665",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 71,
+        "order": "6.00000000000000000000",
+        "abbr": "ÖStA, AVA",
+        "label": "Österreichisches Staatsarchiv, Allgemeines Verwaltungsarchiv",
+        "lb_id": "lb-org-71",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [],
+        "has_license": "",
+        "translation": ""
+      }
+    ],
+    "collection": "FA Harrach",
+    "signatur": "K. 206, H. 12",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Wienn",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1884": {
+    "id": 1884,
+    "order": "1129.00000000000000000000",
+    "lb_id": "lb-01621",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 119,
+        "order": "21.00000000000000000000",
+        "label": "Ferdinand Bonaventura von Harrach",
+        "lb_id": "lb-person-119",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [
+          {
+            "id": 968,
+            "value": "1661-04-29",
+            "order": "896.00000000000000000000"
+          },
+          {
+            "id": 969,
+            "value": "1661-04-29",
+            "order": "897.00000000000000000000"
+          },
+          {
+            "id": 970,
+            "value": "1661-04-29",
+            "order": "898.00000000000000000000"
+          }
+        ],
+        "first_name": "Ferdinand Bonaventura von",
+        "last_name": "Harrach",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1665-08-19",
+    "not_after": "1665-08-19",
+    "written_date": "19. August 1665",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 71,
+        "order": "6.00000000000000000000",
+        "abbr": "ÖStA, AVA",
+        "label": "Österreichisches Staatsarchiv, Allgemeines Verwaltungsarchiv",
+        "lb_id": "lb-org-71",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [],
+        "has_license": "",
+        "translation": ""
+      }
+    ],
+    "collection": "FA Harrach",
+    "signatur": "K. 206, H. 12",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 177,
+        "order": "55.00000000000000000000",
+        "label": "Heiligenkreuz",
+        "lb_id": "lb-place-177",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "placename_written": "Kloster Hey. Kreytz",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1885": {
+    "id": 1885,
+    "order": "1130.00000000000000000000",
+    "lb_id": "lb-01622",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 119,
+        "order": "21.00000000000000000000",
+        "label": "Ferdinand Bonaventura von Harrach",
+        "lb_id": "lb-person-119",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [
+          {
+            "id": 968,
+            "value": "1661-04-29",
+            "order": "896.00000000000000000000"
+          },
+          {
+            "id": 969,
+            "value": "1661-04-29",
+            "order": "897.00000000000000000000"
+          },
+          {
+            "id": 970,
+            "value": "1661-04-29",
+            "order": "898.00000000000000000000"
+          }
+        ],
+        "first_name": "Ferdinand Bonaventura von",
+        "last_name": "Harrach",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": null,
+    "not_after": null,
+    "written_date": "",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 71,
+        "order": "6.00000000000000000000",
+        "abbr": "ÖStA, AVA",
+        "label": "Österreichisches Staatsarchiv, Allgemeines Verwaltungsarchiv",
+        "lb_id": "lb-org-71",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [],
+        "has_license": "",
+        "translation": ""
+      }
+    ],
+    "collection": "FA Harrach",
+    "signatur": "K. 206, H. 12",
+    "kind": [
+      {
+        "id": 23374,
+        "value": "eigenhändige Beilage",
+        "color": "dark-purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1886": {
+    "id": 1886,
+    "order": "1131.00000000000000000000",
+    "lb_id": "lb-01623",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 119,
+        "order": "21.00000000000000000000",
+        "label": "Ferdinand Bonaventura von Harrach",
+        "lb_id": "lb-person-119",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [
+          {
+            "id": 968,
+            "value": "1661-04-29",
+            "order": "896.00000000000000000000"
+          },
+          {
+            "id": 969,
+            "value": "1661-04-29",
+            "order": "897.00000000000000000000"
+          },
+          {
+            "id": 970,
+            "value": "1661-04-29",
+            "order": "898.00000000000000000000"
+          }
+        ],
+        "first_name": "Ferdinand Bonaventura von",
+        "last_name": "Harrach",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": null,
+    "not_after": null,
+    "written_date": "",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 71,
+        "order": "6.00000000000000000000",
+        "abbr": "ÖStA, AVA",
+        "label": "Österreichisches Staatsarchiv, Allgemeines Verwaltungsarchiv",
+        "lb_id": "lb-org-71",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [],
+        "has_license": "",
+        "translation": ""
+      }
+    ],
+    "collection": "FA Harrach",
+    "signatur": "K. 206, H. 12",
+    "kind": [
+      {
+        "id": 23374,
+        "value": "eigenhändige Beilage",
+        "color": "dark-purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1887": {
+    "id": 1887,
+    "order": "1132.00000000000000000000",
+    "lb_id": "lb-01624",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 119,
+        "order": "21.00000000000000000000",
+        "label": "Ferdinand Bonaventura von Harrach",
+        "lb_id": "lb-person-119",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [
+          {
+            "id": 968,
+            "value": "1661-04-29",
+            "order": "896.00000000000000000000"
+          },
+          {
+            "id": 969,
+            "value": "1661-04-29",
+            "order": "897.00000000000000000000"
+          },
+          {
+            "id": 970,
+            "value": "1661-04-29",
+            "order": "898.00000000000000000000"
+          }
+        ],
+        "first_name": "Ferdinand Bonaventura von",
+        "last_name": "Harrach",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1665-10-06",
+    "not_after": "1665-10-06",
+    "written_date": "6. Oktober 1665",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 71,
+        "order": "6.00000000000000000000",
+        "abbr": "ÖStA, AVA",
+        "label": "Österreichisches Staatsarchiv, Allgemeines Verwaltungsarchiv",
+        "lb_id": "lb-org-71",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [],
+        "has_license": "",
+        "translation": ""
+      }
+    ],
+    "collection": "FA Harrach",
+    "signatur": "K. 206, H. 12",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 160,
+        "order": "38.00000000000000000000",
+        "label": "Innsbruck",
+        "lb_id": "lb-place-160",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "placename_written": "Insprukh",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1889": {
+    "id": 1889,
+    "order": "1132.50000000000000000000",
+    "lb_id": "lb-01625",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 119,
+        "order": "21.00000000000000000000",
+        "label": "Ferdinand Bonaventura von Harrach",
+        "lb_id": "lb-person-119",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [
+          {
+            "id": 968,
+            "value": "1661-04-29",
+            "order": "896.00000000000000000000"
+          },
+          {
+            "id": 969,
+            "value": "1661-04-29",
+            "order": "897.00000000000000000000"
+          },
+          {
+            "id": 970,
+            "value": "1661-04-29",
+            "order": "898.00000000000000000000"
+          }
+        ],
+        "first_name": "Ferdinand Bonaventura von",
+        "last_name": "Harrach",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1665-10-17",
+    "not_after": "1665-10-17",
+    "written_date": "17. Oktober 1665",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 71,
+        "order": "6.00000000000000000000",
+        "abbr": "ÖStA, AVA",
+        "label": "Österreichisches Staatsarchiv, Allgemeines Verwaltungsarchiv",
+        "lb_id": "lb-org-71",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [],
+        "has_license": "",
+        "translation": ""
+      }
+    ],
+    "collection": "FA Harrach",
+    "signatur": "K. 206, H. 12",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 160,
+        "order": "38.00000000000000000000",
+        "label": "Innsbruck",
+        "lb_id": "lb-place-160",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "placename_written": "Insprukh",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1890": {
+    "id": 1890,
+    "order": "1132.66666666666674245789",
     "lb_id": "",
     "sender": [],
     "receiver": [
@@ -183828,6 +184458,47 @@
       "value": "deu",
       "color": "darker-brown"
     },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1888": {
+    "id": 1888,
+    "order": "1133.00000000000000000000",
+    "lb_id": "",
+    "sender": [],
+    "receiver": [],
+    "not_before": null,
+    "not_after": null,
+    "written_date": "",
+    "date_note": "",
+    "archiv": [],
+    "collection": "",
+    "signatur": "",
+    "kind": [],
+    "main_language": null,
     "daily_order": "1",
     "copy_of": [],
     "concept_for": [],
