@@ -1717,6 +1717,11 @@
         "id": 4721,
         "value": "1674-02-14",
         "order": "4349.00000000000000000000"
+      },
+      {
+        "id": 4880,
+        "value": "1675-01-01",
+        "order": "4508.00000000000000000000"
       }
     ],
     "first_name": "Felix",
@@ -1864,6 +1869,70 @@
     "date_of_death": null,
     "wikidata_url": "",
     "mentioned_letters - courier": [],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
+  },
+  "339": {
+    "id": 339,
+    "order": "81.00000000000000000000",
+    "label": "Eleonore Maria Josefa von Österreich",
+    "lb_id": "lb-person-339",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
+  },
+  "340": {
+    "id": 340,
+    "order": "82.00000000000000000000",
+    "label": "Caspar Zdenko von Capliers",
+    "lb_id": "lb-person-340",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [],
+    "first_name": "",
+    "last_name": "",
+    "maiden_name": ""
+  },
+  "341": {
+    "id": 341,
+    "order": "83.00000000000000000000",
+    "label": "Breuner",
+    "lb_id": "lb-person-341",
+    "gnd_url": "",
+    "place_of_birth": [],
+    "date_of_birth": null,
+    "place_of_death": [],
+    "date_of_death": null,
+    "wikidata_url": "",
+    "mentioned_letters - courier": [
+      {
+        "id": 5047,
+        "value": "1675-10-13",
+        "order": "4667.00000000000000000000"
+      },
+      {
+        "id": 5048,
+        "value": "1675-10-13",
+        "order": "4668.00000000000000000000"
+      },
+      {
+        "id": 5049,
+        "value": "1675-10-13",
+        "order": "4669.00000000000000000000"
+      }
+    ],
     "first_name": "",
     "last_name": "",
     "maiden_name": ""
