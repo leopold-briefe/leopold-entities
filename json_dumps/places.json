@@ -1164,5 +1164,49 @@
     "longitude": null,
     "gnd_url": "",
     "endonym": ""
+  },
+  "426": {
+    "id": 426,
+    "order": "109.00000000000000000000",
+    "label": "Schwaz",
+    "lb_id": "lb-place-426",
+    "geonames_url": "",
+    "latitude": null,
+    "longitude": null,
+    "gnd_url": "",
+    "endonym": ""
+  },
+  "427": {
+    "id": 427,
+    "order": "110.00000000000000000000",
+    "label": "Sierndorf",
+    "lb_id": "lb-place-427",
+    "geonames_url": "",
+    "latitude": null,
+    "longitude": null,
+    "gnd_url": "",
+    "endonym": ""
+  },
+  "428": {
+    "id": 428,
+    "order": "111.00000000000000000000",
+    "label": "Mies",
+    "lb_id": "lb-place-428",
+    "geonames_url": "",
+    "latitude": null,
+    "longitude": null,
+    "gnd_url": "",
+    "endonym": "Stříbro"
+  },
+  "429": {
+    "id": 429,
+    "order": "112.00000000000000000000",
+    "label": "Pilsen",
+    "lb_id": "lb-place-429",
+    "geonames_url": "",
+    "latitude": null,
+    "longitude": null,
+    "gnd_url": "",
+    "endonym": "Plzeň"
   }
 }
