@@ -44805,9 +44805,9 @@
             </correspAction>
             <!--  -->
          </correspDesc>
-         <correspDesc xml:id="lb-01673" n="Leopold I. an Ferdinand Bonaventura von Harrach am 14. April 1674 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-01673" n="Leopold I. an Ferdinand Bonaventura von Harrach am 19. April 1674 (ohne Ortsangabe)">
             <noteGrp type="metadata">
-               <note type="not_before">1674-04-14</note>
+               <note type="not_before">1674-04-19</note>
                <note type="archiv">Österreichisches Staatsarchiv, Allgemeines Verwaltungsarchiv</note>
                <note type="collection">FA Harrach</note>
                <note type="signatur">K. 207</note>
@@ -44822,7 +44822,8 @@
                <note type="archiv_abbr">ÖStA, AVA</note>
             </noteGrp>
             <correspAction type="sent">
-               <date when="1674-04-14">14. April 1674</date>
+               <date when="1674-04-19">19. April 1674</date>
+               <note type="date">Archivarischer Vermerk: 14. April 1674</note>
             </correspAction>
             <correspAction type="received">
                <persName key="lb-person-119">Ferdinand Bonaventura von Harrach</persName>

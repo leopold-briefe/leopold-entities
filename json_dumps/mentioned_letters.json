@@ -128312,7 +128312,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1927,
+        "value": "lb-01663",
+        "order": "1170.00000000000000000000"
+      }
+    ],
     "divergent_letter_date": null,
     "lb_id": "lb-ml-4711",
     "addressee_worked_out_source": []
@@ -128566,7 +128572,7 @@
     "courier": [
       {
         "id": 297,
-        "value": "Felix Coronino",
+        "value": "Felix Coronini",
         "order": "71.00000000000000000000"
       }
     ],
@@ -128642,7 +128648,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1929,
+        "value": "lb-01665",
+        "order": "1172.00000000000000000000"
+      }
+    ],
     "divergent_letter_date": null,
     "lb_id": "lb-ml-4723",
     "addressee_worked_out_source": []
@@ -128782,8 +128794,14 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
-    "divergent_letter_date": null,
+    "original_letter": [
+      {
+        "id": 1931,
+        "value": "lb-01667",
+        "order": "1174.00000000000000000000"
+      }
+    ],
+    "divergent_letter_date": "1674-03-07",
     "lb_id": "lb-ml-4728",
     "addressee_worked_out_source": []
   },
@@ -129006,7 +129024,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 767,
+        "value": "lb-00679",
+        "order": "235.00000000000000000000"
+      }
+    ],
     "divergent_letter_date": null,
     "lb_id": "lb-ml-4737",
     "addressee_worked_out_source": []
@@ -129146,7 +129170,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1934,
+        "value": "lb-01670",
+        "order": "1177.00000000000000000000"
+      }
+    ],
     "divergent_letter_date": null,
     "lb_id": "lb-ml-4742",
     "addressee_worked_out_source": []
@@ -129261,34 +129291,6 @@
     "original_letter": [],
     "divergent_letter_date": null,
     "lb_id": "lb-ml-4744",
-    "addressee_worked_out_source": []
-  },
-  "4745": {
-    "id": 4745,
-    "order": "4373.00000000000000000000",
-    "not_before": "1674-04-01",
-    "not_after": null,
-    "addressee_stated": [],
-    "courier": [],
-    "destination": [
-      {
-        "id": 69,
-        "order": "11.00000000000000000000",
-        "label": "Prag",
-        "lb_id": "lb-place-69",
-        "geonames_url": "https://www.geonames.org/3067696/prague.html",
-        "latitude": "50.08804",
-        "longitude": "14.42076",
-        "gnd_url": "",
-        "endonym": "Praha"
-      }
-    ],
-    "dictated_letter": false,
-    "note": "",
-    "addressee_worked_out": [],
-    "original_letter": [],
-    "divergent_letter_date": null,
-    "lb_id": "lb-ml-4745",
     "addressee_worked_out_source": []
   },
   "4746": {
@@ -129458,7 +129460,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1935,
+        "value": "lb-01671",
+        "order": "1178.00000000000000000000"
+      }
+    ],
     "divergent_letter_date": null,
     "lb_id": "lb-ml-4750",
     "addressee_worked_out_source": []
@@ -129570,7 +129578,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1937,
+        "value": "lb-01673",
+        "order": "1180.00000000000000000000"
+      }
+    ],
     "divergent_letter_date": null,
     "lb_id": "lb-ml-4754",
     "addressee_worked_out_source": []
@@ -129682,7 +129696,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 766,
+        "value": "lb-00678",
+        "order": "234.00000000000000000000"
+      }
+    ],
     "divergent_letter_date": null,
     "lb_id": "lb-ml-4758",
     "addressee_worked_out_source": []
@@ -129766,8 +129786,14 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
-    "divergent_letter_date": null,
+    "original_letter": [
+      {
+        "id": 1938,
+        "value": "lb-01674",
+        "order": "1181.00000000000000000000"
+      }
+    ],
+    "divergent_letter_date": "1674-05-02",
     "lb_id": "lb-ml-4761",
     "addressee_worked_out_source": []
   },
@@ -129990,7 +130016,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 738,
+        "value": "lb-00651",
+        "order": "208.00000000000000000000"
+      }
+    ],
     "divergent_letter_date": null,
     "lb_id": "lb-ml-4769",
     "addressee_worked_out_source": []
@@ -130046,7 +130078,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1940,
+        "value": "lb-01676",
+        "order": "1183.00000000000000000000"
+      }
+    ],
     "divergent_letter_date": null,
     "lb_id": "lb-ml-4771",
     "addressee_worked_out_source": []
@@ -130133,34 +130171,6 @@
     "original_letter": [],
     "divergent_letter_date": null,
     "lb_id": "lb-ml-4774",
-    "addressee_worked_out_source": []
-  },
-  "4886": {
-    "id": 4886,
-    "order": "4402.50000000000000000000",
-    "not_before": "1674-05-20",
-    "not_after": null,
-    "addressee_stated": [],
-    "courier": [],
-    "destination": [
-      {
-        "id": 40,
-        "order": "8.00000000000000000000",
-        "label": "Polen",
-        "lb_id": "lb-place-40",
-        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
-        "latitude": "52.00000",
-        "longitude": "20.00000",
-        "gnd_url": "",
-        "endonym": null
-      }
-    ],
-    "dictated_letter": false,
-    "note": "",
-    "addressee_worked_out": [],
-    "original_letter": [],
-    "divergent_letter_date": null,
-    "lb_id": "lb-ml-4886",
     "addressee_worked_out_source": []
   },
   "4775": {
@@ -130270,7 +130280,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1942,
+        "value": "lb-01678",
+        "order": "1185.00000000000000000000"
+      }
+    ],
     "divergent_letter_date": null,
     "lb_id": "lb-ml-4778",
     "addressee_worked_out_source": []
@@ -130354,7 +130370,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1943,
+        "value": "lb-01679",
+        "order": "1186.00000000000000000000"
+      }
+    ],
     "divergent_letter_date": null,
     "lb_id": "lb-ml-4781",
     "addressee_worked_out_source": []
@@ -130466,7 +130488,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 686,
+        "value": "lb-00599",
+        "order": "156.00000000000000000000"
+      }
+    ],
     "divergent_letter_date": null,
     "lb_id": "lb-ml-4785",
     "addressee_worked_out_source": []
@@ -130646,7 +130674,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 741,
+        "value": "lb-00654",
+        "order": "211.00000000000000000000"
+      }
+    ],
     "divergent_letter_date": null,
     "lb_id": "lb-ml-4791",
     "addressee_worked_out_source": []
@@ -130702,7 +130736,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1944,
+        "value": "lb-01680",
+        "order": "1187.00000000000000000000"
+      }
+    ],
     "divergent_letter_date": null,
     "lb_id": "lb-ml-4793",
     "addressee_worked_out_source": []
@@ -131015,7 +131055,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1945,
+        "value": "lb-01681",
+        "order": "1188.00000000000000000000"
+      }
+    ],
     "divergent_letter_date": null,
     "lb_id": "lb-ml-4804",
     "addressee_worked_out_source": []
@@ -131267,8 +131313,14 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
-    "divergent_letter_date": null,
+    "original_letter": [
+      {
+        "id": 1946,
+        "value": "lb-01682",
+        "order": "1189.00000000000000000000"
+      }
+    ],
+    "divergent_letter_date": "1674-07-27",
     "lb_id": "lb-ml-4813",
     "addressee_worked_out_source": []
   },
@@ -131355,7 +131407,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1949,
+        "value": "lb-01685",
+        "order": "1192.00000000000000000000"
+      }
+    ],
     "divergent_letter_date": null,
     "lb_id": "lb-ml-4817",
     "addressee_worked_out_source": []
@@ -131455,7 +131513,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 743,
+        "value": "lb-00656",
+        "order": "213.00000000000000000000"
+      }
+    ],
     "divergent_letter_date": null,
     "lb_id": "lb-ml-4821",
     "addressee_worked_out_source": []
@@ -131539,7 +131603,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 1950,
+        "value": "lb-01686",
+        "order": "1193.00000000000000000000"
+      }
+    ],
     "divergent_letter_date": null,
     "lb_id": "lb-ml-4824",
     "addressee_worked_out_source": []
@@ -132230,15 +132300,15 @@
     "courier": [],
     "destination": [
       {
-        "id": 40,
-        "order": "8.00000000000000000000",
-        "label": "Polen",
-        "lb_id": "lb-place-40",
-        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
-        "latitude": "52.00000",
-        "longitude": "20.00000",
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
         "gnd_url": "",
-        "endonym": null
+        "endonym": "Praha"
       }
     ],
     "dictated_letter": false,
@@ -132258,15 +132328,15 @@
     "courier": [],
     "destination": [
       {
-        "id": 69,
-        "order": "11.00000000000000000000",
-        "label": "Prag",
-        "lb_id": "lb-place-69",
-        "geonames_url": "https://www.geonames.org/3067696/prague.html",
-        "latitude": "50.08804",
-        "longitude": "14.42076",
+        "id": 40,
+        "order": "8.00000000000000000000",
+        "label": "Polen",
+        "lb_id": "lb-place-40",
+        "geonames_url": "https://www.geonames.org/798544/republic-of-poland.html",
+        "latitude": "52.00000",
+        "longitude": "20.00000",
         "gnd_url": "",
-        "endonym": "Praha"
+        "endonym": null
       }
     ],
     "dictated_letter": false,
@@ -132300,7 +132370,13 @@
     "dictated_letter": false,
     "note": "",
     "addressee_worked_out": [],
-    "original_letter": [],
+    "original_letter": [
+      {
+        "id": 746,
+        "value": "lb-00659",
+        "order": "216.00000000000000000000"
+      }
+    ],
     "divergent_letter_date": null,
     "lb_id": "lb-ml-4851",
     "addressee_worked_out_source": []
@@ -133098,7 +133174,7 @@
     "courier": [
       {
         "id": 297,
-        "value": "Felix Coronino",
+        "value": "Felix Coronini",
         "order": "71.00000000000000000000"
       }
     ],
