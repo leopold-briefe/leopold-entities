@@ -125593,7 +125593,7 @@
     "id": 1707,
     "order": "1568.00000000000000000000",
     "not_before": "1675-04-29",
-    "text": "Lunae den 29ten. […]. Alda auch 5 brieff auff Wien geschriben.",
+    "text": "Lunae den 29ten \\[…\\]. Alda auch 5 brieff auff Wien geschriben.",
     "not_after": null,
     "folio": "20r",
     "file_name": "",
@@ -126551,28 +126551,6 @@
         "original_letter": [],
         "divergent_letter_date": null,
         "lb_id": "lb-ml-5088",
-        "addressee_worked_out_source": []
-      },
-      {
-        "id": 4983,
-        "order": "4598.80000000000018189894",
-        "not_before": "1675-05-25",
-        "not_after": null,
-        "addressee_stated": [],
-        "courier": [],
-        "destination": [
-          {
-            "id": 69,
-            "value": "Prag",
-            "order": "11.00000000000000000000"
-          }
-        ],
-        "dictated_letter": false,
-        "note": "",
-        "addressee_worked_out": [],
-        "original_letter": [],
-        "divergent_letter_date": null,
-        "lb_id": "lb-ml-4983",
         "addressee_worked_out_source": []
       },
       {
@@ -128260,7 +128238,7 @@
     "not_before": "1675-10-10",
     "text": "Nachdem den 10. dengleichen Tag \\[…\\]. Hoc die habe ich 2 brieff in Bayrn, 1 in Mantua, ~~ein auff~~ ein reginae Poloniae geschriben.",
     "not_after": null,
-    "folio": "51r",
+    "folio": "50v",
     "file_name": "",
     "lb_id": "lb-cal-1740",
     "places": [],
@@ -128361,7 +128339,7 @@
     "not_before": "1675-10-12",
     "text": "Den 12ten [...]. Item habe ich ein brieff auff Prag geschriben.",
     "not_after": null,
-    "folio": "51r",
+    "folio": "50v",
     "file_name": "",
     "lb_id": "lb-cal-1741",
     "places": [],
@@ -128394,9 +128372,9 @@
     "id": 1742,
     "order": "1603.00000000000000000000",
     "not_before": "1675-10-13",
-    "text": "Den 13. 3 brieff in Spanien geschriben durch den cammerdiner den Prainer.",
+    "text": "Den 13. 3 brieff in Spanien geschriben durch den cammerdiner den Pramer.",
     "not_after": null,
-    "folio": "51r",
+    "folio": "50v",
     "file_name": "",
     "lb_id": "lb-cal-1742",
     "places": [],
@@ -128410,7 +128388,7 @@
         "courier": [
           {
             "id": 341,
-            "value": "Breuner",
+            "value": "Wolfgang Wilhelm Prämer",
             "order": "83.00000000000000000000"
           }
         ],
@@ -128438,7 +128416,7 @@
         "courier": [
           {
             "id": 341,
-            "value": "Breuner",
+            "value": "Wolfgang Wilhelm Prämer",
             "order": "83.00000000000000000000"
           }
         ],
@@ -128466,7 +128444,7 @@
         "courier": [
           {
             "id": 341,
-            "value": "Breuner",
+            "value": "Wolfgang Wilhelm Prämer",
             "order": "83.00000000000000000000"
           }
         ],
@@ -128785,7 +128763,7 @@
     "id": 1747,
     "order": "1608.00000000000000000000",
     "not_before": "1675-11-08",
-    "text": "8. Capoparto. Eodem ein brief in Pohlen geschriben.",
+    "text": "8\\. Capoparto. Eodem ein brief in Pohlen geschriben.",
     "not_after": null,
     "folio": "55r",
     "file_name": "",

@@ -135921,34 +135921,6 @@
     "lb_id": "lb-ml-5088",
     "addressee_worked_out_source": []
   },
-  "4983": {
-    "id": 4983,
-    "order": "4598.80000000000018189894",
-    "not_before": "1675-05-25",
-    "not_after": null,
-    "addressee_stated": [],
-    "courier": [],
-    "destination": [
-      {
-        "id": 69,
-        "order": "11.00000000000000000000",
-        "label": "Prag",
-        "lb_id": "lb-place-69",
-        "geonames_url": "https://www.geonames.org/3067696/prague.html",
-        "latitude": "50.08804",
-        "longitude": "14.42076",
-        "gnd_url": "",
-        "endonym": "Praha"
-      }
-    ],
-    "dictated_letter": false,
-    "note": "",
-    "addressee_worked_out": [],
-    "original_letter": [],
-    "divergent_letter_date": null,
-    "lb_id": "lb-ml-4983",
-    "addressee_worked_out_source": []
-  },
   "4974": {
     "id": 4974,
     "order": "4599.00000000000000000000",
@@ -137986,7 +137958,7 @@
     "courier": [
       {
         "id": 341,
-        "value": "Breuner",
+        "value": "Wolfgang Wilhelm Prämer",
         "order": "83.00000000000000000000"
       }
     ],
@@ -138020,7 +137992,7 @@
     "courier": [
       {
         "id": 341,
-        "value": "Breuner",
+        "value": "Wolfgang Wilhelm Prämer",
         "order": "83.00000000000000000000"
       }
     ],
@@ -138054,7 +138026,7 @@
     "courier": [
       {
         "id": 341,
-        "value": "Breuner",
+        "value": "Wolfgang Wilhelm Prämer",
         "order": "83.00000000000000000000"
       }
     ],
