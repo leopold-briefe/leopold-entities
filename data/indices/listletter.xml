@@ -22,12 +22,12 @@
          </sourceDesc>
       </fileDesc>
       <profileDesc>
-         <correspDesc xml:id="lb-00001" n="Leopold I. an Adolf Wratislaw von Sternberg am 28. Jänner 1668 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-00001" n="Leopold I. an Johann Karl Joachim Slawata am 11. Mai 1675 (aus Laxenburg)">
             <noteGrp type="metadata">
-               <note type="not_before">1668-01-28</note>
-               <note type="archiv">Archiv Národního muzea</note>
-               <note type="collection">Šternberk-Manderscheid</note>
-               <note type="signatur">K. 197</note>
+               <note type="not_before">1675-05-11</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 94r‒95v</note>
                <note type="kind">Original</note>
                <note type="main_language">deu</note>
                <note type="daily_order">1</note>
@@ -38,31 +38,29 @@
                <note type="credits">bearb. v. Petr Maťa und Jitka Močičková (unter Mitwirkung von Jiří Hrbek)</note>
                <note type="entities">True</note>
                <note type="dictated letter">False</note>
-               <note type="archiv_abbr">ANM</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
             </noteGrp>
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <date when="1668-01-28">28. Jänner 1668</date>
+               <placeName key="lb-place-108" ref="https://www.geonames.org/2772809/schloss-laxenburg.html">Laxenburg</placeName>
+               <placeName type="written">Laxenburg</placeName>
+               <date when="1675-05-11">11. Mai 1675</date>
             </correspAction>
             <correspAction type="received">
-               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+               <placeName type="destination" key="lb-place-228">Rom</placeName>
             </correspAction>
-            <!--             <correspContext>
-               <ref target="#lb-00002" type="Kopie von">spätere Abschrift</ref>
-               <ref target="#lb-00003" type="Kopie von">spätere Abschrift</ref>
-            </correspContext>
- -->
+            <!--  -->
          </correspDesc>
-         <correspDesc xml:id="lb-00002" n="Leopold I. an Adolf Wratislaw von Sternberg am 28. Jänner 1668 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-00002" n="Leopold I. an Johann Karl Joachim Slawata am 23. Mai 1676 (aus Wiener Neudorf)">
             <noteGrp type="metadata">
-               <note type="not_before">1668-01-28</note>
-               <note type="archiv">Archiv Národního muzea</note>
-               <note type="collection">Šternberk-Manderscheid</note>
-               <note type="signatur">K. 197</note>
-               <note type="kind">spätere Abschrift</note>
+               <note type="not_before">1676-05-23</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 97r‒98v</note>
+               <note type="kind">Original</note>
                <note type="main_language">deu</note>
                <note type="daily_order">1</note>
-               <note type="copy_of">lb-00001</note>
                <note type="regest">False</note>
                <note type="status_transkription">nicht vorhanden</note>
                <note type="images_on_share">False</note>
@@ -70,27 +68,29 @@
                <note type="credits">bearb. v. Petr Maťa und Stefan Sienell</note>
                <note type="entities">False</note>
                <note type="dictated letter">False</note>
-               <note type="archiv_abbr">ANM</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
             </noteGrp>
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <date when="1668-01-28">28. Jänner 1668</date>
+               <placeName key="lb-place-151">Wiener Neudorf</placeName>
+               <placeName type="written">Neydorff</placeName>
+               <date when="1676-05-23">23. Mai 1676</date>
             </correspAction>
             <correspAction type="received">
-               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+               <placeName type="destination" key="lb-place-228">Rom</placeName>
             </correspAction>
             <!--  -->
          </correspDesc>
-         <correspDesc xml:id="lb-00003" n="Leopold I. an Adolf Wratislaw von Sternberg am 28. Jänner 1668 (ohne Ortsangabe)">
+         <correspDesc xml:id="lb-00003" n="Leopold I. an Johann Karl Joachim Slawata am 3. Oktober 1676 (aus Ebersdorf)">
             <noteGrp type="metadata">
-               <note type="not_before">1668-01-28</note>
-               <note type="archiv">Archiv Národního muzea</note>
-               <note type="collection">Šternberk-Manderscheid</note>
-               <note type="signatur">K. 197</note>
-               <note type="kind">spätere Abschrift</note>
+               <note type="not_before">1676-10-03</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 100r‒101v</note>
+               <note type="kind">Original</note>
                <note type="main_language">deu</note>
                <note type="daily_order">1</note>
-               <note type="copy_of">lb-00001</note>
                <note type="regest">False</note>
                <note type="status_transkription">nicht vorhanden</note>
                <note type="images_on_share">False</note>
@@ -98,23 +98,25 @@
                <note type="credits">auf Grundlage der Edition v. Zdeněk Kalista bearb. v. Petr Maťa</note>
                <note type="entities">False</note>
                <note type="dictated letter">False</note>
-               <note type="archiv_abbr">ANM</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
             </noteGrp>
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <date when="1668-01-28">28. Jänner 1668</date>
+               <placeName key="lb-place-70" ref="https://www.geonames.org/12500696/jagd-schloss-ebersdorf.html">Ebersdorf</placeName>
+               <placeName type="written">Eberstorff</placeName>
+               <date when="1676-10-03">3. Oktober 1676</date>
             </correspAction>
             <correspAction type="received">
-               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
             </correspAction>
             <!--  -->
          </correspDesc>
-         <correspDesc xml:id="lb-00004" n="Leopold I. an Adolf Wratislaw von Sternberg am 20. Juni 1672 (aus Wien)">
+         <correspDesc xml:id="lb-00004" n="Leopold I. an Johann Karl Joachim Slawata am 14. November 1676 (ohne Ortsangabe)">
             <noteGrp type="metadata">
-               <note type="not_before">1672-06-20</note>
-               <note type="archiv">Archiv Národního muzea</note>
-               <note type="collection">Šternberk-Manderscheid</note>
-               <note type="signatur">K. 197</note>
+               <note type="not_before">1676-11-14</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 103r‒104v</note>
                <note type="kind">Original</note>
                <note type="main_language">deu</note>
                <note type="daily_order">1</note>
@@ -123,218 +125,1355 @@
                <note type="images_on_share">False</note>
                <note type="entities">False</note>
                <note type="dictated letter">False</note>
-               <note type="archiv_abbr">ANM</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <date when="1676-11-14">14. November 1676</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+               <placeName type="destination" key="lb-place-228">Rom</placeName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00005" n="Leopold I. an Johann Karl Joachim Slawata am 30. Jänner 1677 (aus Wien)">
+            <noteGrp type="metadata">
+               <note type="not_before">1677-01-30</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 106r‒107v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
             </noteGrp>
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
                <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
                <placeName type="written">Wienn</placeName>
-               <date when="1672-06-20">20. Juni 1672</date>
+               <date when="1677-01-30">30. Jänner 1677</date>
             </correspAction>
             <correspAction type="received">
-               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+               <placeName type="destination" key="lb-place-228">Rom</placeName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00006" n="Leopold I. an Johann Karl Joachim Slawata am 8. Mai 1677 (aus Laxenburg)">
+            <noteGrp type="metadata">
+               <note type="not_before">1677-05-08</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 108r‒109v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">finalisiert</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-108" ref="https://www.geonames.org/2772809/schloss-laxenburg.html">Laxenburg</placeName>
+               <placeName type="written">Laxenburg</placeName>
+               <date when="1677-05-08">8. Mai 1677</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00007" n="Leopold I. an Johann Karl Joachim Slawata am 23. Jänner 1678 (aus Wiener Neustadt)">
+            <noteGrp type="metadata">
+               <note type="not_before">1678-01-23</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 111r‒112v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-144">Wiener Neustadt</placeName>
+               <placeName type="written">Neystatt</placeName>
+               <date when="1678-01-23">23. Jänner 1678</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+               <placeName type="destination" key="lb-place-228">Rom</placeName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00008" n="Leopold I. an Johann Karl Joachim Slawata am 26. Juli 1682 (aus Wien)">
+            <noteGrp type="metadata">
+               <note type="not_before">1682-07-26</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 114r‒115v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
+               <placeName type="written">Wienn in gardten</placeName>
+               <date when="1682-07-26">26. Juli 1682</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+               <placeName type="destination" key="lb-place-228">Rom</placeName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00009" n="Leopold I. an Johann Karl Joachim Slawata am 4. November 1682 (aus Wien)">
+            <noteGrp type="metadata">
+               <note type="not_before">1682-11-04</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 118r‒119v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">finalisiert</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
+               <placeName type="written">Wienn</placeName>
+               <date when="1682-11-04">4. November 1682</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00010" n="Leopold I. an Johann Karl Joachim Slawata am 28. November 1682 (aus Wien)">
+            <noteGrp type="metadata">
+               <note type="not_before">1682-11-28</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 121r‒122v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
+               <placeName type="written">Wienn</placeName>
+               <date when="1682-11-28">28. November 1682</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00011" n="Leopold I. an Johann Karl Joachim Slawata am 20. März 1683 (aus Wien)">
+            <noteGrp type="metadata">
+               <note type="not_before">1683-03-20</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 124r‒125v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
+               <placeName type="written">Wienn</placeName>
+               <date when="1683-03-20">20. März 1683</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00012" n="Leopold I. an Johann Karl Joachim Slawata am 3. April 1683 (aus Wien)">
+            <noteGrp type="metadata">
+               <note type="not_before">1683-04-03</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 127r‒128v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
+               <placeName type="written">Wien</placeName>
+               <date when="1683-04-03">3. April 1683</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00013" n="Leopold I. an Johann Karl Joachim Slawata am 20. Juni 1683 (aus Wien)">
+            <noteGrp type="metadata">
+               <note type="not_before">1683-06-20</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 130r‒131v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
+               <placeName type="written">Wienn</placeName>
+               <date when="1683-06-20">20. Juni 1683</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00014" n="Leopold I. an Johann Karl Joachim Slawata am 15. August 1683 (aus Passau)">
+            <noteGrp type="metadata">
+               <note type="not_before">1683-08-15</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 133r‒v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <placeName key="lb-place-382">Passau</placeName>
+               <placeName type="written">Passaw</placeName>
+               <date when="1683-08-15">15. August 1683</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
             </correspAction>
             <!--             <correspContext>
-               <ref target="#lb-00005" type="Kopie von">spätere Abschrift</ref>
+               <ref target="#lb-00015" type="Kopie von">spätere Abschrift</ref>
             </correspContext>
  -->
          </correspDesc>
-         <correspDesc xml:id="lb-00005" n="Leopold I. an Adolf Wratislaw von Sternberg am 20. Juni 1672 (aus Wien)">
+         <correspDesc xml:id="lb-00015" n="Leopold I. an Johann Karl Joachim Slawata am 15. August 1683 (ohne Ortsangabe)">
             <noteGrp type="metadata">
-               <note type="not_before">1672-06-20</note>
-               <note type="archiv">Archiv Národního muzea</note>
-               <note type="collection">Šternberk-Manderscheid</note>
-               <note type="signatur">K. 197</note>
+               <note type="not_before">1683-08-15</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 134r‒v</note>
                <note type="kind">spätere Abschrift</note>
                <note type="main_language">deu</note>
                <note type="daily_order">1</note>
-               <note type="copy_of">lb-00004</note>
+               <note type="copy_of">lb-00014</note>
                <note type="regest">False</note>
                <note type="status_transkription">nicht vorhanden</note>
-               <note type="hand">František Palacký</note>
                <note type="images_on_share">False</note>
                <note type="entities">False</note>
                <note type="dictated letter">False</note>
-               <note type="archiv_abbr">ANM</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
             </noteGrp>
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
-               <date when="1672-06-20">20. Juni 1672</date>
+               <date when="1683-08-15">15. August 1683</date>
             </correspAction>
             <correspAction type="received">
-               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
             </correspAction>
             <!--  -->
          </correspDesc>
-         <correspDesc xml:id="lb-00006" n="Leopold I. an Adolf Wratislaw von Sternberg am 9. April 1677 (aus Wien)">
+         <correspDesc xml:id="lb-00016" n="Leopold I. an Johann Karl Joachim Slawata am 28. Februar 1684 (ohne Ortsangabe)">
             <noteGrp type="metadata">
-               <note type="not_before">1677-04-09</note>
-               <note type="archiv">Archiv Národního muzea</note>
-               <note type="collection">Šternberk-Manderscheid</note>
-               <note type="signatur">K. 197</note>
+               <note type="not_before">1684-02-28</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 137r‒v</note>
                <note type="kind">Original</note>
                <note type="main_language">deu</note>
                <note type="daily_order">1</note>
                <note type="regest">False</note>
-               <note type="status_transkription">finalisiert</note>
+               <note type="status_transkription">nicht vorhanden</note>
                <note type="images_on_share">False</note>
                <note type="entities">False</note>
                <note type="dictated letter">False</note>
-               <note type="archiv_abbr">ANM</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
             </noteGrp>
             <correspAction type="sent">
                <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
-               <placeName type="written">Wienn</placeName>
-               <date when="1677-04-09">9. April 1677</date>
+               <date when="1684-02-28">28. Februar 1684</date>
             </correspAction>
             <correspAction type="received">
-               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
             </correspAction>
             <!--             <correspContext>
-               <ref target="#lb-00007" type="Kopie von">zeitgenössische Abschrift</ref>
-               <ref target="#lb-00008" type="Kopie von">spätere Abschrift</ref>
+               <ref target="#lb-00017" type="Kopie von">spätere Abschrift</ref>
             </correspContext>
  -->
          </correspDesc>
-         <correspDesc xml:id="lb-00007" n="Leopold I. an Adolf Wratislaw von Sternberg am 9. April 1677 (aus Wien)">
+         <correspDesc xml:id="lb-00017" n="Leopold I. an Johann Karl Joachim Slawata am 28. Februar 1684 (ohne Ortsangabe)">
             <noteGrp type="metadata">
-               <note type="not_before">1677-04-09</note>
-               <note type="archiv">Archiv Národního muzea</note>
-               <note type="collection">Šternberk-Manderscheid</note>
-               <note type="signatur">K. 197</note>
+               <note type="not_before">1684-02-28</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 138r‒v</note>
+               <note type="kind">spätere Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="copy_of">lb-00016</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
+               <date when="1684-02-28">28. Februar 1684</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00018" n="Leopold I. an Johann Karl Joachim Slawata am 14. April 1684 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1684-04-14</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 141r‒142v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1684-04-14">14. April 1684</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00019" n="Leopold I. an Johann Karl Joachim Slawata am 14. Juni 1684 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1684-06-14</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 144r‒145v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1684-06-14">14. Juni 1684</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00020" n="Leopold I. an Johann Karl Joachim Slawata am 1. Juli 1684 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1684-07-01</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 147r‒148v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1684-07-01">1. Juli 1684</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00021" n="Leopold I. an Johann Karl Joachim Slawata am 24. Juli 1684 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1684-07-24</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 150r‒151v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1684-07-24">24. Juli 1684</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00022" n="Leopold I. an Johann Karl Joachim Slawata am 10. September 1689 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1689-09-10</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 153r‒154v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1689-09-10">10. September 1689</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00023" n="Leopold I. an Johann Karl Joachim Slawata am 14. Jänner 1685 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1685-01-14</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 157r‒158v</note>
                <note type="kind">zeitgenössische Abschrift</note>
                <note type="main_language">deu</note>
                <note type="daily_order">1</note>
-               <note type="copy_of">lb-00006</note>
+               <note type="copy_of">lb-00025</note>
                <note type="regest">False</note>
                <note type="status_transkription">nicht vorhanden</note>
+               <note type="hand">Johann Karl Joachim Slawata</note>
                <note type="images_on_share">False</note>
                <note type="entities">False</note>
                <note type="dictated letter">False</note>
-               <note type="archiv_abbr">ANM</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
             </noteGrp>
             <correspAction type="sent">
-               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
-               <date when="1677-04-09">9. April 1677</date>
+               <date when="1685-01-14">14. Jänner 1685</date>
             </correspAction>
             <correspAction type="received">
-               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
             </correspAction>
             <!--  -->
          </correspDesc>
-         <correspDesc xml:id="lb-00008" n="Leopold I. an Adolf Wratislaw von Sternberg am 9. April 1677 (aus Wien)">
+         <correspDesc xml:id="lb-00024" n="Leopold I. an Johann Karl Joachim Slawata am 7. Jänner 1685 (ohne Ortsangabe)">
             <noteGrp type="metadata">
-               <note type="not_before">1677-04-09</note>
-               <note type="archiv">Archiv Národního muzea</note>
-               <note type="collection">Šternberk-Manderscheid</note>
-               <note type="signatur">K. 197</note>
-               <note type="kind">spätere Abschrift</note>
-               <note type="main_language">deu</note>
-               <note type="daily_order">1</note>
-               <note type="copy_of">lb-00006</note>
-               <note type="regest">False</note>
-               <note type="status_transkription">nicht vorhanden</note>
-               <note type="images_on_share">False</note>
-               <note type="entities">False</note>
-               <note type="dictated letter">False</note>
-               <note type="archiv_abbr">ANM</note>
-            </noteGrp>
-            <correspAction type="sent">
-               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
-               <date when="1677-04-09">9. April 1677</date>
-            </correspAction>
-            <correspAction type="received">
-               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
-            </correspAction>
-            <!--  -->
-         </correspDesc>
-         <correspDesc xml:id="lb-00009" n="Leopold I. an Adolf Wratislaw von Sternberg am 14. August 1678 (aus Wien)">
-            <noteGrp type="metadata">
-               <note type="not_before">1678-08-14</note>
-               <note type="archiv">Archiv Národního muzea</note>
-               <note type="collection">Šternberk-Manderscheid</note>
-               <note type="signatur">K. 197</note>
+               <note type="not_before">1685-01-07</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 160r‒161v</note>
                <note type="kind">Original</note>
                <note type="main_language">deu</note>
                <note type="daily_order">1</note>
                <note type="regest">False</note>
-               <note type="status_transkription">finalisiert</note>
-               <note type="images_on_share">False</note>
-               <note type="entities">False</note>
-               <note type="dictated letter">False</note>
-               <note type="archiv_abbr">ANM</note>
-            </noteGrp>
-            <correspAction type="sent">
-               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
-               <placeName type="written">Wienn</placeName>
-               <date when="1678-08-14">14. August 1678</date>
-            </correspAction>
-            <correspAction type="received">
-               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
-            </correspAction>
-            <!--             <correspContext>
-               <ref target="#lb-00010" type="Kopie von">zeitgenössische Abschrift</ref>
-               <ref target="#lb-00011" type="Kopie von">spätere Abschrift</ref>
-            </correspContext>
- -->
-         </correspDesc>
-         <correspDesc xml:id="lb-00010" n="Leopold I. an Adolf Wratislaw von Sternberg am 14. August 1678 (aus Wien)">
-            <noteGrp type="metadata">
-               <note type="not_before">1678-08-14</note>
-               <note type="archiv">Archiv Národního muzea</note>
-               <note type="collection">Šternberk-Manderscheid</note>
-               <note type="signatur">K. 197</note>
-               <note type="kind">zeitgenössische Abschrift</note>
-               <note type="main_language">deu</note>
-               <note type="daily_order">1</note>
-               <note type="copy_of">lb-00009</note>
-               <note type="regest">False</note>
                <note type="status_transkription">nicht vorhanden</note>
                <note type="images_on_share">False</note>
                <note type="entities">False</note>
                <note type="dictated letter">False</note>
-               <note type="archiv_abbr">ANM</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
             </noteGrp>
             <correspAction type="sent">
-               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
-               <date when="1678-08-14">14. August 1678</date>
-               <note type="date">irrtümlich: 1. August 1678</note>
+               <date when="1685-01-07">7. Jänner 1685</date>
             </correspAction>
             <correspAction type="received">
-               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
             </correspAction>
             <!--  -->
          </correspDesc>
-         <correspDesc xml:id="lb-00011" n="Leopold I. an Adolf Wratislaw von Sternberg am 14. August 1678 (aus Wien)">
+         <correspDesc xml:id="lb-00025" n="Leopold I. an Johann Karl Joachim Slawata am 14. Jänner 1685 (ohne Ortsangabe)">
             <noteGrp type="metadata">
-               <note type="not_before">1678-08-14</note>
-               <note type="archiv">Archiv Národního muzea</note>
-               <note type="collection">Šternberk-Manderscheid</note>
-               <note type="signatur">K. 197</note>
-               <note type="kind">spätere Abschrift</note>
+               <note type="not_before">1685-01-14</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 163r‒164v</note>
+               <note type="kind">Original</note>
                <note type="main_language">deu</note>
                <note type="daily_order">1</note>
-               <note type="copy_of">lb-00009</note>
                <note type="regest">False</note>
                <note type="status_transkription">nicht vorhanden</note>
                <note type="images_on_share">False</note>
                <note type="entities">False</note>
                <note type="dictated letter">False</note>
-               <note type="archiv_abbr">ANM</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
             </noteGrp>
             <correspAction type="sent">
-               <persName key="lb-person-1" ref="https://d-nb.info/gnd/118571869">Leopold I.</persName>
-               <placeName key="lb-place-1" ref="https://sws.geonames.org/2761369/">Wien</placeName>
-               <date when="1678-08-14">14. August 1678</date>
+               <date when="1685-01-14">14. Jänner 1685</date>
             </correspAction>
             <correspAction type="received">
-               <persName key="lb-person-38" ref="https://d-nb.info/gnd/136018599">Adolf Wratislaw von Sternberg</persName>
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--             <correspContext>
+               <ref target="#lb-00023" type="Kopie von">zeitgenössische Abschrift</ref>
+            </correspContext>
+ -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00026" n="Leopold I. an Johann Karl Joachim Slawata am 18. April 1685 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1685-04-28</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 166r‒167v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1685-04-28">18. April 1685</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00027" n="Leopold I. an Johann Karl Joachim Slawata am 12. Mai 1685 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1685-05-12</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 169r‒170v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1685-05-12">12. Mai 1685</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00028" n="Leopold I. an Johann Karl Joachim Slawata am 28. Juli 1685 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1685-07-28</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 172r‒173v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1685-07-28">28. Juli 1685</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00029" n="Leopold I. an Johann Karl Joachim Slawata am 3. Mai 1685 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1685-05-03</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 175r‒v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1685-05-03">3. Mai 1685</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--             <correspContext>
+               <ref target="#lb-00030" type="Kopie von">spätere Abschrift</ref>
+            </correspContext>
+ -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00030" n="Leopold I. an Johann Karl Joachim Slawata am 3. Mai 1685 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1685-05-03</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 176r‒v</note>
+               <note type="kind">spätere Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="copy_of">lb-00029</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1685-05-03">3. Mai 1685</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00031" n="Leopold I. an Johann Karl Joachim Slawata am 9. Mai 1688 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1688-05-09</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 179r‒180v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1688-05-09">9. Mai 1688</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00032" n="Leopold I. an Johann Karl Joachim Slawata am 29. September 1688 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1688-09-29</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 182r‒183v</note>
+               <note type="kind">Original, zeitgenössische Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1688-09-29">29. September 1688</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00033" n="Leopold I. an Johann Karl Joachim Slawata am 9. Oktober 1688 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1688-10-09</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 185r‒186v</note>
+               <note type="kind">Original, zeitgenössische Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1688-10-09">9. Oktober 1688</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00034" n="Leopold I. an Johann Karl Joachim Slawata am 19. Dezember 1688 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1688-12-19</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 188r‒189v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1688-12-19">19. Dezember 1688</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00035" n="Leopold I. an Johann Karl Joachim Slawata am 23. Dezember 1688 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1688-12-23</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 190r‒191v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1688-12-23">23. Dezember 1688</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00036" n="Leopold I. an Johann Karl Joachim Slawata am 27. Februar 1689 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1689-02-27</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 193r‒194v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1689-02-27">27. Februar 1689</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+               <placeName type="destination" key="lb-place-228">Rom</placeName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00037" n="Leopold I. an Johann Karl Joachim Slawata am 17. April 1689 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1689-04-17</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 198r‒199v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1689-04-17">17. April 1689</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00038" n="Leopold I. an Johann Karl Joachim Slawata am 3. Juli 1689 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1689-07-03</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 201r‒202v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1689-07-03">3. Juli 1689</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+               <placeName type="destination" key="lb-place-228">Rom</placeName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00039" n="Leopold I. an Johann Karl Joachim Slawata am 5. August 1689 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1689-08-05</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 205r‒206v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1689-08-05">5. August 1689</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+               <placeName type="destination" key="lb-place-228">Rom</placeName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00040" n="Leopold I. an Johann Karl Joachim Slawata am 21. August 1689 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1689-08-21</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 209r‒210v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1689-08-21">21. August 1689</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+               <placeName type="destination" key="lb-place-228">Rom</placeName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00041" n="Leopold I. an Johann Karl Joachim Slawata am 2. September 1689 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1689-09-02</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 212r‒213v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1689-09-02">2. September 1689</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00042" n="Leopold I. an Johann Karl Joachim Slawata am 10. November 1689 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1689-11-10</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 216r‒217v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1689-11-10">10. November 1689</date>
+               <note type="date">Datum unsicher</note>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00043" n="Leopold I. an Johann Karl Joachim Slawata am 16. September 1689 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1689-09-16</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 220r‒221v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1689-09-16">16. September 1689</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+               <placeName type="destination" key="lb-place-228">Rom</placeName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00044" n="Leopold I. an Johann Karl Joachim Slawata am 8. Oktober 1689 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1689-10-08</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 223r‒224v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1689-10-08">8. Oktober 1689</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+               <placeName type="destination" key="lb-place-228">Rom</placeName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00045" n="Leopold I. an Johann Karl Joachim Slawata am 23. Oktober 1689 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1689-10-23</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 227r‒228v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1689-10-23">23. Oktober 1689</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+               <placeName type="destination" key="lb-place-228">Rom</placeName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00046" n="Leopold I. an Johann Karl Joachim Slawata am 10. November 1689 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1689-11-10</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 231r‒232v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1689-11-10">10. November 1689</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00047" n="Leopold I. an Johann Karl Joachim Slawata am 25. November 1689 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1689-11-25</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 235r‒236v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1689-11-25">25. November 1689</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00048" n="Leopold I. an Johann Karl Joachim Slawata am 9. Dezember 1689 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1689-12-09</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 239r‒240v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1689-12-09">9. Dezember 1689</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+               <placeName type="destination" key="lb-place-228">Rom</placeName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00049" n="Leopold I. an Johann Karl Joachim Slawata am 30. Dezember 1689 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1689-12-30</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 243r‒244v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1689-12-30">30. Dezember 1689</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+               <placeName type="destination" key="lb-place-228">Rom</placeName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00050" n="Leopold I. an Johann Karl Joachim Slawata am 16. Februar 1690 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1690-02-16</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 247r‒248v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1690-02-16">16. Februar 1690</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00051" n="Leopold I. an Johann Karl Joachim Slawata am 16. April 1690 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1690-04-16</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 250r‒251v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1690-04-16">16. April 1690</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+               <placeName type="destination" key="lb-place-69" ref="https://www.geonames.org/3067696/prague.html">Prag</placeName>
+               <placeName type="destination" key="lb-place-165">Neuhaus</placeName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00052" n="Leopold I. an Johann Karl Joachim Slawata am 26. März 1690 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1690-03-26</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 253r‒254v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1690-03-26">26. März 1690</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00053" n="Leopold I. an Johann Karl Joachim Slawata am 31. Mai 1690 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1690-05-31</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 256r‒257v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1690-05-31">31. Mai 1690</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+               <placeName type="destination" key="lb-place-165">Neuhaus</placeName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00054" n="Leopold I. an Johann Karl Joachim Slawata am 15. August 1690 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1690-08-15</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 259r‒260v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1690-08-15">15. August 1690</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00055" n="Leopold I. an Johann Karl Joachim Slawata am 24. August 1690 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1690-08-24</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 56, fol. 262r‒263v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1690-08-24">24. August 1690</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-342">Johann Karl Joachim Slawata</persName>
+               <placeName type="destination" key="lb-place-69" ref="https://www.geonames.org/3067696/prague.html">Prag</placeName>
+               <placeName type="destination" key="lb-place-165">Neuhaus</placeName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00056" n="Leopold I. an Johann Joachim Slawata am 21. Juli 1673 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1673-07-21</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 42, fol. 152r‒153v</note>
+               <note type="kind">Original</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1673-07-21">21. Juli 1673</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-343">Johann Joachim Slawata</persName>
+            </correspAction>
+            <!--  -->
+         </correspDesc>
+         <correspDesc xml:id="lb-00057" n="Leopold I. an Johann Joachim Slawata am 21. Juli 1673 (ohne Ortsangabe)">
+            <noteGrp type="metadata">
+               <note type="not_before">1673-07-21</note>
+               <note type="archiv">Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek</note>
+               <note type="collection">RA Slavatů</note>
+               <note type="signatur">K. 42, fol. ERGÄNZEN</note>
+               <note type="kind">spätere Abschrift</note>
+               <note type="main_language">deu</note>
+               <note type="daily_order">1</note>
+               <note type="regest">False</note>
+               <note type="status_transkription">nicht vorhanden</note>
+               <note type="images_on_share">False</note>
+               <note type="entities">False</note>
+               <note type="dictated letter">False</note>
+               <note type="archiv_abbr">SOA Třeboň/JH</note>
+            </noteGrp>
+            <correspAction type="sent">
+               <date when="1673-07-21">21. Juli 1673</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName key="lb-person-343">Johann Joachim Slawata</persName>
             </correspAction>
             <!--  -->
          </correspDesc>

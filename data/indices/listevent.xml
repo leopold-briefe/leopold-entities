@@ -28919,10 +28919,11 @@
                         </title>
                         <date>1673-07-20</date>
                      </bibl>
-                     <bibl>
+                     <bibl key="lb-00056">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-275">Böhmen</rs>
                         </title>
                         <date>1673-07-20</date>
+                        <date type="divergent_letter_date">1673-07-21</date>
                      </bibl>
                   </listBibl>
                </event>
@@ -31761,7 +31762,7 @@
                   <label>1675-01-03</label>
                   <desc>Den 3ten 3 briff auff Prag geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-00681">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1675-01-03</date>
@@ -31899,7 +31900,7 @@
                   <label>1675-02-16</label>
                   <desc>Den 16. <hi rend="del">Jenner</hi> Feb<hi rend="unclear">ruarii</hi> 1675 2 brieff auff Prag vnd ein in Pohlen geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-00630">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1675-02-16</date>
@@ -31977,7 +31978,7 @@
                         </title>
                         <date>1675-03-17</date>
                      </bibl>
-                     <bibl>
+                     <bibl key="lb-00631">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1675-03-17</date>
@@ -32148,7 +32149,7 @@
                         </title>
                         <date>1675-04-26</date>
                      </bibl>
-                     <bibl>
+                     <bibl key="lb-00632">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1675-04-26</date>
@@ -32169,7 +32170,7 @@
                   <label>1675-04-29</label>
                   <desc>Lunae den 29ten <hi rend="unclear">…</hi>. Alda auch 5 brieff auff Wien geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-00254">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
                         </title>
                         <date>1675-04-29</date>
@@ -32210,7 +32211,7 @@
                         </title>
                         <date>1675-04-30</date>
                      </bibl>
-                     <bibl>
+                     <bibl key="lb-00754">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
                         </title>
                         <date>1675-04-30</date>
@@ -32294,7 +32295,7 @@
                   <label>1675-05-05</label>
                   <desc>Den 5ten <hi rend="unclear">…</hi>. Alda noch 2 Messen gehördt vnd nachmittag 2 brieff auff Wienn vnd ein an Montecucoli geschriben. Vber nacht gebliben Hay. Kreyz kloster <hi rend="unclear">...</hi>. Alda auch 2 brieff auff Wien geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-00773">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
                         </title>
                         <date>1675-05-05</date>
@@ -32398,7 +32399,7 @@
                   <label>1675-05-25</label>
                   <desc>Den 25. 3 brieff an Prag vnd ein in Pohln geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-00652">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1675-05-25</date>
@@ -32492,7 +32493,7 @@
                         </title>
                         <date>1675-06-20</date>
                      </bibl>
-                     <bibl>
+                     <bibl key="lb-00601">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1675-06-20</date>
@@ -32739,7 +32740,7 @@
                         </title>
                         <date>1675-08-29</date>
                      </bibl>
-                     <bibl>
+                     <bibl key="lb-00600">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1675-08-29</date>
@@ -32814,7 +32815,7 @@
                   <label>1675-09-22</label>
                   <desc>Den 22. 2 brieff an Prag, ein auf Mantova vnd ein reginae Poloniae geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-00637">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1675-09-22</date>
@@ -33145,6 +33146,2153 @@
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
                         </title>
                         <date>1675-12-26</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1779">
+                  <label>1676-01-05</label>
+                  <desc>Den 5. 2 brieff auff Mantua vnd ein reginae Poloniae geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-37">Mantua</rs>
+                        </title>
+                        <date>1676-01-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-37">Mantua</rs>
+                        </title>
+                        <date>1676-01-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-339">Eleonore Maria Josefa von Österreich</rs>
+                        </title>
+                        <date>1676-01-05</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1780">
+                  <label>1676-01-09</label>
+                  <desc>Den 9. 2 brieff in Spanien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-01-09</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-01-09</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1781">
+                  <label>1676-01-15</label>
+                  <desc>Den 15. ein briev reginae Poloniae geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-339">Eleonore Maria Josefa von Österreich</rs>
+                        </title>
+                        <date>1676-01-15</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1782">
+                  <label>1676-01-16</label>
+                  <desc>Den 16. ein brieff auff Prag vnd ein reginae Poloniae geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-01-16</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-339">Eleonore Maria Josefa von Österreich</rs>
+                        </title>
+                        <date>1676-01-16</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1783">
+                  <label>1676-01-22</label>
+                  <desc>Den 22. ein brieff auff Munchen vnd ein KhurCölln geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-36">München</rs>
+                        </title>
+                        <date>1676-01-22</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-179">Köln</rs>
+                        </title>
+                        <date>1676-01-22</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1784">
+                  <label>1676-01-23</label>
+                  <desc>Den 23. 4 brieff in Spanien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-01-23</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-01-23</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-01-23</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-01-23</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1785">
+                  <label>1676-02-06</label>
+                  <desc>Den 6. Februarij 1676 habe ich 3 brieff in Spanien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-02-06</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-02-06</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-02-06</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1786">
+                  <label>1676-02-09</label>
+                  <desc>Den 9ten ein brieff auff Mantua geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-37">Mantua</rs>
+                        </title>
+                        <date>1676-02-09</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1787">
+                  <label>1676-02-20</label>
+                  <desc>Den <hi rend="del">23</hi> 20. <hi rend="unclear">…</hi>. Sodann 2 brieff a in Spanien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-02-20</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-02-20</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1788">
+                  <label>1676-02-24</label>
+                  <desc>Den 24. <hi rend="del">e</hi> 2 brieff auff Brün geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-3">Brünn</rs>
+                        </title>
+                        <date>1676-02-24</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-3">Brünn</rs>
+                        </title>
+                        <date>1676-02-24</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1789">
+                  <label>1676-03-05</label>
+                  <desc>Den 5ten Merzen 1676 habe ich 3 brieff in Spanien vnd 2 auff Brün geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-03-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-03-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-03-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-3">Brünn</rs>
+                        </title>
+                        <date>1676-03-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-3">Brünn</rs>
+                        </title>
+                        <date>1676-03-05</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1790">
+                  <label>1676-03-08</label>
+                  <desc>Den 8ten ein auff Brün geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-3">Brünn</rs>
+                        </title>
+                        <date>1676-03-08</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1791">
+                  <label>1676-03-18</label>
+                  <desc>Den 18. per Franciscum de Lamberg 4 brieff in Spanien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-03-18</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-03-18</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-03-18</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-03-18</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1792">
+                  <label>1676-03-19</label>
+                  <desc>Den <hi rend="del">2</hi> 19. 2 in Spanien per ordinariam.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-03-19</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-03-19</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1793">
+                  <label>1676-03-29</label>
+                  <desc>Den 29. 2 brieff auff Prag geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-03-29</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-03-29</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1794">
+                  <label>1676-04-01</label>
+                  <desc>Den ersten Aprill 1676 habe ich 2 brieff in Spanien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-04-01</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-04-01</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1795">
+                  <label>1676-04-10</label>
+                  <desc>Den 10. 3 brieff in Spanien vnd ein auff Mantua, wie auch ein reginae Poloniae geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-04-10</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-04-10</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-04-10</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-37">Mantua</rs>
+                        </title>
+                        <date>1676-04-10</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-339">Eleonore Maria Josefa von Österreich</rs>
+                        </title>
+                        <date>1676-04-10</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1796">
+                  <label>1676-04-13</label>
+                  <desc>Den 13. ein brieff reginae Poloniae geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-339">Eleonore Maria Josefa von Österreich</rs>
+                        </title>
+                        <date>1676-04-13</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1797">
+                  <label>1676-04-16</label>
+                  <desc>Den 16. 2 brieff in Spanien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-04-16</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-04-16</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1798">
+                  <label>1676-04-18</label>
+                  <desc>Den 18. ein brieff auff Rom vnd ein auff Prag geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-228">Rom</rs>
+                        </title>
+                        <date>1676-04-18</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-04-18</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1799">
+                  <label>1676-04-30</label>
+                  <desc>Den 30. 2 brieff in Spanien vnd ein reginae Poloniae geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-04-30</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-04-30</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-339">Eleonore Maria Josefa von Österreich</rs>
+                        </title>
+                        <date>1676-04-30</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1800">
+                  <label>1676-05-06</label>
+                  <desc>Den 6ten ein brieff der konigin in Pohln geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-339">Eleonore Maria Josefa von Österreich</rs>
+                        </title>
+                        <date>1676-05-06</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1801">
+                  <label>1676-05-07</label>
+                  <desc>Den 7. ein an herzog von Lotring.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-344">Karl V. von Lothringen</rs>
+                        </title>
+                        <date>1676-05-07</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1802">
+                  <label>1676-05-08</label>
+                  <desc>Den 8. ein brieff an konigin in Pohln geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-339">Eleonore Maria Josefa von Österreich</rs>
+                        </title>
+                        <date>1676-05-08</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1803">
+                  <label>1676-05-11</label>
+                  <desc>Den 11. ein brieff auff Prag geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-05-11</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1804">
+                  <label>1676-05-14</label>
+                  <desc>Den 14. 3 brieff in Spanien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-05-14</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-05-14</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-05-14</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1805">
+                  <label>1676-05-23</label>
+                  <desc>Den 23. ein brieff reginae Poloniae, ein an Rom, ein auff Mantua vnd ein auff Prag geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-339">Eleonore Maria Josefa von Österreich</rs>
+                        </title>
+                        <date>1676-05-23</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-228">Rom</rs>
+                        </title>
+                        <date>1676-05-23</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-37">Mantua</rs>
+                        </title>
+                        <date>1676-05-23</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-05-23</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1806">
+                  <label>1676-05-24</label>
+                  <desc>Den 24. 2 brieff an Prag geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-05-24</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-05-24</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1807">
+                  <label>1676-05-27</label>
+                  <desc>Den 27. <hi rend="unclear">...</hi>. Item ein brieff reginae Poloniae vnd ein duci Lotharingiae geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-339">Eleonore Maria Josefa von Österreich</rs>
+                        </title>
+                        <date>1676-05-27</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-344">Karl V. von Lothringen</rs>
+                        </title>
+                        <date>1676-05-27</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1808">
+                  <label>1676-05-28</label>
+                  <desc>Den 28. 2 brieff in Spanien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-05-28</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-05-28</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1809">
+                  <label>1676-06-07</label>
+                  <desc>Den 7. <hi rend="unclear">Juni</hi> ein brieff auff Prag geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-06-07</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1810">
+                  <label>1676-06-11</label>
+                  <desc>Den 11. 2 brieff auff Neusta<hi rend="unclear">tt</hi>, ein auff Prag vnd 2 in Spanien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-144">Wiener Neustadt</rs>
+                        </title>
+                        <date>1676-06-11</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-144">Wiener Neustadt</rs>
+                        </title>
+                        <date>1676-06-11</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-06-11</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-06-11</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-06-11</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1811">
+                  <label>1676-06-16</label>
+                  <desc>Den 16. 3 brieff geschriben.</desc>
+               </event>
+               <event xml:id="lb-cal-1812">
+                  <label>1676-06-18</label>
+                  <desc>Den 18. 3 brieff auff Prag vnd ein auff Rom geschriben.</desc>
+               </event>
+               <event xml:id="lb-cal-1813">
+                  <label>1676-06-22</label>
+                  <desc>Den 22. 3 brieff hin vnd her geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>1676-06-22</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>1676-06-22</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>1676-06-22</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1814">
+                  <label>1676-06-24</label>
+                  <desc>Den 24. 4 brieff in Spanien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-06-24</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-06-24</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-06-24</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-06-24</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1815">
+                  <label>1676-06-25</label>
+                  <desc>Den 25. 2 auff Wienn vnd ein auff Mantua</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-06-25</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-06-25</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-37">Mantua</rs>
+                        </title>
+                        <date>1676-06-25</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1816">
+                  <label>1676-06-28</label>
+                  <desc>Den 28. Junij <hi rend="unclear">...</hi>. Disen morgen hab ich 1 brieff in Bayrn vnd 2 auff Wien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-38">Bayern</rs>
+                        </title>
+                        <date>1676-06-28</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-06-28</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-06-28</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1817">
+                  <label>1676-06-29</label>
+                  <desc>Den 29. dito <hi rend="unclear">…</hi>. Nach dem essen ein brieff geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>1676-06-29</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1818">
+                  <label>1676-06-30</label>
+                  <desc>Den 30. <hi rend="unclear">...</hi>. Alda ein brieff auf Prag geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-06-30</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1819">
+                  <label>1676-07-03</label>
+                  <desc>Den 3ten <hi rend="unclear">…</hi>. Nach dem essen aber einige negotia expedirdt vnd 4 brieff auff Wien, 2 auff Neustatt geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-07-03</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-07-03</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-07-03</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-07-03</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-144">Wiener Neustadt</rs>
+                        </title>
+                        <date>1676-07-03</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-144">Wiener Neustadt</rs>
+                        </title>
+                        <date>1676-07-03</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1820">
+                  <label>1676-07-05</label>
+                  <desc>Den 5ten <hi rend="unclear">...</hi>. Auch ein brieff auff Wien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-07-05</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1821">
+                  <label>1676-07-06</label>
+                  <desc>Den 6ten frue alda einige negotia expedirdt vnd 2 brieff auff Wien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-07-06</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-07-06</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1822">
+                  <label>1676-07-08</label>
+                  <desc>Den 8ten <hi rend="unclear">…</hi>. Vnd habe ich auch alda 2 brieff in Spanien geschriben. <hi rend="unclear">...</hi> Habe auch disen abendt ein brieff auff Wien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-07-08</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-07-08</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-07-08</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1823">
+                  <label>1676-07-12</label>
+                  <desc>Den 12. ein brieff auff Mantua geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-37">Mantua</rs>
+                        </title>
+                        <date>1676-07-12</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1824">
+                  <label>1676-07-23</label>
+                  <desc>Den 23. 2 brieff in Spanien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-07-23</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-07-23</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1825">
+                  <label>1676-07-25</label>
+                  <desc>Den 25. ein brieff auff Mantua geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-37">Mantua</rs>
+                        </title>
+                        <date>1676-07-25</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1826">
+                  <label>1676-08-06</label>
+                  <desc>Den 6ten 3 brieff in Spanien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-08-06</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-08-06</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-08-06</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1827">
+                  <label>1676-08-09</label>
+                  <desc>Den 9ten ein brieff auff Mantua vnd 2 auff Neüstatt geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-37">Mantua</rs>
+                        </title>
+                        <date>1676-08-09</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-144">Wiener Neustadt</rs>
+                        </title>
+                        <date>1676-08-09</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-144">Wiener Neustadt</rs>
+                        </title>
+                        <date>1676-08-09</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1828">
+                  <label>1676-08-10</label>
+                  <desc>Den 10. 3 brieff in Spanien geschriben con la buelta del correo.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-08-10</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-08-10</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-08-10</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1829">
+                  <label>1676-08-12</label>
+                  <desc>Den 12. 3 brieff auff Prag vnd ein duci Lotharingiae geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-08-12</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-08-12</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-08-12</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-344">Karl V. von Lothringen</rs>
+                        </title>
+                        <date>1676-08-12</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1830">
+                  <label>1676-08-18</label>
+                  <desc>Den 18. 6 brieff in Spanien mit den grav Trautson geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-08-18</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-08-18</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-08-18</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-08-18</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-08-18</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-08-18</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1831">
+                  <label>1676-08-20</label>
+                  <desc>Den 20. 3 brieff in Spanien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-08-20</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-08-20</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-08-20</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1832">
+                  <label>1676-08-23</label>
+                  <desc>Den 23. ein brieff auff Prag geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-08-23</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1833">
+                  <label>1676-08-26</label>
+                  <desc>Den 26. abermal ein dem v<hi rend="unclear">on</hi> Schwarzenberg.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-83">Johann Adolf von Schwarzenberg</rs>
+                        </title>
+                        <date>1676-08-26</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1834">
+                  <label>1676-08-30</label>
+                  <desc>Den 30. Ein brieff auff Mantua geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-37">Mantua</rs>
+                        </title>
+                        <date>1676-08-30</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1835">
+                  <label>1676-09-02</label>
+                  <desc>Den 2ten <hi rend="unclear">…</hi>. Item 4 brieff in Spanien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-09-02</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-09-02</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-09-02</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-09-02</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1836">
+                  <label>1676-09-05</label>
+                  <desc>Den 5. <hi rend="unclear">…</hi>. Item 2 brieff auff Prag vnd ein auff Rom geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-09-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-09-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-228">Rom</rs>
+                        </title>
+                        <date>1676-09-05</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1837">
+                  <label>1676-09-10</label>
+                  <desc>Den 10. <hi rend="unclear">…</hi>. Item ein brieff auff Prag geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-09-10</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1838">
+                  <label>1676-09-11</label>
+                  <desc>Den 11. <hi rend="unclear">…</hi>. Habe auch 2 brieff geschriben imp<hi rend="unclear">eratri</hi>ci  El<hi rend="unclear">eonorae</hi> et reg<hi rend="unclear">inae</hi> Poloniae.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-85">Eleonora Magdalena Gonzaga</rs>
+                        </title>
+                        <date>1676-09-11</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-339">Eleonore Maria Josefa von Österreich</rs>
+                        </title>
+                        <date>1676-09-11</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1839">
+                  <label>1676-09-13</label>
+                  <desc>Den 13. 2 brieff auff Mantua geschriben vnd dem conduct der er<hi rend="unclear">z</hi>herzogin Anna beygewohndtdt.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-37">Mantua</rs>
+                        </title>
+                        <date>1676-09-13</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-37">Mantua</rs>
+                        </title>
+                        <date>1676-09-13</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-294">Anna de’ Medici</rs>
+                        </title>
+                        <date>1676-09-13</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1840">
+                  <label>1676-09-17</label>
+                  <desc>Den 17. <hi rend="unclear">…</hi>. Item 2 brieff in Spanien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-09-17</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-09-17</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1841">
+                  <label>1676-09-19</label>
+                  <desc>Den 19. <hi rend="unclear">…</hi>. Item ein brieff an Mantua geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-37">Mantua</rs>
+                        </title>
+                        <date>1676-09-19</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1842">
+                  <label>1676-09-20</label>
+                  <desc>Den 20. <hi rend="unclear">…</hi>. Sodann auch ein brieff auff Prag geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-09-20</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1843">
+                  <label>1676-09-21</label>
+                  <desc>Den 21. <hi rend="unclear">…</hi>. Item ein brieff auff Graz geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-109">Graz</rs>
+                        </title>
+                        <date>1676-09-21</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1844">
+                  <label>1676-09-26</label>
+                  <desc>Den 26. <hi rend="unclear">…</hi>. Item ein brieff auf Prag vnd ein auff Graz geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-09-26</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-109">Graz</rs>
+                        </title>
+                        <date>1676-09-26</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1845">
+                  <label>1676-10-01</label>
+                  <desc>Den ersten 8b<hi rend="unclear">ris</hi> 1676 <hi rend="unclear">…</hi>. Item 4 brieff in Spanien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-10-01</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-10-01</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-10-01</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-10-01</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1846">
+                  <label>1676-10-03</label>
+                  <desc>Den 3. Ein brieff an Rom geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-228">Rom</rs>
+                        </title>
+                        <date>1676-10-03</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1847">
+                  <label>1676-10-08</label>
+                  <desc>Den 8. 2 brieff auff Prag geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-10-08</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-10-08</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1848">
+                  <label>1676-10-11</label>
+                  <desc>Den 11. 2 brieff an Prag vnd eins auf Graz geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-10-11</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-10-11</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-109">Graz</rs>
+                        </title>
+                        <date>1676-10-11</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1849">
+                  <label>1676-10-15</label>
+                  <desc>Den 15. 3 brieff in Spanien vnd ein auf Graz geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-10-15</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-10-15</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-10-15</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-109">Graz</rs>
+                        </title>
+                        <date>1676-10-15</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1850">
+                  <label>1676-10-17</label>
+                  <desc>Den 17. <hi rend="unclear">…</hi>. Item ein brieff an Rom vnd 2 auf Mantua geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-228">Rom</rs>
+                        </title>
+                        <date>1676-10-17</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-37">Mantua</rs>
+                        </title>
+                        <date>1676-10-17</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-37">Mantua</rs>
+                        </title>
+                        <date>1676-10-17</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1851">
+                  <label>1676-10-18</label>
+                  <desc>Den 18. 2 brieff auff Prag geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-10-18</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-10-18</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1852">
+                  <label>1676-10-27</label>
+                  <desc>Den 27. 3 brieff an Neuburg geschriben et quidem prima vice meae neosponsae.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-10-27</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-10-27</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-10-27</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-10-27</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1853">
+                  <label>1676-10-28</label>
+                  <desc>Den 28. Ein auff Graz vnd ein auff Prag.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-109">Graz</rs>
+                        </title>
+                        <date>1676-10-28</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-10-28</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1854">
+                  <label>1676-10-29</label>
+                  <desc>Den 29. 4 brieff in Spanien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-10-29</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-10-29</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-10-29</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-10-29</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1855">
+                  <label>1676-11-01</label>
+                  <desc>Den ersten Novemb<hi rend="unclear">ris</hi> 1676 ein brieff auf Prag geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-11-01</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1856">
+                  <label>1676-11-05</label>
+                  <desc>Den 5. <hi rend="unclear">…</hi> Item 9 brieff per principem de Ditrichstein auff Neuburg geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-11-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-11-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-11-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-11-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-11-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-11-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-11-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-11-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-11-05</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1857">
+                  <label>1676-11-07</label>
+                  <desc>Den 7. 2 brieff dem herzog von Lotringen geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-344">Karl V. von Lothringen</rs>
+                        </title>
+                        <date>1676-11-07</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-344">Karl V. von Lothringen</rs>
+                        </title>
+                        <date>1676-11-07</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1858">
+                  <label>1676-11-08</label>
+                  <desc>Den 8. 2 auff Prag.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-11-08</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-11-08</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1859">
+                  <label>1676-11-10</label>
+                  <desc>Den 10. ein brieff den fürsten von Dietrichstein geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-292">Ferdinand von Dietrichstein</rs>
+                        </title>
+                        <date>1676-11-10</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1860">
+                  <label>1676-11-12</label>
+                  <desc>Den 12. 4 brieff in Spanien vnd ein auff Graz geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-11-12</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-11-12</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-11-12</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-11-12</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-109">Graz</rs>
+                        </title>
+                        <date>1676-11-12</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1861">
+                  <label>1676-11-14</label>
+                  <desc>Den 14. <hi rend="unclear">…</hi>. Item ein brieff auff Rom, ein auff Mantua vnd 1 auf Graz.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-228">Rom</rs>
+                        </title>
+                        <date>1676-11-14</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-37">Mantua</rs>
+                        </title>
+                        <date>1676-11-14</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-109">Graz</rs>
+                        </title>
+                        <date>1676-11-14</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1862">
+                  <label>1676-11-15</label>
+                  <desc>Den 15. 2 brieff auff Prag vnd ein alias geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-11-15</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-11-15</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>1676-11-15</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1863">
+                  <label>1676-11-17</label>
+                  <desc>Den 17. ein an fursten v<hi rend="unclear">on</hi> Dietrichstein.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-292">Ferdinand von Dietrichstein</rs>
+                        </title>
+                        <date>1676-11-17</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1864">
+                  <label>1676-11-21</label>
+                  <desc>Den 21. 4 brieff an Neuburg geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-11-21</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-11-21</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-11-21</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-11-21</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1865">
+                  <label>1676-11-22</label>
+                  <desc>Den 22. Ein brieff auff Graz, ein auff Mantua vnd ein auff Rom.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-109">Graz</rs>
+                        </title>
+                        <date>1676-11-22</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-37">Mantua</rs>
+                        </title>
+                        <date>1676-11-22</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-228">Rom</rs>
+                        </title>
+                        <date>1676-11-22</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1866">
+                  <label>1676-11-25</label>
+                  <desc>Den 25 <hi rend="unclear">…</hi>. Habe auch ein brieff auff Wienn geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-11-25</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1867">
+                  <label>1676-11-28</label>
+                  <desc>Den 28ten ein brieff an Wien geschriben. <hi rend="unclear">…</hi>. Item 4 brieff in Spanien <hi rend="unclear">?</hi> geschriben</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-11-28</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-11-28</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-11-28</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-11-28</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-11-28</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1868">
+                  <label>1676-11-29</label>
+                  <desc>Den 29. 4 brieff auff Neuburg geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-11-29</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-11-29</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-11-29</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-11-29</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1869">
+                  <label>1676-12-01</label>
+                  <desc>Den ersten Decemb<hi rend="unclear">ris</hi> 1676 habe ich 2 brieff auff Neuburg, 2 auff Wien vnd alio geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-12-01</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-12-01</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-12-01</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-12-01</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>1676-12-01</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1870">
+                  <label>1676-12-04</label>
+                  <desc>Den 4. <hi rend="unclear">…</hi>. Item 4 brieff auff Neüburg vnd 2 auff Wien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-12-04</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-12-04</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-12-04</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
+                        </title>
+                        <date>1676-12-04</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-12-04</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-12-04</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1871">
+                  <label>1676-12-05</label>
+                  <desc>Den 5. Nachdem ich den v<hi rend="unclear">on</hi> Kezgen widervmb zue meinem gesponß abgeferdtigt vnd aldahin 3 brieff, auch ein auff Graz geschriben <hi rend="unclear">...</hi>. Disen abendt noch 2 brieff obviam sponsae geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>1676-12-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>1676-12-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>1676-12-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-109">Graz</rs>
+                        </title>
+                        <date>1676-12-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-05</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-05</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1872">
+                  <label>1676-12-07</label>
+                  <desc>Den 7ten <hi rend="unclear">…</hi>. Sodann auch 4 brieff durch den Breiner obviam sponsae vnd ein auff Wienn geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-07</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-07</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-07</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-07</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-12-07</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1873">
+                  <label>1676-12-08</label>
+                  <desc>Den 8ten auch 4 brieff obviam sponsae geschriben durch von Felden.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-08</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-08</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-08</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-08</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1874">
+                  <label>1676-12-09</label>
+                  <desc>Den 9. 7 brieff obviam sponsae theils durch den Hamildton, theils durch den hoffmarchallen.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-09</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-09</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-09</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-09</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-09</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-09</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-09</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1875">
+                  <label>1676-12-10</label>
+                  <desc>Den 10ten 3 brieff obviam sponsae durch den von Hochstetten, 2 auff Wienn vnd 2 auff Prag geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-10</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-10</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-10</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-12-10</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-12-10</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-12-10</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-12-10</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1876">
+                  <label>1676-12-12</label>
+                  <desc>Den 12. 3 brieff obviam sponsae per baronem Servi.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-12</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-12</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        </title>
+                        <date>1676-12-12</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1877">
+                  <label>1676-12-13</label>
+                  <desc>Den 13. einen per ob<hi rend="unclear">rist</hi>. kam<hi rend="unclear">merer</hi>.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>1676-12-13</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1878">
+                  <label>1676-12-14</label>
+                  <desc>Den 14. <hi rend="unclear">…</hi>. Item ein brieff auff Wien <hi rend="unclear">?</hi> geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-12-14</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1879">
+                  <label>1676-12-17</label>
+                  <desc>Den 17. 3 brieff auff Wien, 1 auff Graz vnd 1 auff Mantua geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-12-17</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-12-17</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-12-17</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-109">Graz</rs>
+                        </title>
+                        <date>1676-12-17</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-37">Mantua</rs>
+                        </title>
+                        <date>1676-12-17</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1880">
+                  <label>1676-12-22</label>
+                  <desc>Den 22. 2 brieff auff Wienn geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-12-22</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-12-22</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1881">
+                  <label>1676-12-25</label>
+                  <desc>Den 25. ein brieff auff Wienn geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-12-25</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1882">
+                  <label>1676-12-26</label>
+                  <desc>Den 26. 4 brieff in Spanien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-12-26</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-12-26</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-12-26</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-39">Spanien</rs>
+                        </title>
+                        <date>1676-12-26</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1883">
+                  <label>1676-12-28</label>
+                  <desc>Den 28. <hi rend="unclear">1</hi> brieff auff Prag.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-12-28</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1884">
+                  <label>1676-12-29</label>
+                  <desc>Vnd den 29. 5 auff Wien geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-12-29</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-12-29</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-12-29</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-12-29</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-12-29</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1885">
+                  <label>None</label>
+                  <desc/>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>None</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1886">
+                  <label>None</label>
+                  <desc/>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>None</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1887">
+                  <label>None</label>
+                  <desc/>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>None</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1888">
+                  <label>None</label>
+                  <desc/>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>None</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1889">
+                  <label>None</label>
+                  <desc/>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>None</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1890">
+                  <label>None</label>
+                  <desc/>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>None</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1891">
+                  <label>None</label>
+                  <desc/>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>None</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1892">
+                  <label>None</label>
+                  <desc/>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>None</date>
+                     </bibl>
+                  </listBibl>
+               </event>
+               <event xml:id="lb-cal-1893">
+                  <label>None</label>
+                  <desc/>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>None</date>
                      </bibl>
                   </listBibl>
                </event>

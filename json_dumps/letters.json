@@ -12,58 +12,54 @@
     ],
     "receiver": [
       {
-        "id": 38,
-        "order": "6.00000000000000000000",
-        "label": "Adolf Wratislaw von Sternberg",
-        "lb_id": "lb-person-38",
-        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
         "place_of_birth": [],
         "date_of_birth": null,
         "place_of_death": [],
         "date_of_death": null,
         "wikidata_url": "",
         "mentioned_letters - courier": [],
-        "first_name": "Adolf Wratislaw von",
-        "last_name": "Sternberg",
-        "maiden_name": null
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
       }
     ],
-    "not_before": "1668-01-28",
-    "not_after": "1668-01-28",
-    "written_date": "28. Jänner 1668",
+    "not_before": "1675-05-11",
+    "not_after": "1675-05-11",
+    "written_date": "11. Mai 1675",
     "date_note": "",
     "archiv": [
       {
-        "id": 36,
-        "order": "4.00000000000000000000",
-        "abbr": "ANM",
-        "label": "Archiv Národního muzea",
-        "lb_id": "lb-org-36",
-        "kind": {
-          "id": 23014,
-          "value": "archiv/library",
-          "color": "dark-cyan"
-        },
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
         "gnd_url": "",
         "located_in": [
           {
-            "id": 69,
-            "order": "11.00000000000000000000",
-            "label": "Prag",
-            "lb_id": "lb-place-69",
-            "geonames_url": "https://www.geonames.org/3067696/prague.html",
-            "latitude": "50.08804",
-            "longitude": "14.42076",
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
             "gnd_url": "",
-            "endonym": "Praha"
+            "endonym": "Jindřichův Hradec"
           }
         ],
         "has_license": "",
-        "translation": "Archiv des Nationalmuseums"
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
       }
     ],
-    "collection": "Šternberk-Manderscheid",
-    "signatur": "K. 197",
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 94r‒95v",
     "kind": [
       {
         "id": 23015,
@@ -85,9 +81,33 @@
       "value": "finalisiert",
       "color": "darker-green"
     },
-    "place_of_writing": [],
-    "placename_written": null,
-    "destination": [],
+    "place_of_writing": [
+      {
+        "id": 108,
+        "order": "18.00000000000000000000",
+        "label": "Laxenburg",
+        "lb_id": "lb-place-108",
+        "geonames_url": "https://www.geonames.org/2772809/schloss-laxenburg.html",
+        "latitude": "48.06667",
+        "longitude": "16.36667",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Laxenburg",
+    "destination": [
+      {
+        "id": 228,
+        "order": "75.00000000000000000000",
+        "label": "Rom",
+        "lb_id": "lb-place-228",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
     "hand": [],
     "edition": [],
     "volume": null,
@@ -119,30 +139,7 @@
     "credits": "bearb. v. Petr Maťa und Jitka Močičková (unter Mitwirkung von Jiří Hrbek)",
     "entities": true,
     "dictated letter": false,
-    "related_letters": [
-      {
-        "id": "lb-00002",
-        "kind": [
-          {
-            "id": 23077,
-            "value": "spätere Abschrift",
-            "color": "purple"
-          }
-        ],
-        "relation_type": "Kopie von"
-      },
-      {
-        "id": "lb-00003",
-        "kind": [
-          {
-            "id": 23077,
-            "value": "spätere Abschrift",
-            "color": "purple"
-          }
-        ],
-        "relation_type": "Kopie von"
-      }
-    ]
+    "related_letters": []
   },
   "41": {
     "id": 41,
@@ -157,63 +154,59 @@
     ],
     "receiver": [
       {
-        "id": 38,
-        "order": "6.00000000000000000000",
-        "label": "Adolf Wratislaw von Sternberg",
-        "lb_id": "lb-person-38",
-        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
         "place_of_birth": [],
         "date_of_birth": null,
         "place_of_death": [],
         "date_of_death": null,
         "wikidata_url": "",
         "mentioned_letters - courier": [],
-        "first_name": "Adolf Wratislaw von",
-        "last_name": "Sternberg",
-        "maiden_name": null
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
       }
     ],
-    "not_before": "1668-01-28",
-    "not_after": "1668-01-28",
-    "written_date": "28. Jänner 1668",
+    "not_before": "1676-05-23",
+    "not_after": "1676-05-23",
+    "written_date": "23. Mai 1676",
     "date_note": "",
     "archiv": [
       {
-        "id": 36,
-        "order": "4.00000000000000000000",
-        "abbr": "ANM",
-        "label": "Archiv Národního muzea",
-        "lb_id": "lb-org-36",
-        "kind": {
-          "id": 23014,
-          "value": "archiv/library",
-          "color": "dark-cyan"
-        },
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
         "gnd_url": "",
         "located_in": [
           {
-            "id": 69,
-            "order": "11.00000000000000000000",
-            "label": "Prag",
-            "lb_id": "lb-place-69",
-            "geonames_url": "https://www.geonames.org/3067696/prague.html",
-            "latitude": "50.08804",
-            "longitude": "14.42076",
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
             "gnd_url": "",
-            "endonym": "Praha"
+            "endonym": "Jindřichův Hradec"
           }
         ],
         "has_license": "",
-        "translation": "Archiv des Nationalmuseums"
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
       }
     ],
-    "collection": "Šternberk-Manderscheid",
-    "signatur": "K. 197",
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 97r‒98v",
     "kind": [
       {
-        "id": 23077,
-        "value": "spätere Abschrift",
-        "color": "purple"
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
       }
     ],
     "main_language": {
@@ -222,13 +215,7 @@
       "color": "darker-brown"
     },
     "daily_order": "1",
-    "copy_of": [
-      {
-        "id": 40,
-        "value": "lb-00001",
-        "order": "15.00000000000000000000"
-      }
-    ],
+    "copy_of": [],
     "concept_for": [],
     "regest": false,
     "status_transkription": {
@@ -236,9 +223,33 @@
       "value": "nicht vorhanden",
       "color": "darker-red"
     },
-    "place_of_writing": [],
-    "placename_written": null,
-    "destination": [],
+    "place_of_writing": [
+      {
+        "id": 151,
+        "order": "29.00000000000000000000",
+        "label": "Wiener Neudorf",
+        "lb_id": "lb-place-151",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Neydorff",
+    "destination": [
+      {
+        "id": 228,
+        "order": "75.00000000000000000000",
+        "label": "Rom",
+        "lb_id": "lb-place-228",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
     "hand": [],
     "edition": [],
     "volume": null,
@@ -276,63 +287,59 @@
     ],
     "receiver": [
       {
-        "id": 38,
-        "order": "6.00000000000000000000",
-        "label": "Adolf Wratislaw von Sternberg",
-        "lb_id": "lb-person-38",
-        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
         "place_of_birth": [],
         "date_of_birth": null,
         "place_of_death": [],
         "date_of_death": null,
         "wikidata_url": "",
         "mentioned_letters - courier": [],
-        "first_name": "Adolf Wratislaw von",
-        "last_name": "Sternberg",
-        "maiden_name": null
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
       }
     ],
-    "not_before": "1668-01-28",
-    "not_after": "1668-01-28",
-    "written_date": "28. Jänner 1668",
+    "not_before": "1676-10-03",
+    "not_after": "1676-10-03",
+    "written_date": "3. Oktober 1676",
     "date_note": "",
     "archiv": [
       {
-        "id": 36,
-        "order": "4.00000000000000000000",
-        "abbr": "ANM",
-        "label": "Archiv Národního muzea",
-        "lb_id": "lb-org-36",
-        "kind": {
-          "id": 23014,
-          "value": "archiv/library",
-          "color": "dark-cyan"
-        },
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
         "gnd_url": "",
         "located_in": [
           {
-            "id": 69,
-            "order": "11.00000000000000000000",
-            "label": "Prag",
-            "lb_id": "lb-place-69",
-            "geonames_url": "https://www.geonames.org/3067696/prague.html",
-            "latitude": "50.08804",
-            "longitude": "14.42076",
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
             "gnd_url": "",
-            "endonym": "Praha"
+            "endonym": "Jindřichův Hradec"
           }
         ],
         "has_license": "",
-        "translation": "Archiv des Nationalmuseums"
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
       }
     ],
-    "collection": "Šternberk-Manderscheid",
-    "signatur": "K. 197",
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 100r‒101v",
     "kind": [
       {
-        "id": 23077,
-        "value": "spätere Abschrift",
-        "color": "purple"
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
       }
     ],
     "main_language": {
@@ -341,13 +348,7 @@
       "color": "darker-brown"
     },
     "daily_order": "1",
-    "copy_of": [
-      {
-        "id": 40,
-        "value": "lb-00001",
-        "order": "15.00000000000000000000"
-      }
-    ],
+    "copy_of": [],
     "concept_for": [],
     "regest": false,
     "status_transkription": {
@@ -355,8 +356,20 @@
       "value": "nicht vorhanden",
       "color": "darker-red"
     },
-    "place_of_writing": [],
-    "placename_written": null,
+    "place_of_writing": [
+      {
+        "id": 70,
+        "order": "12.00000000000000000000",
+        "label": "Ebersdorf",
+        "lb_id": "lb-place-70",
+        "geonames_url": "https://www.geonames.org/12500696/jagd-schloss-ebersdorf.html",
+        "latitude": "48.16005",
+        "longitude": "16.47343",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Eberstorff",
     "destination": [],
     "hand": [],
     "edition": [],
@@ -395,58 +408,54 @@
     ],
     "receiver": [
       {
-        "id": 38,
-        "order": "6.00000000000000000000",
-        "label": "Adolf Wratislaw von Sternberg",
-        "lb_id": "lb-person-38",
-        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
         "place_of_birth": [],
         "date_of_birth": null,
         "place_of_death": [],
         "date_of_death": null,
         "wikidata_url": "",
         "mentioned_letters - courier": [],
-        "first_name": "Adolf Wratislaw von",
-        "last_name": "Sternberg",
-        "maiden_name": null
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
       }
     ],
-    "not_before": "1672-06-20",
-    "not_after": "1672-06-20",
-    "written_date": "20. Juni 1672",
+    "not_before": "1676-11-14",
+    "not_after": "1676-11-14",
+    "written_date": "14. November 1676",
     "date_note": "",
     "archiv": [
       {
-        "id": 36,
-        "order": "4.00000000000000000000",
-        "abbr": "ANM",
-        "label": "Archiv Národního muzea",
-        "lb_id": "lb-org-36",
-        "kind": {
-          "id": 23014,
-          "value": "archiv/library",
-          "color": "dark-cyan"
-        },
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
         "gnd_url": "",
         "located_in": [
           {
-            "id": 69,
-            "order": "11.00000000000000000000",
-            "label": "Prag",
-            "lb_id": "lb-place-69",
-            "geonames_url": "https://www.geonames.org/3067696/prague.html",
-            "latitude": "50.08804",
-            "longitude": "14.42076",
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
             "gnd_url": "",
-            "endonym": "Praha"
+            "endonym": "Jindřichův Hradec"
           }
         ],
         "has_license": "",
-        "translation": "Archiv des Nationalmuseums"
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
       }
     ],
-    "collection": "Šternberk-Manderscheid",
-    "signatur": "K. 197",
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 103r‒104v",
     "kind": [
       {
         "id": 23015,
@@ -468,21 +477,21 @@
       "value": "finalisiert",
       "color": "darker-green"
     },
-    "place_of_writing": [
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [
       {
-        "id": 1,
-        "order": "1.00000000000000000000",
-        "label": "Wien",
-        "lb_id": "lb-place-1",
-        "geonames_url": "https://sws.geonames.org/2761369/",
-        "latitude": "48.20849",
-        "longitude": "16.37208",
+        "id": 228,
+        "order": "75.00000000000000000000",
+        "label": "Rom",
+        "lb_id": "lb-place-228",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
         "gnd_url": "",
-        "endonym": null
+        "endonym": ""
       }
     ],
-    "placename_written": "Wienn",
-    "destination": [],
     "hand": [],
     "edition": [],
     "volume": null,
@@ -495,19 +504,7 @@
     "credits": null,
     "entities": false,
     "dictated letter": false,
-    "related_letters": [
-      {
-        "id": "lb-00005",
-        "kind": [
-          {
-            "id": 23077,
-            "value": "spätere Abschrift",
-            "color": "purple"
-          }
-        ],
-        "relation_type": "Kopie von"
-      }
-    ]
+    "related_letters": []
   },
   "47": {
     "id": 47,
@@ -522,63 +519,59 @@
     ],
     "receiver": [
       {
-        "id": 38,
-        "order": "6.00000000000000000000",
-        "label": "Adolf Wratislaw von Sternberg",
-        "lb_id": "lb-person-38",
-        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
         "place_of_birth": [],
         "date_of_birth": null,
         "place_of_death": [],
         "date_of_death": null,
         "wikidata_url": "",
         "mentioned_letters - courier": [],
-        "first_name": "Adolf Wratislaw von",
-        "last_name": "Sternberg",
-        "maiden_name": null
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
       }
     ],
-    "not_before": "1672-06-20",
-    "not_after": "1672-06-20",
-    "written_date": "20. Juni 1672",
+    "not_before": "1677-01-30",
+    "not_after": "1677-01-30",
+    "written_date": "30. Jänner 1677",
     "date_note": "",
     "archiv": [
       {
-        "id": 36,
-        "order": "4.00000000000000000000",
-        "abbr": "ANM",
-        "label": "Archiv Národního muzea",
-        "lb_id": "lb-org-36",
-        "kind": {
-          "id": 23014,
-          "value": "archiv/library",
-          "color": "dark-cyan"
-        },
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
         "gnd_url": "",
         "located_in": [
           {
-            "id": 69,
-            "order": "11.00000000000000000000",
-            "label": "Prag",
-            "lb_id": "lb-place-69",
-            "geonames_url": "https://www.geonames.org/3067696/prague.html",
-            "latitude": "50.08804",
-            "longitude": "14.42076",
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
             "gnd_url": "",
-            "endonym": "Praha"
+            "endonym": "Jindřichův Hradec"
           }
         ],
         "has_license": "",
-        "translation": "Archiv des Nationalmuseums"
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
       }
     ],
-    "collection": "Šternberk-Manderscheid",
-    "signatur": "K. 197",
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 106r‒107v",
     "kind": [
       {
-        "id": 23077,
-        "value": "spätere Abschrift",
-        "color": "purple"
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
       }
     ],
     "main_language": {
@@ -587,13 +580,7 @@
       "color": "darker-brown"
     },
     "daily_order": "1",
-    "copy_of": [
-      {
-        "id": 46,
-        "value": "lb-00004",
-        "order": "24.00000000000000000000"
-      }
-    ],
+    "copy_of": [],
     "concept_for": [],
     "regest": false,
     "status_transkription": {
@@ -614,26 +601,21 @@
         "endonym": null
       }
     ],
-    "placename_written": "",
-    "destination": [],
-    "hand": [
+    "placename_written": "Wienn",
+    "destination": [
       {
-        "id": 39,
-        "order": "7.00000000000000000000",
-        "label": "František Palacký",
-        "lb_id": "lb-person-39",
-        "gnd_url": "https://d-nb.info/gnd/118789260",
-        "place_of_birth": [],
-        "date_of_birth": null,
-        "place_of_death": [],
-        "date_of_death": null,
-        "wikidata_url": "",
-        "mentioned_letters - courier": [],
-        "first_name": "František",
-        "last_name": "Palacký",
-        "maiden_name": null
+        "id": 228,
+        "order": "75.00000000000000000000",
+        "label": "Rom",
+        "lb_id": "lb-place-228",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
       }
     ],
+    "hand": [],
     "edition": [],
     "volume": null,
     "number": null,
@@ -660,58 +642,54 @@
     ],
     "receiver": [
       {
-        "id": 38,
-        "order": "6.00000000000000000000",
-        "label": "Adolf Wratislaw von Sternberg",
-        "lb_id": "lb-person-38",
-        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
         "place_of_birth": [],
         "date_of_birth": null,
         "place_of_death": [],
         "date_of_death": null,
         "wikidata_url": "",
         "mentioned_letters - courier": [],
-        "first_name": "Adolf Wratislaw von",
-        "last_name": "Sternberg",
-        "maiden_name": null
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
       }
     ],
-    "not_before": "1677-04-09",
-    "not_after": "1677-04-09",
-    "written_date": "9. April 1677",
+    "not_before": "1677-05-08",
+    "not_after": "1677-05-08",
+    "written_date": "8. Mai 1677",
     "date_note": "",
     "archiv": [
       {
-        "id": 36,
-        "order": "4.00000000000000000000",
-        "abbr": "ANM",
-        "label": "Archiv Národního muzea",
-        "lb_id": "lb-org-36",
-        "kind": {
-          "id": 23014,
-          "value": "archiv/library",
-          "color": "dark-cyan"
-        },
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
         "gnd_url": "",
         "located_in": [
           {
-            "id": 69,
-            "order": "11.00000000000000000000",
-            "label": "Prag",
-            "lb_id": "lb-place-69",
-            "geonames_url": "https://www.geonames.org/3067696/prague.html",
-            "latitude": "50.08804",
-            "longitude": "14.42076",
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
             "gnd_url": "",
-            "endonym": "Praha"
+            "endonym": "Jindřichův Hradec"
           }
         ],
         "has_license": "",
-        "translation": "Archiv des Nationalmuseums"
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
       }
     ],
-    "collection": "Šternberk-Manderscheid",
-    "signatur": "K. 197",
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 108r‒109v",
     "kind": [
       {
         "id": 23015,
@@ -735,18 +713,18 @@
     },
     "place_of_writing": [
       {
-        "id": 1,
-        "order": "1.00000000000000000000",
-        "label": "Wien",
-        "lb_id": "lb-place-1",
-        "geonames_url": "https://sws.geonames.org/2761369/",
-        "latitude": "48.20849",
-        "longitude": "16.37208",
+        "id": 108,
+        "order": "18.00000000000000000000",
+        "label": "Laxenburg",
+        "lb_id": "lb-place-108",
+        "geonames_url": "https://www.geonames.org/2772809/schloss-laxenburg.html",
+        "latitude": "48.06667",
+        "longitude": "16.36667",
         "gnd_url": "",
         "endonym": null
       }
     ],
-    "placename_written": "Wienn",
+    "placename_written": "Laxenburg",
     "destination": [],
     "hand": [],
     "edition": [],
@@ -760,30 +738,7 @@
     "credits": null,
     "entities": false,
     "dictated letter": false,
-    "related_letters": [
-      {
-        "id": "lb-00007",
-        "kind": [
-          {
-            "id": 23016,
-            "value": "zeitgenössische Abschrift",
-            "color": "dark-red"
-          }
-        ],
-        "relation_type": "Kopie von"
-      },
-      {
-        "id": "lb-00008",
-        "kind": [
-          {
-            "id": 23077,
-            "value": "spätere Abschrift",
-            "color": "purple"
-          }
-        ],
-        "relation_type": "Kopie von"
-      }
-    ]
+    "related_letters": []
   },
   "49": {
     "id": 49,
@@ -798,63 +753,59 @@
     ],
     "receiver": [
       {
-        "id": 38,
-        "order": "6.00000000000000000000",
-        "label": "Adolf Wratislaw von Sternberg",
-        "lb_id": "lb-person-38",
-        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
         "place_of_birth": [],
         "date_of_birth": null,
         "place_of_death": [],
         "date_of_death": null,
         "wikidata_url": "",
         "mentioned_letters - courier": [],
-        "first_name": "Adolf Wratislaw von",
-        "last_name": "Sternberg",
-        "maiden_name": null
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
       }
     ],
-    "not_before": "1677-04-09",
-    "not_after": "1677-04-09",
-    "written_date": "9. April 1677",
+    "not_before": "1678-01-23",
+    "not_after": "1678-01-23",
+    "written_date": "23. Jänner 1678",
     "date_note": "",
     "archiv": [
       {
-        "id": 36,
-        "order": "4.00000000000000000000",
-        "abbr": "ANM",
-        "label": "Archiv Národního muzea",
-        "lb_id": "lb-org-36",
-        "kind": {
-          "id": 23014,
-          "value": "archiv/library",
-          "color": "dark-cyan"
-        },
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
         "gnd_url": "",
         "located_in": [
           {
-            "id": 69,
-            "order": "11.00000000000000000000",
-            "label": "Prag",
-            "lb_id": "lb-place-69",
-            "geonames_url": "https://www.geonames.org/3067696/prague.html",
-            "latitude": "50.08804",
-            "longitude": "14.42076",
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
             "gnd_url": "",
-            "endonym": "Praha"
+            "endonym": "Jindřichův Hradec"
           }
         ],
         "has_license": "",
-        "translation": "Archiv des Nationalmuseums"
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
       }
     ],
-    "collection": "Šternberk-Manderscheid",
-    "signatur": "K. 197",
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 111r‒112v",
     "kind": [
       {
-        "id": 23016,
-        "value": "zeitgenössische Abschrift",
-        "color": "dark-red"
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
       }
     ],
     "main_language": {
@@ -863,13 +814,7 @@
       "color": "darker-brown"
     },
     "daily_order": "1",
-    "copy_of": [
-      {
-        "id": 48,
-        "value": "lb-00006",
-        "order": "26.00000000000000000000"
-      }
-    ],
+    "copy_of": [],
     "concept_for": [],
     "regest": false,
     "status_transkription": {
@@ -879,19 +824,31 @@
     },
     "place_of_writing": [
       {
-        "id": 1,
-        "order": "1.00000000000000000000",
-        "label": "Wien",
-        "lb_id": "lb-place-1",
-        "geonames_url": "https://sws.geonames.org/2761369/",
-        "latitude": "48.20849",
-        "longitude": "16.37208",
+        "id": 144,
+        "order": "22.00000000000000000000",
+        "label": "Wiener Neustadt",
+        "lb_id": "lb-place-144",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
         "gnd_url": "",
         "endonym": null
       }
     ],
-    "placename_written": "",
-    "destination": [],
+    "placename_written": "Neystatt",
+    "destination": [
+      {
+        "id": 228,
+        "order": "75.00000000000000000000",
+        "label": "Rom",
+        "lb_id": "lb-place-228",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
     "hand": [],
     "edition": [],
     "volume": null,
@@ -919,63 +876,59 @@
     ],
     "receiver": [
       {
-        "id": 38,
-        "order": "6.00000000000000000000",
-        "label": "Adolf Wratislaw von Sternberg",
-        "lb_id": "lb-person-38",
-        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
         "place_of_birth": [],
         "date_of_birth": null,
         "place_of_death": [],
         "date_of_death": null,
         "wikidata_url": "",
         "mentioned_letters - courier": [],
-        "first_name": "Adolf Wratislaw von",
-        "last_name": "Sternberg",
-        "maiden_name": null
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
       }
     ],
-    "not_before": "1677-04-09",
-    "not_after": "1677-04-09",
-    "written_date": "9. April 1677",
+    "not_before": "1682-07-26",
+    "not_after": "1682-07-26",
+    "written_date": "26. Juli 1682",
     "date_note": "",
     "archiv": [
       {
-        "id": 36,
-        "order": "4.00000000000000000000",
-        "abbr": "ANM",
-        "label": "Archiv Národního muzea",
-        "lb_id": "lb-org-36",
-        "kind": {
-          "id": 23014,
-          "value": "archiv/library",
-          "color": "dark-cyan"
-        },
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
         "gnd_url": "",
         "located_in": [
           {
-            "id": 69,
-            "order": "11.00000000000000000000",
-            "label": "Prag",
-            "lb_id": "lb-place-69",
-            "geonames_url": "https://www.geonames.org/3067696/prague.html",
-            "latitude": "50.08804",
-            "longitude": "14.42076",
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
             "gnd_url": "",
-            "endonym": "Praha"
+            "endonym": "Jindřichův Hradec"
           }
         ],
         "has_license": "",
-        "translation": "Archiv des Nationalmuseums"
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
       }
     ],
-    "collection": "Šternberk-Manderscheid",
-    "signatur": "K. 197",
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 114r‒115v",
     "kind": [
       {
-        "id": 23077,
-        "value": "spätere Abschrift",
-        "color": "purple"
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
       }
     ],
     "main_language": {
@@ -984,13 +937,7 @@
       "color": "darker-brown"
     },
     "daily_order": "1",
-    "copy_of": [
-      {
-        "id": 48,
-        "value": "lb-00006",
-        "order": "26.00000000000000000000"
-      }
-    ],
+    "copy_of": [],
     "concept_for": [],
     "regest": false,
     "status_transkription": {
@@ -1011,8 +958,20 @@
         "endonym": null
       }
     ],
-    "placename_written": "",
-    "destination": [],
+    "placename_written": "Wienn in gardten",
+    "destination": [
+      {
+        "id": 228,
+        "order": "75.00000000000000000000",
+        "label": "Rom",
+        "lb_id": "lb-place-228",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
     "hand": [],
     "edition": [],
     "volume": null,
@@ -1040,58 +999,54 @@
     ],
     "receiver": [
       {
-        "id": 38,
-        "order": "6.00000000000000000000",
-        "label": "Adolf Wratislaw von Sternberg",
-        "lb_id": "lb-person-38",
-        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
         "place_of_birth": [],
         "date_of_birth": null,
         "place_of_death": [],
         "date_of_death": null,
         "wikidata_url": "",
         "mentioned_letters - courier": [],
-        "first_name": "Adolf Wratislaw von",
-        "last_name": "Sternberg",
-        "maiden_name": null
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
       }
     ],
-    "not_before": "1678-08-14",
-    "not_after": "1678-08-14",
-    "written_date": "14. August 1678",
+    "not_before": "1682-11-04",
+    "not_after": "1682-11-04",
+    "written_date": "4. November 1682",
     "date_note": "",
     "archiv": [
       {
-        "id": 36,
-        "order": "4.00000000000000000000",
-        "abbr": "ANM",
-        "label": "Archiv Národního muzea",
-        "lb_id": "lb-org-36",
-        "kind": {
-          "id": 23014,
-          "value": "archiv/library",
-          "color": "dark-cyan"
-        },
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
         "gnd_url": "",
         "located_in": [
           {
-            "id": 69,
-            "order": "11.00000000000000000000",
-            "label": "Prag",
-            "lb_id": "lb-place-69",
-            "geonames_url": "https://www.geonames.org/3067696/prague.html",
-            "latitude": "50.08804",
-            "longitude": "14.42076",
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
             "gnd_url": "",
-            "endonym": "Praha"
+            "endonym": "Jindřichův Hradec"
           }
         ],
         "has_license": "",
-        "translation": "Archiv des Nationalmuseums"
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
       }
     ],
-    "collection": "Šternberk-Manderscheid",
-    "signatur": "K. 197",
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 118r‒119v",
     "kind": [
       {
         "id": 23015,
@@ -1140,30 +1095,7 @@
     "credits": null,
     "entities": false,
     "dictated letter": false,
-    "related_letters": [
-      {
-        "id": "lb-00010",
-        "kind": [
-          {
-            "id": 23016,
-            "value": "zeitgenössische Abschrift",
-            "color": "dark-red"
-          }
-        ],
-        "relation_type": "Kopie von"
-      },
-      {
-        "id": "lb-00011",
-        "kind": [
-          {
-            "id": 23077,
-            "value": "spätere Abschrift",
-            "color": "purple"
-          }
-        ],
-        "relation_type": "Kopie von"
-      }
-    ]
+    "related_letters": []
   },
   "52": {
     "id": 52,
@@ -1178,63 +1110,59 @@
     ],
     "receiver": [
       {
-        "id": 38,
-        "order": "6.00000000000000000000",
-        "label": "Adolf Wratislaw von Sternberg",
-        "lb_id": "lb-person-38",
-        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
         "place_of_birth": [],
         "date_of_birth": null,
         "place_of_death": [],
         "date_of_death": null,
         "wikidata_url": "",
         "mentioned_letters - courier": [],
-        "first_name": "Adolf Wratislaw von",
-        "last_name": "Sternberg",
-        "maiden_name": null
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
       }
     ],
-    "not_before": "1678-08-14",
-    "not_after": "1678-08-14",
-    "written_date": "14. August 1678",
-    "date_note": "irrtümlich: 1. August 1678",
+    "not_before": "1682-11-28",
+    "not_after": "1682-11-28",
+    "written_date": "28. November 1682",
+    "date_note": "",
     "archiv": [
       {
-        "id": 36,
-        "order": "4.00000000000000000000",
-        "abbr": "ANM",
-        "label": "Archiv Národního muzea",
-        "lb_id": "lb-org-36",
-        "kind": {
-          "id": 23014,
-          "value": "archiv/library",
-          "color": "dark-cyan"
-        },
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
         "gnd_url": "",
         "located_in": [
           {
-            "id": 69,
-            "order": "11.00000000000000000000",
-            "label": "Prag",
-            "lb_id": "lb-place-69",
-            "geonames_url": "https://www.geonames.org/3067696/prague.html",
-            "latitude": "50.08804",
-            "longitude": "14.42076",
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
             "gnd_url": "",
-            "endonym": "Praha"
+            "endonym": "Jindřichův Hradec"
           }
         ],
         "has_license": "",
-        "translation": "Archiv des Nationalmuseums"
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
       }
     ],
-    "collection": "Šternberk-Manderscheid",
-    "signatur": "K. 197",
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 121r‒122v",
     "kind": [
       {
-        "id": 23016,
-        "value": "zeitgenössische Abschrift",
-        "color": "dark-red"
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
       }
     ],
     "main_language": {
@@ -1243,13 +1171,7 @@
       "color": "darker-brown"
     },
     "daily_order": "1",
-    "copy_of": [
-      {
-        "id": 51,
-        "value": "lb-00009",
-        "order": "29.00000000000000000000"
-      }
-    ],
+    "copy_of": [],
     "concept_for": [],
     "regest": false,
     "status_transkription": {
@@ -1270,7 +1192,7 @@
         "endonym": null
       }
     ],
-    "placename_written": "",
+    "placename_written": "Wienn",
     "destination": [],
     "hand": [],
     "edition": [],
@@ -1299,63 +1221,59 @@
     ],
     "receiver": [
       {
-        "id": 38,
-        "order": "6.00000000000000000000",
-        "label": "Adolf Wratislaw von Sternberg",
-        "lb_id": "lb-person-38",
-        "gnd_url": "https://d-nb.info/gnd/136018599",
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
         "place_of_birth": [],
         "date_of_birth": null,
         "place_of_death": [],
         "date_of_death": null,
         "wikidata_url": "",
         "mentioned_letters - courier": [],
-        "first_name": "Adolf Wratislaw von",
-        "last_name": "Sternberg",
-        "maiden_name": null
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
       }
     ],
-    "not_before": "1678-08-14",
-    "not_after": "1678-08-14",
-    "written_date": "14. August 1678",
+    "not_before": "1683-03-20",
+    "not_after": "1683-03-20",
+    "written_date": "20. März 1683",
     "date_note": "",
     "archiv": [
       {
-        "id": 36,
-        "order": "4.00000000000000000000",
-        "abbr": "ANM",
-        "label": "Archiv Národního muzea",
-        "lb_id": "lb-org-36",
-        "kind": {
-          "id": 23014,
-          "value": "archiv/library",
-          "color": "dark-cyan"
-        },
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
         "gnd_url": "",
         "located_in": [
           {
-            "id": 69,
-            "order": "11.00000000000000000000",
-            "label": "Prag",
-            "lb_id": "lb-place-69",
-            "geonames_url": "https://www.geonames.org/3067696/prague.html",
-            "latitude": "50.08804",
-            "longitude": "14.42076",
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
             "gnd_url": "",
-            "endonym": "Praha"
+            "endonym": "Jindřichův Hradec"
           }
         ],
         "has_license": "",
-        "translation": "Archiv des Nationalmuseums"
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
       }
     ],
-    "collection": "Šternberk-Manderscheid",
-    "signatur": "K. 197",
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 124r‒125v",
     "kind": [
       {
-        "id": 23077,
-        "value": "spätere Abschrift",
-        "color": "purple"
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
       }
     ],
     "main_language": {
@@ -1364,13 +1282,7 @@
       "color": "darker-brown"
     },
     "daily_order": "1",
-    "copy_of": [
-      {
-        "id": 51,
-        "value": "lb-00009",
-        "order": "29.00000000000000000000"
-      }
-    ],
+    "copy_of": [],
     "concept_for": [],
     "regest": false,
     "status_transkription": {
@@ -1391,6 +1303,456 @@
         "endonym": null
       }
     ],
+    "placename_written": "Wienn",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": null,
+    "number": null,
+    "page": null,
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": null,
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1956": {
+    "id": 1956,
+    "order": "31.50000000000000000000",
+    "lb_id": "lb-00012",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1683-04-03",
+    "not_after": "1683-04-03",
+    "written_date": "3. April 1683",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 127r‒128v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Wien",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": null,
+    "number": null,
+    "page": null,
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": null,
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1957": {
+    "id": 1957,
+    "order": "31.66666666666666785090",
+    "lb_id": "lb-00013",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1683-06-20",
+    "not_after": "1683-06-20",
+    "written_date": "20. Juni 1683",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 130r‒131v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Wienn",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": null,
+    "number": null,
+    "page": null,
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": null,
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1958": {
+    "id": 1958,
+    "order": "31.75000000000000000000",
+    "lb_id": "lb-00014",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1683-08-15",
+    "not_after": "1683-08-15",
+    "written_date": "15. August 1683",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 133r‒v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 382,
+        "order": "100.00000000000000000000",
+        "label": "Passau",
+        "lb_id": "lb-place-382",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "placename_written": "Passaw",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": null,
+    "number": null,
+    "page": null,
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": null,
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": [
+      {
+        "id": "lb-00015",
+        "kind": [
+          {
+            "id": 23077,
+            "value": "spätere Abschrift",
+            "color": "purple"
+          }
+        ],
+        "relation_type": "Kopie von"
+      }
+    ]
+  },
+  "1959": {
+    "id": 1959,
+    "order": "31.80000000000000071054",
+    "lb_id": "lb-00015",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1683-08-15",
+    "not_after": "1683-08-15",
+    "written_date": "15. August 1683",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 134r‒v",
+    "kind": [
+      {
+        "id": 23077,
+        "value": "spätere Abschrift",
+        "color": "purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [
+      {
+        "id": 1958,
+        "value": "lb-00014",
+        "order": "31.75000000000000000000"
+      }
+    ],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
     "placename_written": "",
     "destination": [],
     "hand": [],
@@ -1403,6 +1765,4522 @@
     "images_on_share": false,
     "contributors": [],
     "credits": null,
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1960": {
+    "id": 1960,
+    "order": "31.83333333333333214910",
+    "lb_id": "lb-00016",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1684-02-28",
+    "not_after": "1684-02-28",
+    "written_date": "28. Februar 1684",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 137r‒v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": null,
+    "number": null,
+    "page": null,
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": null,
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": [
+      {
+        "id": "lb-00017",
+        "kind": [
+          {
+            "id": 23077,
+            "value": "spätere Abschrift",
+            "color": "purple"
+          }
+        ],
+        "relation_type": "Kopie von"
+      }
+    ]
+  },
+  "1961": {
+    "id": 1961,
+    "order": "31.85714285714285765039",
+    "lb_id": "lb-00017",
+    "sender": [
+      {
+        "id": 1,
+        "value": "Leopold I.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1684-02-28",
+    "not_after": "1684-02-28",
+    "written_date": "28. Februar 1684",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 138r‒v",
+    "kind": [
+      {
+        "id": 23077,
+        "value": "spätere Abschrift",
+        "color": "purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [
+      {
+        "id": 1960,
+        "value": "lb-00016",
+        "order": "31.83333333333333214910"
+      }
+    ],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": null,
+    "number": null,
+    "page": null,
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": null,
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1962": {
+    "id": 1962,
+    "order": "31.87500000000000000000",
+    "lb_id": "lb-00018",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1684-04-14",
+    "not_after": "1684-04-14",
+    "written_date": "14. April 1684",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 141r‒142v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1963": {
+    "id": 1963,
+    "order": "31.88888888888888928363",
+    "lb_id": "lb-00019",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1684-06-14",
+    "not_after": "1684-06-14",
+    "written_date": "14. Juni 1684",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 144r‒145v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1964": {
+    "id": 1964,
+    "order": "31.89999999999999857891",
+    "lb_id": "lb-00020",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1684-07-01",
+    "not_after": "1684-07-01",
+    "written_date": "1. Juli 1684",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 147r‒148v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1966": {
+    "id": 1966,
+    "order": "31.90909090909091005983",
+    "lb_id": "lb-00021",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1684-07-24",
+    "not_after": "1684-07-24",
+    "written_date": "24. Juli 1684",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 150r‒151v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1967": {
+    "id": 1967,
+    "order": "31.91666666666666785090",
+    "lb_id": "lb-00022",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1689-09-10",
+    "not_after": "1689-09-10",
+    "written_date": "10. September 1689",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 153r‒154v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1968": {
+    "id": 1968,
+    "order": "31.92307692307692335021",
+    "lb_id": "lb-00023",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1685-01-14",
+    "not_after": "1685-01-14",
+    "written_date": "14. Jänner 1685",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 157r‒158v",
+    "kind": [
+      {
+        "id": 23016,
+        "value": "zeitgenössische Abschrift",
+        "color": "dark-red"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [
+      {
+        "id": 1970,
+        "value": "lb-00025",
+        "order": "31.93333333333333357018"
+      }
+    ],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1969": {
+    "id": 1969,
+    "order": "31.92857142857142704884",
+    "lb_id": "lb-00024",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1685-01-07",
+    "not_after": "1685-01-07",
+    "written_date": "7. Jänner 1685",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 160r‒161v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Wienn",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1970": {
+    "id": 1970,
+    "order": "31.93333333333333357018",
+    "lb_id": "lb-00025",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1685-01-14",
+    "not_after": "1685-01-14",
+    "written_date": "14. Jänner 1685",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 163r‒164v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Wienn",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": [
+      {
+        "id": "lb-00023",
+        "kind": [
+          {
+            "id": 23016,
+            "value": "zeitgenössische Abschrift",
+            "color": "dark-red"
+          }
+        ],
+        "relation_type": "Kopie von"
+      }
+    ]
+  },
+  "1971": {
+    "id": 1971,
+    "order": "31.93750000000000000000",
+    "lb_id": "lb-00026",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1685-04-28",
+    "not_after": "1685-04-28",
+    "written_date": "18. April 1685",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 166r‒167v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1972": {
+    "id": 1972,
+    "order": "31.94117647058823550310",
+    "lb_id": "lb-00027",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1685-05-12",
+    "not_after": "1685-05-12",
+    "written_date": "12. Mai 1685",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 169r‒170v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1973": {
+    "id": 1973,
+    "order": "31.94444444444444286546",
+    "lb_id": "lb-00028",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1685-07-28",
+    "not_after": "1685-07-28",
+    "written_date": "28. Juli 1685",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 172r‒173v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1974": {
+    "id": 1974,
+    "order": "31.94736842105263008307",
+    "lb_id": "lb-00029",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1685-05-03",
+    "not_after": "1685-05-03",
+    "written_date": "3. Mai 1685",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 175r‒v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": [
+      {
+        "id": "lb-00030",
+        "kind": [
+          {
+            "id": 23077,
+            "value": "spätere Abschrift",
+            "color": "purple"
+          }
+        ],
+        "relation_type": "Kopie von"
+      }
+    ]
+  },
+  "1975": {
+    "id": 1975,
+    "order": "31.94999999999999928946",
+    "lb_id": "lb-00030",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1685-05-03",
+    "not_after": "1685-05-03",
+    "written_date": "3. Mai 1685",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 176r‒v",
+    "kind": [
+      {
+        "id": 23077,
+        "value": "spätere Abschrift",
+        "color": "purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [
+      {
+        "id": 1974,
+        "value": "lb-00029",
+        "order": "31.94736842105263008307"
+      }
+    ],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1976": {
+    "id": 1976,
+    "order": "31.95238095238095255013",
+    "lb_id": "lb-00031",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1688-05-09",
+    "not_after": "1688-05-09",
+    "written_date": "9. Mai 1688",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 179r‒180v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 108,
+        "order": "18.00000000000000000000",
+        "label": "Laxenburg",
+        "lb_id": "lb-place-108",
+        "geonames_url": "https://www.geonames.org/2772809/schloss-laxenburg.html",
+        "latitude": "48.06667",
+        "longitude": "16.36667",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Laxenburg",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1977": {
+    "id": 1977,
+    "order": "31.95454545454545325356",
+    "lb_id": "lb-00032",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1688-09-29",
+    "not_after": "1688-09-29",
+    "written_date": "29. September 1688",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 182r‒183v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      },
+      {
+        "id": 23016,
+        "value": "zeitgenössische Abschrift",
+        "color": "dark-red"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1978": {
+    "id": 1978,
+    "order": "31.95652173913043370135",
+    "lb_id": "lb-00033",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1688-10-09",
+    "not_after": "1688-10-09",
+    "written_date": "9. Oktober 1688",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 185r‒186v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      },
+      {
+        "id": 23016,
+        "value": "zeitgenössische Abschrift",
+        "color": "dark-red"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1979": {
+    "id": 1979,
+    "order": "31.95833333333333214910",
+    "lb_id": "lb-00034",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1688-12-19",
+    "not_after": "1688-12-19",
+    "written_date": "19. Dezember 1688",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 188r‒189v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Wienn",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1980": {
+    "id": 1980,
+    "order": "31.96000000000000085265",
+    "lb_id": "lb-00035",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1688-12-23",
+    "not_after": "1688-12-23",
+    "written_date": "23. Dezember 1688",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 190r‒191v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Wienn",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1981": {
+    "id": 1981,
+    "order": "31.96153846153845989875",
+    "lb_id": "lb-00036",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1689-02-27",
+    "not_after": "1689-02-27",
+    "written_date": "27. Februar 1689",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 193r‒194v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Wien",
+    "destination": [
+      {
+        "id": 228,
+        "order": "75.00000000000000000000",
+        "label": "Rom",
+        "lb_id": "lb-place-228",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1982": {
+    "id": 1982,
+    "order": "31.96296296296296191031",
+    "lb_id": "lb-00037",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1689-04-17",
+    "not_after": "1689-04-17",
+    "written_date": "17. April 1689",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 198r‒199v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Wienn",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1983": {
+    "id": 1983,
+    "order": "31.96428571428571530078",
+    "lb_id": "lb-00038",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1689-07-03",
+    "not_after": "1689-07-03",
+    "written_date": "3. Juli 1689",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 201r‒202v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Wienn",
+    "destination": [
+      {
+        "id": 228,
+        "order": "75.00000000000000000000",
+        "label": "Rom",
+        "lb_id": "lb-place-228",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1984": {
+    "id": 1984,
+    "order": "31.96551724137930960978",
+    "lb_id": "lb-00039",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1689-08-05",
+    "not_after": "1689-08-05",
+    "written_date": "5. August 1689",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 205r‒206v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 2,
+        "order": "2.00000000000000000000",
+        "label": "Linz",
+        "lb_id": "lb-place-2",
+        "geonames_url": "https://sws.geonames.org/2772400/",
+        "latitude": "48.30639",
+        "longitude": "14.28611",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Lintz",
+    "destination": [
+      {
+        "id": 228,
+        "order": "75.00000000000000000000",
+        "label": "Rom",
+        "lb_id": "lb-place-228",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1985": {
+    "id": 1985,
+    "order": "31.96666666666666500873",
+    "lb_id": "lb-00040",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1689-08-21",
+    "not_after": "1689-08-21",
+    "written_date": "21. August 1689",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 209r‒210v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 430,
+        "order": "113.00000000000000000000",
+        "label": "Neuburg an der Donau",
+        "lb_id": "lb-place-430",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "placename_written": "Neüburg",
+    "destination": [
+      {
+        "id": 228,
+        "order": "75.00000000000000000000",
+        "label": "Rom",
+        "lb_id": "lb-place-228",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1986": {
+    "id": 1986,
+    "order": "31.96774193548387188457",
+    "lb_id": "lb-00041",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1689-09-02",
+    "not_after": "1689-09-02",
+    "written_date": "2. September 1689",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 212r‒213v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 386,
+        "order": "103.00000000000000000000",
+        "label": "Augsburg",
+        "lb_id": "lb-place-386",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "placename_written": "Augspurg",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1987": {
+    "id": 1987,
+    "order": "31.96875000000000000000",
+    "lb_id": "lb-00042",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1689-11-10",
+    "not_after": "1689-11-10",
+    "written_date": "10. November 1689",
+    "date_note": "Datum unsicher",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 216r‒217v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 386,
+        "order": "103.00000000000000000000",
+        "label": "Augsburg",
+        "lb_id": "lb-place-386",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "placename_written": "Augspurg",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1988": {
+    "id": 1988,
+    "order": "31.96969696969696883571",
+    "lb_id": "lb-00043",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1689-09-16",
+    "not_after": "1689-09-16",
+    "written_date": "16. September 1689",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 220r‒221v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 386,
+        "order": "103.00000000000000000000",
+        "label": "Augsburg",
+        "lb_id": "lb-place-386",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "placename_written": "Augspurg",
+    "destination": [
+      {
+        "id": 228,
+        "order": "75.00000000000000000000",
+        "label": "Rom",
+        "lb_id": "lb-place-228",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1989": {
+    "id": 1989,
+    "order": "31.97058823529411597519",
+    "lb_id": "lb-00044",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1689-10-08",
+    "not_after": "1689-10-08",
+    "written_date": "8. Oktober 1689",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 223r‒224v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 386,
+        "order": "103.00000000000000000000",
+        "label": "Augsburg",
+        "lb_id": "lb-place-386",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "placename_written": "Augspurg",
+    "destination": [
+      {
+        "id": 228,
+        "order": "75.00000000000000000000",
+        "label": "Rom",
+        "lb_id": "lb-place-228",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1990": {
+    "id": 1990,
+    "order": "31.97142857142857153008",
+    "lb_id": "lb-00045",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1689-10-23",
+    "not_after": "1689-10-23",
+    "written_date": "23. Oktober 1689",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 227r‒228v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 386,
+        "order": "103.00000000000000000000",
+        "label": "Augsburg",
+        "lb_id": "lb-place-386",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "placename_written": "Augspurg",
+    "destination": [
+      {
+        "id": 228,
+        "order": "75.00000000000000000000",
+        "label": "Rom",
+        "lb_id": "lb-place-228",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1991": {
+    "id": 1991,
+    "order": "31.97222222222222143273",
+    "lb_id": "lb-00046",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1689-11-10",
+    "not_after": "1689-11-10",
+    "written_date": "10. November 1689",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 231r‒232v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 386,
+        "order": "103.00000000000000000000",
+        "label": "Augsburg",
+        "lb_id": "lb-place-386",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "placename_written": "Augspurg",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1992": {
+    "id": 1992,
+    "order": "31.97297297297297191676",
+    "lb_id": "lb-00047",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1689-11-25",
+    "not_after": "1689-11-25",
+    "written_date": "25. November 1689",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 235r‒236v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 386,
+        "order": "103.00000000000000000000",
+        "label": "Augsburg",
+        "lb_id": "lb-place-386",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "placename_written": "Augspurg",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1993": {
+    "id": 1993,
+    "order": "31.97368421052631504153",
+    "lb_id": "lb-00048",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1689-12-09",
+    "not_after": "1689-12-09",
+    "written_date": "9. Dezember 1689",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 239r‒240v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 386,
+        "order": "103.00000000000000000000",
+        "label": "Augsburg",
+        "lb_id": "lb-place-386",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "placename_written": "Augspurg",
+    "destination": [
+      {
+        "id": 228,
+        "order": "75.00000000000000000000",
+        "label": "Rom",
+        "lb_id": "lb-place-228",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1994": {
+    "id": 1994,
+    "order": "31.97435897435897445007",
+    "lb_id": "lb-00049",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1689-12-30",
+    "not_after": "1689-12-30",
+    "written_date": "30. Dezember 1689",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 243r‒244v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 386,
+        "order": "103.00000000000000000000",
+        "label": "Augsburg",
+        "lb_id": "lb-place-386",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "placename_written": "Augspurg",
+    "destination": [
+      {
+        "id": 228,
+        "order": "75.00000000000000000000",
+        "label": "Rom",
+        "lb_id": "lb-place-228",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1995": {
+    "id": 1995,
+    "order": "31.97500000000000142109",
+    "lb_id": "lb-00050",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1690-02-16",
+    "not_after": "1690-02-16",
+    "written_date": "16. Februar 1690",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 247r‒248v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 189,
+        "order": "67.00000000000000000000",
+        "label": "Altötting",
+        "lb_id": "lb-place-189",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": ""
+      }
+    ],
+    "placename_written": "Aldt Oetting",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1996": {
+    "id": 1996,
+    "order": "31.97560975609756184213",
+    "lb_id": "lb-00051",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1690-04-16",
+    "not_after": "1690-04-16",
+    "written_date": "16. April 1690",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 250r‒251v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Wienn",
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      },
+      {
+        "id": 165,
+        "order": "43.00000000000000000000",
+        "label": "Neuhaus",
+        "lb_id": "lb-place-165",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": "Jindřichův Hradec"
+      }
+    ],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1997": {
+    "id": 1997,
+    "order": "31.97619047619047449871",
+    "lb_id": "lb-00052",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1690-03-26",
+    "not_after": "1690-03-26",
+    "written_date": "26. März 1690",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 253r‒254v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Wien",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1998": {
+    "id": 1998,
+    "order": "31.97674418604651336295",
+    "lb_id": "lb-00053",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1690-05-31",
+    "not_after": "1690-05-31",
+    "written_date": "31. Mai 1690",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 256r‒257v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Wienn",
+    "destination": [
+      {
+        "id": 165,
+        "order": "43.00000000000000000000",
+        "label": "Neuhaus",
+        "lb_id": "lb-place-165",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": "Jindřichův Hradec"
+      }
+    ],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "1999": {
+    "id": 1999,
+    "order": "31.97727272727272662678",
+    "lb_id": "lb-00054",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1690-08-15",
+    "not_after": "1690-08-15",
+    "written_date": "15. August 1690",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 259r‒260v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "2000": {
+    "id": 2000,
+    "order": "31.97777777777777785673",
+    "lb_id": "lb-00055",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 342,
+        "order": "84.00000000000000000000",
+        "label": "Johann Karl Joachim Slawata",
+        "lb_id": "lb-person-342",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Karl Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1690-08-24",
+    "not_after": "1690-08-24",
+    "written_date": "24. August 1690",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 56, fol. 262r‒263v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Wien",
+    "destination": [
+      {
+        "id": 69,
+        "order": "11.00000000000000000000",
+        "label": "Prag",
+        "lb_id": "lb-place-69",
+        "geonames_url": "https://www.geonames.org/3067696/prague.html",
+        "latitude": "50.08804",
+        "longitude": "14.42076",
+        "gnd_url": "",
+        "endonym": "Praha"
+      },
+      {
+        "id": 165,
+        "order": "43.00000000000000000000",
+        "label": "Neuhaus",
+        "lb_id": "lb-place-165",
+        "geonames_url": "",
+        "latitude": null,
+        "longitude": null,
+        "gnd_url": "",
+        "endonym": "Jindřichův Hradec"
+      }
+    ],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "2001": {
+    "id": 2001,
+    "order": "31.97826086956521862703",
+    "lb_id": "lb-00056",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 343,
+        "order": "85.00000000000000000000",
+        "label": "Johann Joachim Slawata",
+        "lb_id": "lb-person-343",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1673-07-21",
+    "not_after": "1673-07-21",
+    "written_date": "21. Juli 1673",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 42, fol. 152r‒153v",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [
+      {
+        "id": 1,
+        "order": "1.00000000000000000000",
+        "label": "Wien",
+        "lb_id": "lb-place-1",
+        "geonames_url": "https://sws.geonames.org/2761369/",
+        "latitude": "48.20849",
+        "longitude": "16.37208",
+        "gnd_url": "",
+        "endonym": null
+      }
+    ],
+    "placename_written": "Wienn",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "2002": {
+    "id": 2002,
+    "order": "31.97872340425531945129",
+    "lb_id": "lb-00057",
+    "sender": [],
+    "receiver": [
+      {
+        "id": 343,
+        "order": "85.00000000000000000000",
+        "label": "Johann Joachim Slawata",
+        "lb_id": "lb-person-343",
+        "gnd_url": "",
+        "place_of_birth": [],
+        "date_of_birth": null,
+        "place_of_death": [],
+        "date_of_death": null,
+        "wikidata_url": "",
+        "mentioned_letters - courier": [],
+        "first_name": "Johann Joachim",
+        "last_name": "Slawata",
+        "maiden_name": ""
+      }
+    ],
+    "not_before": "1673-07-21",
+    "not_after": "1673-07-21",
+    "written_date": "21. Juli 1673",
+    "date_note": "",
+    "archiv": [
+      {
+        "id": 70,
+        "order": "5.00000000000000000000",
+        "abbr": "SOA Třeboň/JH",
+        "label": "Státní oblastní archiv v Třeboni, pracoviště Jindřichv Hradec ‒ zámek",
+        "lb_id": "lb-org-70",
+        "kind": null,
+        "gnd_url": "",
+        "located_in": [
+          {
+            "id": 165,
+            "order": "43.00000000000000000000",
+            "label": "Neuhaus",
+            "lb_id": "lb-place-165",
+            "geonames_url": "",
+            "latitude": null,
+            "longitude": null,
+            "gnd_url": "",
+            "endonym": "Jindřichův Hradec"
+          }
+        ],
+        "has_license": "",
+        "translation": "Staatliches Gebietsarchiv in Wittingau, Arbeitsstelle Neuhaus ‒ Schloss"
+      }
+    ],
+    "collection": "RA Slavatů",
+    "signatur": "K. 42, fol. ERGÄNZEN",
+    "kind": [
+      {
+        "id": 23077,
+        "value": "spätere Abschrift",
+        "color": "purple"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
+    "entities": false,
+    "dictated letter": false,
+    "related_letters": []
+  },
+  "2003": {
+    "id": 2003,
+    "order": "31.97916666666666785090",
+    "lb_id": "",
+    "sender": [],
+    "receiver": [],
+    "not_before": null,
+    "not_after": null,
+    "written_date": "",
+    "date_note": "",
+    "archiv": [],
+    "collection": "",
+    "signatur": "",
+    "kind": [
+      {
+        "id": 23015,
+        "value": "Original",
+        "color": "dark-green"
+      }
+    ],
+    "main_language": {
+      "id": 23018,
+      "value": "deu",
+      "color": "darker-brown"
+    },
+    "daily_order": "1",
+    "copy_of": [],
+    "concept_for": [],
+    "regest": false,
+    "status_transkription": {
+      "id": 23031,
+      "value": "nicht vorhanden",
+      "color": "darker-red"
+    },
+    "place_of_writing": [],
+    "placename_written": "",
+    "destination": [],
+    "hand": [],
+    "edition": [],
+    "volume": "",
+    "number": "",
+    "page": "",
+    "received_place": [],
+    "received_date": null,
+    "images_on_share": false,
+    "contributors": [],
+    "credits": "",
     "entities": false,
     "dictated letter": false,
     "related_letters": []
