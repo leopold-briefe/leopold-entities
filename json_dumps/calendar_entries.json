@@ -131041,7 +131041,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 41,
+            "value": "lb-00002",
+            "order": "22.00000000000000000000"
+          }
+        ],
         "divergent_letter_date": null,
         "lb_id": "lb-ml-5142",
         "addressee_worked_out_source": []
@@ -131120,7 +131126,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 691,
+            "value": "lb-00604",
+            "order": "161.00000000000000000000"
+          }
+        ],
         "divergent_letter_date": null,
         "lb_id": "lb-ml-5145",
         "addressee_worked_out_source": []
@@ -131267,7 +131279,7 @@
     "id": 1809,
     "order": "1646.00000000000000000000",
     "not_before": "1676-06-07",
-    "text": "Den 7. [Juni] ein brieff auff Prag geschriben.",
+    "text": "Den 7. \\[Juni\\] ein brieff auff Prag geschriben.",
     "not_after": null,
     "folio": "59r",
     "file_name": "",
@@ -131431,7 +131443,56 @@
     "file_name": "",
     "lb_id": "lb-cal-1811",
     "places": [],
-    "mentioned_letters": []
+    "mentioned_letters": [
+      {
+        "id": 5157,
+        "order": "4772.00000000000000000000",
+        "not_before": "1676-06-16",
+        "not_after": null,
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [],
+        "dictated_letter": false,
+        "note": "",
+        "addressee_worked_out": [],
+        "original_letter": [],
+        "divergent_letter_date": null,
+        "lb_id": "lb-ml-5157",
+        "addressee_worked_out_source": []
+      },
+      {
+        "id": 5158,
+        "order": "4773.00000000000000000000",
+        "not_before": "1676-06-16",
+        "not_after": null,
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [],
+        "dictated_letter": false,
+        "note": "",
+        "addressee_worked_out": [],
+        "original_letter": [],
+        "divergent_letter_date": null,
+        "lb_id": "lb-ml-5158",
+        "addressee_worked_out_source": []
+      },
+      {
+        "id": 5159,
+        "order": "4774.00000000000000000000",
+        "not_before": "1676-06-16",
+        "not_after": null,
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [],
+        "dictated_letter": false,
+        "note": "",
+        "addressee_worked_out": [],
+        "original_letter": [],
+        "divergent_letter_date": null,
+        "lb_id": "lb-ml-5159",
+        "addressee_worked_out_source": []
+      }
+    ]
   },
   "1812": {
     "id": 1812,
@@ -131443,65 +131504,99 @@
     "file_name": "",
     "lb_id": "lb-cal-1812",
     "places": [],
-    "mentioned_letters": []
-  },
-  "1813": {
-    "id": 1813,
-    "order": "1650.00000000000000000000",
-    "not_before": "1676-06-22",
-    "text": "Den 22. 3 brieff hin vnd her geschriben.",
-    "not_after": null,
-    "folio": "59r",
-    "file_name": "",
-    "lb_id": "lb-cal-1813",
-    "places": [],
     "mentioned_letters": [
       {
-        "id": 5164,
-        "order": "4779.00000000000000000000",
-        "not_before": "1676-06-22",
+        "id": 5160,
+        "order": "4775.00000000000000000000",
+        "not_before": "1676-06-18",
         "not_after": null,
         "addressee_stated": [],
         "courier": [],
-        "destination": [],
+        "destination": [
+          {
+            "id": 69,
+            "value": "Prag",
+            "order": "11.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 692,
+            "value": "lb-00605",
+            "order": "162.00000000000000000000"
+          }
+        ],
         "divergent_letter_date": null,
-        "lb_id": "lb-ml-5164",
+        "lb_id": "lb-ml-5160",
         "addressee_worked_out_source": []
       },
       {
-        "id": 5165,
-        "order": "4780.00000000000000000000",
-        "not_before": "1676-06-22",
+        "id": 5161,
+        "order": "4776.00000000000000000000",
+        "not_before": "1676-06-18",
         "not_after": null,
         "addressee_stated": [],
         "courier": [],
-        "destination": [],
+        "destination": [
+          {
+            "id": 69,
+            "value": "Prag",
+            "order": "11.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
         "original_letter": [],
         "divergent_letter_date": null,
-        "lb_id": "lb-ml-5165",
+        "lb_id": "lb-ml-5161",
         "addressee_worked_out_source": []
       },
       {
-        "id": 5166,
-        "order": "4781.00000000000000000000",
-        "not_before": "1676-06-22",
+        "id": 5162,
+        "order": "4777.00000000000000000000",
+        "not_before": "1676-06-18",
         "not_after": null,
         "addressee_stated": [],
         "courier": [],
-        "destination": [],
+        "destination": [
+          {
+            "id": 69,
+            "value": "Prag",
+            "order": "11.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
         "original_letter": [],
         "divergent_letter_date": null,
-        "lb_id": "lb-ml-5166",
+        "lb_id": "lb-ml-5162",
+        "addressee_worked_out_source": []
+      },
+      {
+        "id": 5163,
+        "order": "4778.00000000000000000000",
+        "not_before": "1676-06-18",
+        "not_after": null,
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
+          {
+            "id": 228,
+            "value": "Rom",
+            "order": "75.00000000000000000000"
+          }
+        ],
+        "dictated_letter": false,
+        "note": "",
+        "addressee_worked_out": [],
+        "original_letter": [],
+        "divergent_letter_date": null,
+        "lb_id": "lb-ml-5163",
         "addressee_worked_out_source": []
       }
     ]
@@ -131686,13 +131781,86 @@
       }
     ]
   },
+  "1894": {
+    "id": 1894,
+    "order": "1652.50000000000000000000",
+    "not_before": "1676-06-27",
+    "text": "Den 27. \\[?\\] 3 brieff hin vnd her geschriben.",
+    "not_after": null,
+    "folio": "59r",
+    "file_name": "",
+    "lb_id": "lb-cal-1894",
+    "places": [],
+    "mentioned_letters": [
+      {
+        "id": 5381,
+        "order": "4788.50000000000000000000",
+        "not_before": "1676-06-27",
+        "not_after": null,
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [],
+        "dictated_letter": false,
+        "note": "",
+        "addressee_worked_out": [],
+        "original_letter": [
+          {
+            "id": 693,
+            "value": "lb-00606",
+            "order": "163.00000000000000000000"
+          }
+        ],
+        "divergent_letter_date": null,
+        "lb_id": "lb-ml-5381",
+        "addressee_worked_out_source": []
+      },
+      {
+        "id": 5382,
+        "order": "4788.66666666666696983157",
+        "not_before": "1676-06-27",
+        "not_after": null,
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [],
+        "dictated_letter": false,
+        "note": "",
+        "addressee_worked_out": [],
+        "original_letter": [
+          {
+            "id": 430,
+            "value": "lb-00350",
+            "order": "37.99029126213591922578"
+          }
+        ],
+        "divergent_letter_date": null,
+        "lb_id": "lb-ml-5382",
+        "addressee_worked_out_source": []
+      },
+      {
+        "id": 5383,
+        "order": "4788.75000000000000000000",
+        "not_before": "1676-06-27",
+        "not_after": null,
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [],
+        "dictated_letter": false,
+        "note": "",
+        "addressee_worked_out": [],
+        "original_letter": [],
+        "divergent_letter_date": null,
+        "lb_id": "lb-ml-5383",
+        "addressee_worked_out_source": []
+      }
+    ]
+  },
   "1816": {
     "id": 1816,
     "order": "1653.00000000000000000000",
     "not_before": "1676-06-28",
     "text": "Den 28. Junij [...]. Disen morgen hab ich 1 brieff in Bayrn vnd 2 auff Wien geschriben.",
     "not_after": null,
-    "folio": "60r",
+    "folio": "59v",
     "file_name": "",
     "lb_id": "lb-cal-1816",
     "places": [],
@@ -131857,7 +132025,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 926,
+            "value": "lb-00762",
+            "order": "287.00000000000000000000"
+          }
+        ],
         "divergent_letter_date": null,
         "lb_id": "lb-ml-5179",
         "addressee_worked_out_source": []
@@ -132138,7 +132312,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 383,
+            "value": "lb-00305",
+            "order": "37.98387096774193594229"
+          }
+        ],
         "divergent_letter_date": null,
         "lb_id": "lb-ml-5190",
         "addressee_worked_out_source": []
@@ -132537,7 +132717,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 695,
+            "value": "lb-00608",
+            "order": "165.00000000000000000000"
+          }
+        ],
         "divergent_letter_date": null,
         "lb_id": "lb-ml-5204",
         "addressee_worked_out_source": []
@@ -133104,7 +133290,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 696,
+            "value": "lb-00609",
+            "order": "166.00000000000000000000"
+          }
+        ],
         "divergent_letter_date": null,
         "lb_id": "lb-ml-5224",
         "addressee_worked_out_source": []
@@ -133251,7 +133443,7 @@
     "id": 1839,
     "order": "1676.00000000000000000000",
     "not_before": "1676-09-13",
-    "text": "Den 13. 2 brieff auff Mantua geschriben vnd dem conduct der er[z]herzogin Anna beygewohndtdt.",
+    "text": "Den 13. 2 brieff auff Mantua geschriben vnd dem conduct der er\\[z\\]herzogin Anna beygewohndt.",
     "not_after": null,
     "folio": "75r",
     "file_name": "",
@@ -133300,28 +133492,6 @@
         "original_letter": [],
         "divergent_letter_date": null,
         "lb_id": "lb-ml-5232",
-        "addressee_worked_out_source": []
-      },
-      {
-        "id": 5233,
-        "order": "4848.00000000000000000000",
-        "not_before": "1676-09-13",
-        "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 294,
-            "value": "Anna de’ Medici",
-            "order": "68.00000000000000000000"
-          }
-        ],
-        "courier": [],
-        "destination": [],
-        "dictated_letter": false,
-        "note": "",
-        "addressee_worked_out": [],
-        "original_letter": [],
-        "divergent_letter_date": null,
-        "lb_id": "lb-ml-5233",
         "addressee_worked_out_source": []
       }
     ]
@@ -133674,7 +133844,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 45,
+            "value": "lb-00003",
+            "order": "23.00000000000000000000"
+          }
+        ],
         "divergent_letter_date": null,
         "lb_id": "lb-ml-5245",
         "addressee_worked_out_source": []
@@ -133709,7 +133885,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 697,
+            "value": "lb-00610",
+            "order": "167.00000000000000000000"
+          }
+        ],
         "divergent_letter_date": null,
         "lb_id": "lb-ml-5246",
         "addressee_worked_out_source": []
@@ -133742,7 +133924,7 @@
     "id": 1848,
     "order": "1685.00000000000000000000",
     "not_before": "1676-10-11",
-    "text": "Den 11. 2 brieff an Prag vnd eins auf Graz geschriben.",
+    "text": "Den 11. 2 brieff an Prag vnd ein auf Graz geschriben.",
     "not_after": null,
     "folio": "79r",
     "file_name": "",
@@ -134025,7 +134207,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 698,
+            "value": "lb-00611",
+            "order": "168.00000000000000000000"
+          }
+        ],
         "divergent_letter_date": null,
         "lb_id": "lb-ml-5258",
         "addressee_worked_out_source": []
@@ -134114,7 +134302,13 @@
         "order": "4875.66666666666696983157",
         "not_before": "1676-10-27",
         "not_after": null,
-        "addressee_stated": [],
+        "addressee_stated": [
+          {
+            "id": 2,
+            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
+            "order": "2.00000000000000000000"
+          }
+        ],
         "courier": [],
         "destination": [
           {
@@ -134129,28 +134323,6 @@
         "original_letter": [],
         "divergent_letter_date": null,
         "lb_id": "lb-ml-5290",
-        "addressee_worked_out_source": []
-      },
-      {
-        "id": 5261,
-        "order": "4876.00000000000000000000",
-        "not_before": "1676-10-27",
-        "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
-        "courier": [],
-        "destination": [],
-        "dictated_letter": false,
-        "note": "",
-        "addressee_worked_out": [],
-        "original_letter": [],
-        "divergent_letter_date": null,
-        "lb_id": "lb-ml-5261",
         "addressee_worked_out_source": []
       }
     ]
@@ -134698,7 +134870,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 700,
+            "value": "lb-00613",
+            "order": "170.00000000000000000000"
+          }
+        ],
         "divergent_letter_date": null,
         "lb_id": "lb-ml-5280",
         "addressee_worked_out_source": []
@@ -134913,7 +135091,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 46,
+            "value": "lb-00004",
+            "order": "24.00000000000000000000"
+          }
+        ],
         "divergent_letter_date": null,
         "lb_id": "lb-ml-5288",
         "addressee_worked_out_source": []
@@ -134992,7 +135176,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 699,
+            "value": "lb-00612",
+            "order": "169.00000000000000000000"
+          }
+        ],
         "divergent_letter_date": null,
         "lb_id": "lb-ml-5293",
         "addressee_worked_out_source": []
@@ -135014,7 +135204,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 701,
+            "value": "lb-00614",
+            "order": "171.00000000000000000000"
+          }
+        ],
         "divergent_letter_date": null,
         "lb_id": "lb-ml-5294",
         "addressee_worked_out_source": []
@@ -135256,7 +135452,7 @@
     "id": 1866,
     "order": "1703.00000000000000000000",
     "not_before": "1676-11-25",
-    "text": "Den 25 […]. Habe auch ein brieff auff Wienn geschriben.",
+    "text": "Den 25. \\[…\\]. Habe auch ein brieff auff Wienn geschriben.",
     "not_after": null,
     "folio": "85r",
     "file_name": "",
@@ -135789,13 +135985,7 @@
         "order": "4939.00000000000000000000",
         "not_before": "1676-12-05",
         "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
+        "addressee_stated": [],
         "courier": [
           {
             "id": 346,
@@ -135803,7 +135993,13 @@
             "order": "88.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -135818,8 +136014,20 @@
         "not_before": "1676-12-05",
         "not_after": null,
         "addressee_stated": [],
-        "courier": [],
-        "destination": [],
+        "courier": [
+          {
+            "id": 346,
+            "value": "Freiherr von Ketzgen",
+            "order": "88.00000000000000000000"
+          }
+        ],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -135834,30 +136042,26 @@
         "not_before": "1676-12-05",
         "not_after": null,
         "addressee_stated": [],
-        "courier": [],
-        "destination": [],
+        "courier": [
+          {
+            "id": 346,
+            "value": "Freiherr von Ketzgen",
+            "order": "88.00000000000000000000"
+          }
+        ],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
         "original_letter": [],
         "divergent_letter_date": null,
         "lb_id": "lb-ml-5328",
-        "addressee_worked_out_source": []
-      },
-      {
-        "id": 5329,
-        "order": "4942.00000000000000000000",
-        "not_before": "1676-12-05",
-        "not_after": null,
-        "addressee_stated": [],
-        "courier": [],
-        "destination": [],
-        "dictated_letter": false,
-        "note": "",
-        "addressee_worked_out": [],
-        "original_letter": [],
-        "divergent_letter_date": null,
-        "lb_id": "lb-ml-5329",
         "addressee_worked_out_source": []
       },
       {
@@ -135887,15 +136091,15 @@
         "order": "4943.00000000000000000000",
         "not_before": "1676-12-05",
         "not_after": null,
-        "addressee_stated": [
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
           {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
           }
         ],
-        "courier": [],
-        "destination": [],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -135909,15 +136113,15 @@
         "order": "4944.00000000000000000000",
         "not_before": "1676-12-05",
         "not_after": null,
-        "addressee_stated": [
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
           {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
           }
         ],
-        "courier": [],
-        "destination": [],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -135944,13 +136148,7 @@
         "order": "4945.00000000000000000000",
         "not_before": "1676-12-07",
         "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
+        "addressee_stated": [],
         "courier": [
           {
             "id": 347,
@@ -135958,7 +136156,13 @@
             "order": "89.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -135972,13 +136176,7 @@
         "order": "4946.00000000000000000000",
         "not_before": "1676-12-07",
         "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
+        "addressee_stated": [],
         "courier": [
           {
             "id": 347,
@@ -135986,7 +136184,13 @@
             "order": "89.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -136000,13 +136204,7 @@
         "order": "4947.00000000000000000000",
         "not_before": "1676-12-07",
         "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
+        "addressee_stated": [],
         "courier": [
           {
             "id": 347,
@@ -136014,7 +136212,13 @@
             "order": "89.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -136028,13 +136232,7 @@
         "order": "4948.00000000000000000000",
         "not_before": "1676-12-07",
         "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
+        "addressee_stated": [],
         "courier": [
           {
             "id": 347,
@@ -136042,7 +136240,13 @@
             "order": "89.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -136091,13 +136295,7 @@
         "order": "4950.00000000000000000000",
         "not_before": "1676-12-08",
         "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
+        "addressee_stated": [],
         "courier": [
           {
             "id": 348,
@@ -136105,7 +136303,13 @@
             "order": "90.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -136119,13 +136323,7 @@
         "order": "4951.00000000000000000000",
         "not_before": "1676-12-08",
         "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
+        "addressee_stated": [],
         "courier": [
           {
             "id": 348,
@@ -136133,7 +136331,13 @@
             "order": "90.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -136147,13 +136351,7 @@
         "order": "4952.00000000000000000000",
         "not_before": "1676-12-08",
         "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
+        "addressee_stated": [],
         "courier": [
           {
             "id": 348,
@@ -136161,7 +136359,13 @@
             "order": "90.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -136175,13 +136379,7 @@
         "order": "4953.00000000000000000000",
         "not_before": "1676-12-08",
         "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
+        "addressee_stated": [],
         "courier": [
           {
             "id": 348,
@@ -136189,7 +136387,13 @@
             "order": "90.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -136216,13 +136420,7 @@
         "order": "4954.00000000000000000000",
         "not_before": "1676-12-09",
         "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
+        "addressee_stated": [],
         "courier": [
           {
             "id": 349,
@@ -136235,7 +136433,13 @@
             "order": "92.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -136249,13 +136453,7 @@
         "order": "4955.00000000000000000000",
         "not_before": "1676-12-09",
         "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
+        "addressee_stated": [],
         "courier": [
           {
             "id": 349,
@@ -136268,7 +136466,13 @@
             "order": "92.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -136282,13 +136486,7 @@
         "order": "4956.00000000000000000000",
         "not_before": "1676-12-09",
         "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
+        "addressee_stated": [],
         "courier": [
           {
             "id": 349,
@@ -136301,7 +136499,13 @@
             "order": "92.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -136315,13 +136519,7 @@
         "order": "4957.00000000000000000000",
         "not_before": "1676-12-09",
         "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
+        "addressee_stated": [],
         "courier": [
           {
             "id": 349,
@@ -136334,7 +136532,13 @@
             "order": "92.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -136348,13 +136552,7 @@
         "order": "4958.00000000000000000000",
         "not_before": "1676-12-09",
         "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
+        "addressee_stated": [],
         "courier": [
           {
             "id": 349,
@@ -136367,7 +136565,13 @@
             "order": "92.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -136381,13 +136585,7 @@
         "order": "4959.00000000000000000000",
         "not_before": "1676-12-09",
         "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
+        "addressee_stated": [],
         "courier": [
           {
             "id": 349,
@@ -136400,7 +136598,13 @@
             "order": "92.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -136414,13 +136618,7 @@
         "order": "4960.00000000000000000000",
         "not_before": "1676-12-09",
         "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
+        "addressee_stated": [],
         "courier": [
           {
             "id": 349,
@@ -136433,7 +136631,13 @@
             "order": "92.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -136460,13 +136664,7 @@
         "order": "4961.00000000000000000000",
         "not_before": "1676-12-10",
         "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
+        "addressee_stated": [],
         "courier": [
           {
             "id": 351,
@@ -136474,7 +136672,13 @@
             "order": "93.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -136488,13 +136692,7 @@
         "order": "4962.00000000000000000000",
         "not_before": "1676-12-10",
         "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
+        "addressee_stated": [],
         "courier": [
           {
             "id": 351,
@@ -136502,7 +136700,13 @@
             "order": "93.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -136516,13 +136720,7 @@
         "order": "4963.00000000000000000000",
         "not_before": "1676-12-10",
         "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
+        "addressee_stated": [],
         "courier": [
           {
             "id": 351,
@@ -136530,7 +136728,13 @@
             "order": "93.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -136600,7 +136804,13 @@
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
-        "original_letter": [],
+        "original_letter": [
+          {
+            "id": 702,
+            "value": "lb-00615",
+            "order": "172.00000000000000000000"
+          }
+        ],
         "divergent_letter_date": null,
         "lb_id": "lb-ml-5353",
         "addressee_worked_out_source": []
@@ -136645,21 +136855,15 @@
         "order": "4968.00000000000000000000",
         "not_before": "1676-12-12",
         "not_after": null,
-        "addressee_stated": [
+        "addressee_stated": [],
+        "courier": [],
+        "destination": [
           {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
           }
         ],
-        "courier": [
-          {
-            "id": 352,
-            "value": "Johann Dominik Freiherr von Servi",
-            "order": "94.00000000000000000000"
-          }
-        ],
-        "destination": [],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -136673,13 +136877,7 @@
         "order": "4969.00000000000000000000",
         "not_before": "1676-12-12",
         "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
+        "addressee_stated": [],
         "courier": [
           {
             "id": 352,
@@ -136687,7 +136885,13 @@
             "order": "94.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -136701,13 +136905,7 @@
         "order": "4970.00000000000000000000",
         "not_before": "1676-12-12",
         "not_after": null,
-        "addressee_stated": [
-          {
-            "id": 2,
-            "value": "Eleonora Magdalena Theresia, geb. Pfalz-Neuburg",
-            "order": "2.00000000000000000000"
-          }
-        ],
+        "addressee_stated": [],
         "courier": [
           {
             "id": 352,
@@ -136715,7 +136913,13 @@
             "order": "94.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],
@@ -136730,7 +136934,7 @@
     "id": 1877,
     "order": "1714.00000000000000000000",
     "not_before": "1676-12-13",
-    "text": "Den 13. einen per ob[rist]. kam[merer].",
+    "text": "Den 13. einen per ob\\[rist\\] kam\\[merer\\].",
     "not_after": null,
     "folio": "89v",
     "file_name": "",
@@ -136750,7 +136954,13 @@
             "order": "38.00000000000000000000"
           }
         ],
-        "destination": [],
+        "destination": [
+          {
+            "id": 432,
+            "value": "Hof der Kaiserin Eleonora Magdalena Theresia",
+            "order": "115.00000000000000000000"
+          }
+        ],
         "dictated_letter": false,
         "note": "",
         "addressee_worked_out": [],

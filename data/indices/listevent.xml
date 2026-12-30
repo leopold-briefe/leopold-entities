@@ -33604,7 +33604,7 @@
                         </title>
                         <date>1676-05-23</date>
                      </bibl>
-                     <bibl>
+                     <bibl key="lb-00002">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-228">Rom</rs>
                         </title>
                         <date>1676-05-23</date>
@@ -33625,7 +33625,7 @@
                   <label>1676-05-24</label>
                   <desc>Den 24. 2 brieff an Prag geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-00604">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1676-05-24</date>
@@ -33714,26 +33714,44 @@
                <event xml:id="lb-cal-1811">
                   <label>1676-06-16</label>
                   <desc>Den 16. 3 brieff geschriben.</desc>
+                  <listBibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>1676-06-16</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>1676-06-16</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>1676-06-16</date>
+                     </bibl>
+                  </listBibl>
                </event>
                <event xml:id="lb-cal-1812">
                   <label>1676-06-18</label>
                   <desc>Den 18. 3 brieff auff Prag vnd ein auff Rom geschriben.</desc>
-               </event>
-               <event xml:id="lb-cal-1813">
-                  <label>1676-06-22</label>
-                  <desc>Den 22. 3 brieff hin vnd her geschriben.</desc>
                   <listBibl>
-                     <bibl>
-                        <title>Leopold an Unbekannt</title>
-                        <date>1676-06-22</date>
+                     <bibl key="lb-00605">
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-06-18</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an Unbekannt</title>
-                        <date>1676-06-22</date>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-06-18</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an Unbekannt</title>
-                        <date>1676-06-22</date>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
+                        </title>
+                        <date>1676-06-18</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-228">Rom</rs>
+                        </title>
+                        <date>1676-06-18</date>
                      </bibl>
                   </listBibl>
                </event>
@@ -33784,6 +33802,24 @@
                      </bibl>
                   </listBibl>
                </event>
+               <event xml:id="lb-cal-1894">
+                  <label>1676-06-27</label>
+                  <desc>Den 27. <hi rend="unclear">?</hi> 3 brieff hin vnd her geschriben.</desc>
+                  <listBibl>
+                     <bibl key="lb-00606">
+                        <title>Leopold an Unbekannt</title>
+                        <date>1676-06-27</date>
+                     </bibl>
+                     <bibl key="lb-00350">
+                        <title>Leopold an Unbekannt</title>
+                        <date>1676-06-27</date>
+                     </bibl>
+                     <bibl>
+                        <title>Leopold an Unbekannt</title>
+                        <date>1676-06-27</date>
+                     </bibl>
+                  </listBibl>
+               </event>
                <event xml:id="lb-cal-1816">
                   <label>1676-06-28</label>
                   <desc>Den 28. Junij <hi rend="unclear">...</hi>. Disen morgen hab ich 1 brieff in Bayrn vnd 2 auff Wien geschriben.</desc>
@@ -33830,7 +33866,7 @@
                   <label>1676-07-03</label>
                   <desc>Den 3ten <hi rend="unclear">…</hi>. Nach dem essen aber einige negotia expedirdt vnd 4 brieff auff Wien, 2 auff Neustatt geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-00762">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
                         </title>
                         <date>1676-07-03</date>
@@ -33903,7 +33939,7 @@
                         </title>
                         <date>1676-07-08</date>
                      </bibl>
-                     <bibl>
+                     <bibl key="lb-00305">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
                         </title>
                         <date>1676-07-08</date>
@@ -34015,7 +34051,7 @@
                   <label>1676-08-12</label>
                   <desc>Den 12. 3 brieff auff Prag vnd ein duci Lotharingiae geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-00608">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1676-08-12</date>
@@ -34157,7 +34193,7 @@
                   <label>1676-09-05</label>
                   <desc>Den 5. <hi rend="unclear">…</hi>. Item 2 brieff auff Prag vnd ein auff Rom geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-00609">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1676-09-05</date>
@@ -34203,7 +34239,7 @@
                </event>
                <event xml:id="lb-cal-1839">
                   <label>1676-09-13</label>
-                  <desc>Den 13. 2 brieff auff Mantua geschriben vnd dem conduct der er<hi rend="unclear">z</hi>herzogin Anna beygewohndtdt.</desc>
+                  <desc>Den 13. 2 brieff auff Mantua geschriben vnd dem conduct der er<hi rend="unclear">z</hi>herzogin Anna beygewohndt.</desc>
                   <listBibl>
                      <bibl>
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-37">Mantua</rs>
@@ -34212,11 +34248,6 @@
                      </bibl>
                      <bibl>
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-37">Mantua</rs>
-                        </title>
-                        <date>1676-09-13</date>
-                     </bibl>
-                     <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-294">Anna de’ Medici</rs>
                         </title>
                         <date>1676-09-13</date>
                      </bibl>
@@ -34317,7 +34348,7 @@
                   <label>1676-10-03</label>
                   <desc>Den 3. Ein brieff an Rom geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-00003">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-228">Rom</rs>
                         </title>
                         <date>1676-10-03</date>
@@ -34328,7 +34359,7 @@
                   <label>1676-10-08</label>
                   <desc>Den 8. 2 brieff auff Prag geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-00610">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1676-10-08</date>
@@ -34342,7 +34373,7 @@
                </event>
                <event xml:id="lb-cal-1848">
                   <label>1676-10-11</label>
-                  <desc>Den 11. 2 brieff an Prag vnd eins auf Graz geschriben.</desc>
+                  <desc>Den 11. 2 brieff an Prag vnd ein auf Graz geschriben.</desc>
                   <listBibl>
                      <bibl>
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
@@ -34412,7 +34443,7 @@
                   <label>1676-10-18</label>
                   <desc>Den 18. 2 brieff auff Prag geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-00611">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1676-10-18</date>
@@ -34439,12 +34470,7 @@
                         <date>1676-10-27</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
-                        </title>
-                        <date>1676-10-27</date>
-                     </bibl>
-                     <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs> nach <rs type="place" ref="lb-place-430">Neuburg an der Donau</rs>
                         </title>
                         <date>1676-10-27</date>
                      </bibl>
@@ -34574,7 +34600,7 @@
                   <label>1676-11-08</label>
                   <desc>Den 8. 2 auff Prag.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-00613">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1676-11-08</date>
@@ -34632,7 +34658,7 @@
                   <label>1676-11-14</label>
                   <desc>Den 14. <hi rend="unclear">…</hi>. Item ein brieff auff Rom, ein auff Mantua vnd 1 auf Graz.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-00004">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-228">Rom</rs>
                         </title>
                         <date>1676-11-14</date>
@@ -34653,12 +34679,12 @@
                   <label>1676-11-15</label>
                   <desc>Den 15. 2 brieff auff Prag vnd ein alias geschriben.</desc>
                   <listBibl>
-                     <bibl>
+                     <bibl key="lb-00612">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1676-11-15</date>
                      </bibl>
-                     <bibl>
+                     <bibl key="lb-00614">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1676-11-15</date>
@@ -34729,7 +34755,7 @@
                </event>
                <event xml:id="lb-cal-1866">
                   <label>1676-11-25</label>
-                  <desc>Den 25 <hi rend="unclear">…</hi>. Habe auch ein brieff auff Wienn geschriben.</desc>
+                  <desc>Den 25. <hi rend="unclear">…</hi>. Habe auch ein brieff auff Wienn geschriben.</desc>
                   <listBibl>
                      <bibl>
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
@@ -34866,20 +34892,18 @@
                   <desc>Den 5. Nachdem ich den v<hi rend="unclear">on</hi> Kezgen widervmb zue meinem gesponß abgeferdtigt vnd aldahin 3 brieff, auch ein auff Graz geschriben <hi rend="unclear">...</hi>. Disen abendt noch 2 brieff obviam sponsae geschriben.</desc>
                   <listBibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-05</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an Unbekannt</title>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
+                        </title>
                         <date>1676-12-05</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an Unbekannt</title>
-                        <date>1676-12-05</date>
-                     </bibl>
-                     <bibl>
-                        <title>Leopold an Unbekannt</title>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
+                        </title>
                         <date>1676-12-05</date>
                      </bibl>
                      <bibl>
@@ -34888,12 +34912,12 @@
                         <date>1676-12-05</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-05</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-05</date>
                      </bibl>
@@ -34904,22 +34928,22 @@
                   <desc>Den 7ten <hi rend="unclear">…</hi>. Sodann auch 4 brieff durch den Breiner obviam sponsae vnd ein auff Wienn geschriben.</desc>
                   <listBibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-07</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-07</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-07</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-07</date>
                      </bibl>
@@ -34935,22 +34959,22 @@
                   <desc>Den 8ten auch 4 brieff obviam sponsae geschriben durch von Felden.</desc>
                   <listBibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-08</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-08</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-08</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-08</date>
                      </bibl>
@@ -34961,37 +34985,37 @@
                   <desc>Den 9. 7 brieff obviam sponsae theils durch den Hamildton, theils durch den hoffmarchallen.</desc>
                   <listBibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-09</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-09</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-09</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-09</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-09</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-09</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-09</date>
                      </bibl>
@@ -35002,22 +35026,17 @@
                   <desc>Den 10ten 3 brieff obviam sponsae durch den von Hochstetten, 2 auff Wienn vnd 2 auff Prag geschriben.</desc>
                   <listBibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-10</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-10</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
-                        </title>
-                        <date>1676-12-10</date>
-                     </bibl>
-                     <bibl>
-                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-10</date>
                      </bibl>
@@ -35027,6 +35046,11 @@
                         <date>1676-12-10</date>
                      </bibl>
                      <bibl>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-1">Wien</rs>
+                        </title>
+                        <date>1676-12-10</date>
+                     </bibl>
+                     <bibl key="lb-00615">
                         <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-69">Prag</rs>
                         </title>
                         <date>1676-12-10</date>
@@ -35043,17 +35067,17 @@
                   <desc>Den 12. 3 brieff obviam sponsae per baronem Servi.</desc>
                   <listBibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-12</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-12</date>
                      </bibl>
                      <bibl>
-                        <title>Leopold an <rs type="person" ref="#lb-person-2">Eleonora Magdalena Theresia, geb. Pfalz-Neuburg</rs>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
                         </title>
                         <date>1676-12-12</date>
                      </bibl>
@@ -35061,10 +35085,11 @@
                </event>
                <event xml:id="lb-cal-1877">
                   <label>1676-12-13</label>
-                  <desc>Den 13. einen per ob<hi rend="unclear">rist</hi>. kam<hi rend="unclear">merer</hi>.</desc>
+                  <desc>Den 13. einen per ob<hi rend="unclear">rist</hi> kam<hi rend="unclear">merer</hi>.</desc>
                   <listBibl>
                      <bibl>
-                        <title>Leopold an Unbekannt</title>
+                        <title>Leopold an Unbekannt nach <rs type="place" ref="lb-place-432">Hof der Kaiserin Eleonora Magdalena Theresia</rs>
+                        </title>
                         <date>1676-12-13</date>
                      </bibl>
                   </listBibl>
